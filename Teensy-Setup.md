@@ -8,5 +8,12 @@ Teensy 3.5 ([https://www.pjrc.com/store/teensy35.html](https://www.pjrc.com/stor
 ## Software
 ### Herunterladen der benötigten Dateien
 * Teensy Loader Programm [https://www.pjrc.com/teensy/loader.html](https://www.pjrc.com/teensy/loader.html)
-* Arduino IDE [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
-* Teensyduino [https://www.pjrc.com/teensy/teensyduino.html](https://www.pjrc.com/teensy/teensyduino.html)
+* Arduino IDE [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software) (Version: 1.8.5)
+* Teensyduino [https://www.pjrc.com/teensy/td_download.html](https://www.pjrc.com/teensy/td_download.html) (Version: 1.41)
+### Installation
+* Arduino IDE installieren
+* Teensyduino installieren
+  * Windows: 
+    * Bei “Select Arduino Folder” das Arduino Installations Verzeichniss angeben<br />
+      (z.B: „C:/Program Files (x86)/Arduino/“)
+    * Alle Libraries installieren lassen
