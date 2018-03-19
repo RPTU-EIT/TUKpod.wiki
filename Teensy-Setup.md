@@ -39,7 +39,7 @@ Ausführliche Anleitung: [https://www.pjrc.com/teensy/td_usage.html](https://www
 `   digitalWrite(LED, LOW);`<br />
 `   delay(500);`<br />
 `}`<br /><br />
-* Program Loader auf auto stellen
-* Booloader Button drücken (auf Teensy)
+* Program Loader (teensy.exe) auf auto stellen
+* Bootloader Button drücken (auf Teensy)
 * In der Arduino IDE auf Hochladen klicken
 Nun sollte die **onboard Led** blinken
