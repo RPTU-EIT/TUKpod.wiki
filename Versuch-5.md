@@ -1,5 +1,10 @@
 ### Beschreibung
 
+In Versuch 5 wollen wir mittels 10 Leds die Amplitude des Line-In Signals darstellen.
+Zur Vorlage der Schaltung sollte folgende Zeichnung dienen:
+
+--Zeichnung--
+
 ### Audio Routing
 ![Versuch6-peak-meter.JPG](https://github.com/TUK-EIT/tukpod/blob/master/pictures/Versuch6-peak-meter.JPG)<br />
 `#include <Audio.h>`<br />
