@@ -56,4 +56,6 @@ Versuch 1 ist geeignet, um die Signale visuell mit einem Oszilloskop darzustelle
 `}`<br />
 
 * `waveform1.frequency()`: setzt die Frequenz vom Objekt waveform1
-* ...
+* `waveform1.begin(0.4, 300, WAVEFORM_SINE)`: setzt Amplitude auf 0.4, Startfrequenz auf 300, Wellenform auf Sinus
+* `waveform1.pulseWidth(0.5)`: setzt Breite des Pulses auf 0.5
+* `audioShield.volume(0.6)`: Lautstärke
