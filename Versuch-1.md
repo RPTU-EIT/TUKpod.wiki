@@ -45,7 +45,7 @@ Versuch 1 ist geeignet, um die Signale visuell mit einem Oszilloskop darzustelle
   `audioShield.volume(0.6);`<br />
 
   `waveform1.pulseWidth(0.5);`<br />
-  `waveform1.begin(0.4, 220, WAVEFORM_SINE);`<br />
+  `waveform1.begin(0.4, 300, WAVEFORM_SINE);`<br />
 `}`<br />
 
 `void loop() {`<br />
