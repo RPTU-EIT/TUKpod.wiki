@@ -21,3 +21,21 @@ Teensy 3.5 ([https://www.pjrc.com/store/teensy35.html](https://www.pjrc.com/stor
 Ausführliche Anleitung: [https://www.pjrc.com/teensy/td_usage.html](https://www.pjrc.com/teensy/td_usage.html)
 * Tools/Werkzeuge -> Board -> Teensy3.5 auswählen
 * Tools/Werkzeuge -> Keyboard Layout -> Deutsch
+* Tools/Werkzeuge -> Port auswählen
+
+### Funktionstest
+* Arduino IDE öffnen
+* Teensy Program Loader starten
+* Neues Programm erzeugen:<br />
+**Blink-1000-500.ino**<br /><br />
+`const int LED = 13;`<br /><br />
+`void setup() {`<br />
+`   delay(1000);`<br />
+`   pinMode(LED, OUTPUT);`<br />
+`}`<br /><br />
+`void loop() {`<br />
+`   digitalWrite(LED, HIGH);`<br />
+`   delay(1000);`<br />
+`   digitalWrite(LED, LOW);`<br />
+`   delay(500);`<br />
+`}`<br />
