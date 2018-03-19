@@ -1,4 +1,3 @@
-## Versuch 1
 ### Beschreibung
 Im Versuch 1 wird mithilfe des Teensy's ein einfacher Signalgenerator erstellt.<br />
 Es werden zwei sinusförmige Signale mit den Frequenzen 300Hz und 600Hz vom Teensy Board an den Line Out vom AudioShield geschickt. Beim Anschließen von Lautpsrechern, hört man abwechselnd zwei verschiedene Töne mit den jeweiligen Frequenzen 300Hz und 600Hz.<br />
