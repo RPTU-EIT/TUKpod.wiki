@@ -17,3 +17,7 @@ Teensy 3.5 ([https://www.pjrc.com/store/teensy35.html](https://www.pjrc.com/stor
     * Bei “Select Arduino Folder” das Arduino Installations Verzeichniss angeben<br />
       (z.B: „C:/Program Files (x86)/Arduino/“)
     * Alle Libraries installieren lassen
+### Einrichten der Arduino IDE
+Ausführliche Anleitung: [https://www.pjrc.com/teensy/td_usage.html](https://www.pjrc.com/teensy/td_usage.html)
+* Tools/Werkzeuge -> Board -> Teensy3.5 auswählen
+* Tools/Werkzeuge -> Keyboard Layout -> Deutsch
