@@ -27,7 +27,7 @@ Ausführliche Anleitung: [https://www.pjrc.com/teensy/td_usage.html](https://www
 * Arduino IDE öffnen
 * Teensy Program Loader starten
 * Neues Programm erzeugen:<br />
-**Blink-1000-500.ino**<br /><br />
+**blink-1000-500.ino**<br /><br />
 `const int LED = 13;`<br /><br />
 `void setup() {`<br />
 `   delay(1000);`<br />
