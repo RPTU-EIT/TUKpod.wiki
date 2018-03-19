@@ -34,7 +34,8 @@ Ausführliche Anleitung: [https://www.pjrc.com/teensy/td_usage.html](https://www
 `void setup() {`<br />
 `   delay(1000);`<br />
 `   pinMode(LED, OUTPUT);`<br />
-`}`<br /><br />
+`}`<br />
+<br />
 `void loop() {`<br />
 `   digitalWrite(LED, HIGH);`<br />
 `   delay(1000);`<br />
