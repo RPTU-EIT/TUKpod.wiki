@@ -8,16 +8,46 @@ In Versuch 2 soll der analoge Line In Input an den Teensy angeschlossen werden u
 `#include <Wire.h>`<br />
 `#include <SPI.h>`<br />
 `#include <SD.h>`<br />
-`#include <SerialFlash.h>`<br /><br />
+`#include <SerialFlash.h>`<br />
 
 `// GUItool: begin automatically generated code`<br />
-`AudioInputI2S            lineIn;           //xy=500,150`<br />
-`AudioOutputI2S           audioOut;           //xy=650,150`<br />
+`AudioInputI2S            lineIn;         //xy=830`<br />
+`AudioOutputI2S           audioOut;       //xy=980`<br />
 `AudioConnection          patchCord1(lineIn, 0, audioOut, 0);`<br />
 `AudioConnection          patchCord2(lineIn, 1, audioOut, 1);`<br />
-`AudioControlSGTL5000     sgtl5000_1;     //xy=500,200`<br />
+`AudioControlSGTL5000     audioShield;     //xy=830,40`<br />
 `// GUItool: end automatically generated code`<br />
 
+
 ### Code
+
+`#include <Audio.h>`<br />
+`#include <Wire.h>`<br />
+`#include <SPI.h>`<br />
+`#include <SD.h>`<br />
+`#include <SerialFlash.h>`<br />
+
+`// GUItool: begin automatically generated code`<br />
+`AudioInputI2S lineIn; //xy=830`<br />
+`AudioOutputI2S audioOut; //xy=980`<br />
+`AudioConnection patchCord1(lineIn, 0, audioOut, 0);`<br />
+`AudioConnection patchCord2(lineIn, 1, audioOut, 1);`<br />
+`AudioControlSGTL5000 audioShield; //xy=830,40`<br />
+`// GUItool: end automatically generated code`<br />
+
+`const int inputSource = AUDIO_INPUT_LINEIN;`<br />
+`//const int inputSource = AUDIO_INPUT_MIC;`<br />
+
+`void setup() {`<br />
+  `AudioMemory(12);`<br />
+  
+  `audioShield.enable();`<br />
+  `audioShield.inputSelect(inputSource);`<br />
+  `audioShield.volume(0.5);`<br />
+`}`<br />
+
+`void loop() {`<br />
+  `delay(100);`<br />
+`}`<br />
 
  
