@@ -1,5 +1,5 @@
 ### Versuch 2 
-In Versuch 2 soll der analoge Line In Input an den Teensy angeschlossen werden und dann über das AudioShield augegeben werden Line Out (Druchschleifen). Dabei werden keine Veränderungen am Signal vorgenommen.
+In Versuch 2 soll der analoge Line-In Input an den Teensy angeschlossen werden und dann über das AudioShield augegeben werden Line-Out (Druchschleifen). Dabei werden keine Veränderungen am Signal vorgenommen.
 
 ### Audio Routing <br />
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br /><br />
