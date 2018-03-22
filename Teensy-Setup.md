@@ -38,10 +38,10 @@ Ausführliche Anleitung: [https://www.pjrc.com/teensy/td_usage.html](https://www
 `   pinMode(LED, OUTPUT);`<br />
 `}`<br /><br />
 `void loop() {`<br />
-`   digitalWrite(LED, HIGH);`<br />
-`   delay(1000);`<br />
-`   digitalWrite(LED, LOW);`<br />
-`   delay(500);`<br />
+   `digitalWrite(LED, HIGH);`<br />
+   `delay(1000);`<br />
+   `digitalWrite(LED, LOW);`<br />
+   `delay(500);`<br />
 `}`<br /><br />
 * Program Loader (teensy.exe) auf auto stellen
 * Bootloader Button drücken (auf Teensy)
