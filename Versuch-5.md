@@ -3,10 +3,10 @@
 In Versuch 5 wollen wir mittels 10 Leds die Amplitude des Line-In Signals darstellen.
 Zur Vorlage der Schaltung sollte folgende Zeichnung dienen:
 
-![Versuch5-peak-meter-circuit.JPG](https://github.com/TUK-EIT/tukpod/blob/master/pictures/Versuch5-peak-meter-circuit.JPG)
+![ersuch5-peak-meter-circuit.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%205/versuch5-peak-meter-circuit.jpg)
 
 ### Audio Routing
-![Versuch5-peak-meter.JPG](https://github.com/TUK-EIT/tukpod/blob/master/pictures/Versuch5-peak-meter.JPG)<br />
+![versuch5-peak-meter-gui.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%205/versuch5-peak-meter-gui.jpg)<br />
 `#include <Audio.h>`<br />
 `#include <Wire.h>`<br />
 `#include <SPI.h>`<br />
