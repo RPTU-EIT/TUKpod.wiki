@@ -87,3 +87,23 @@ Nun wollen wir eine Frequenzweiche erstellen. Diese soll einmal tiefe Frequenzen
 `void loop() {`<br />
   `delay(100);`<br />
 `}`<br />
+
+### Spektralanalyse
+Mithilfe von Audacity und einem Audio Interface (Focusrite Scarlett 2i2 1st gen) wird eine Spektralsanalyse durchgeführt (Analayse/Spektrum zeichenen).
+
+Methode: 
+* Aufzeichnung von demselben Liedausschnitt in drei Durchläufen:
+  * Lowpass mit 400Hz und Q 0.7
+  * Highpass mit 5000Hz und Q 0.7
+  * Lowpass mit 400Hz, Highpass mit 5000Hz jeweils mit Q 0.7
+* Spektralanalyse mit Audacity
+* Überlagerung der Diagramme mithilfe von GIMP
+
+**Lowpass 400Hz:**<br />
+![spektrum-lowpass-400hz.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%204/ueberlagerung/spektrum-lowpass-400hz.jpg)<br /><br />
+**Highpass 5000Hz:**<br />
+![Highpass-5000Hz.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%204/ueberlagerung/Highpass-5000Hz.jpg)<br /><br />
+**Lowpass & Highpass:**<br />
+![spektrum-lowpass-400hz-highpass-5000Hz.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%204/ueberlagerung/spektrum-lowpass-400hz-highpass-5000Hz.jpg)<br /><br />
+**Graphische Überlagerung:**<br />
+![uberlagerung.png](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%204/ueberlagerung/uberlagerung.png)
