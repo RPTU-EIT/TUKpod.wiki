@@ -10,7 +10,7 @@ Nun wollen wir eine Frequenzweiche erstellen. Diese soll einmal tiefe Frequenzen
 `AudioFilterBiquad        biquadHighpassLeft;        //xy=589,249`<br />
 `AudioFilterBiquad        biquadHighpassRight;        //xy=589,288`<br />
 `AudioFilterBiquad        biquadBandpassLeft; //xy=591,338`<br />
-`AudioFilterBiquad        biquadHighpassRight; //xy=591,377`<br />
+`AudioFilterBiquad        biquadBandpassRight; //xy=591,377`<br />
 `AudioMixer4              mixerRight;         //xy=824,311`<br />
 `AudioMixer4              mixerLeft;         //xy=825,221`<br />
 `AudioOutputI2S           lineOut;        //xy=978,265`<br />
@@ -28,5 +28,5 @@ Nun wollen wir eine Frequenzweiche erstellen. Diese soll einmal tiefe Frequenzen
 `AudioConnection          patchCord12(biquadHighpassRight, 0, mixerRight, 2);`<br />
 `AudioConnection          patchCord13(mixerRight, 0, lineOut, 1);`<br />
 `AudioConnection          patchCord14(mixerLeft, 0, lineOut, 0);`<br />
-`AudioControlSGTL5000     sgtl5000_1;     //xy=364,383`<br />
+`AudioControlSGTL5000     audioShield;     //xy=364,383`<br />
 `// GUItool: end automatically generated code`<br />
