@@ -20,7 +20,7 @@ Dieser soll ausschließlich die tiefen Frequenzen unter einer bestimmten Grenzfr
 `AudioConnection          patchCord2(lineIn, 1, biquad2, 0);`<br />
 `AudioConnection          patchCord3(biquad1, 0, lineOut, 0);`<br />
 `AudioConnection          patchCord4(biquad2, 0, lineOut, 1);`<br />
-`AudioControlSGTL5000     sgtl5000_1;     //xy=215,217`<br />
+`AudioControlSGTL5000     audioShield;     //xy=215,217`<br />
 `// GUItool: end automatically generated code`<br />
 
 ### Code
@@ -38,16 +38,16 @@ Dieser soll ausschließlich die tiefen Frequenzen unter einer bestimmten Grenzfr
 `AudioConnection          patchCord2(lineIn, 1, biquad2, 0);`<br />
 `AudioConnection          patchCord3(biquad1, 0, lineOut, 0);`<br />
 `AudioConnection          patchCord4(biquad2, 0, lineOut, 1);`<br />
-`AudioControlSGTL5000     sgtl5000_1;     //xy=215,217`<br />
+`AudioControlSGTL5000     audioShield;     //xy=215,217`<br />
 `// GUItool: end automatically generated code`<br />
 `const int myInput = AUDIO_INPUT_LINEIN;  // AUDIO_INPUT_MIC;`<br />
 
 `void setup() {`<br />
   `AudioMemory(12);`<br />
 
-  `sgtl5000_1.enable();  `<br />
-  `sgtl5000_1.inputSelect(myInput);`<br />
-  `sgtl5000_1.volume(0.6);`<br />
+  `audioShield.enable();  `<br />
+  `audioShield.inputSelect(myInput);`<br />
+  `audioShield.volume(0.6);`<br />
 
   `// Butterworth filter, 12 db/octave`<br />
   `biquad1.setLowpass(0, 300, 0.707);`<br />
