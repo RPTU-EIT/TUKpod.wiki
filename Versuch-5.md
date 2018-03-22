@@ -6,6 +6,7 @@ Zur Vorlage der Schaltung sollte folgende Zeichnung dienen:
 ![ersuch5-peak-meter-circuit.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%205/versuch5-peak-meter-circuit.jpg)
 
 ### Audio Routing
+[https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
 ![versuch5-peak-meter-gui.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%205/versuch5-peak-meter-gui.jpg)<br />
 `// GUItool: begin automatically generated code`<br />
 `AudioInputI2S            lineIn;         //xy=325,204`<br />
