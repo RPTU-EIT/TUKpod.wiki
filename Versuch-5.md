@@ -7,12 +7,6 @@ Zur Vorlage der Schaltung sollte folgende Zeichnung dienen:
 
 ### Audio Routing
 ![versuch5-peak-meter-gui.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%205/versuch5-peak-meter-gui.jpg)<br />
-`#include <Audio.h>`<br />
-`#include <Wire.h>`<br />
-`#include <SPI.h>`<br />
-`#include <SD.h>`<br />
-`#include <SerialFlash.h>`<br />
-
 `// GUItool: begin automatically generated code`<br />
 `AudioInputI2S            lineIn;         //xy=325,204`<br />
 `AudioMixer4              mixer1;         //xy=563,133`<br />
