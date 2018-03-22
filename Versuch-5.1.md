@@ -1,6 +1,6 @@
 ### Beschreibung
 
-In Versuch 5 wollen wir mittels 10 Leds die Amplitude des Line-In Signals darstellen.
+In Versuch 5.1 wollen wir mittels 10 Leds die Amplitude des Line-In Signals analog darstellen.
 Zur Vorlage der Schaltung sollte folgende Zeichnung dienen:
 
 ![ersuch5-peak-meter-circuit.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%205/versuch5-peak-meter-circuit.jpg)
