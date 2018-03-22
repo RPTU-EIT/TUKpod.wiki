@@ -4,7 +4,7 @@ Versuch 5.2. Wir versuchen nun die Amplitude des Line-In Signals digital darzust
 ### Audio Routing
 
 ### Code
-Der Code ist den Beispielen der Teensy Library entommen
+Code von: [https://github.com/PaulStoffregen/Audio/blob/master/examples/Analysis/PeakMeterStereo/PeakMeterStereo.ino](https://github.com/PaulStoffregen/Audio/blob/master/examples/Analysis/PeakMeterStereo/PeakMeterStereo.ino)
 
 /* Stereo peak meter example, assumes Audio adapter but just uses terminal so no more parts required.
 
