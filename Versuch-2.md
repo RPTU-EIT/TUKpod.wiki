@@ -6,12 +6,6 @@ In Versuch 2 soll der analoge Line-In Input an den Teensy angeschlossen werden u
 ### Audio Routing <br />
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br /><br />
 ![versuch2-audio-passThroughStereo.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%202/versuch2-audio-passThroughStereo.jpg)<br />
-`#include <Audio.h>`<br />
-`#include <Wire.h>`<br />
-`#include <SPI.h>`<br />
-`#include <SD.h>`<br />
-`#include <SerialFlash.h>`<br />
-
 `// GUItool: begin automatically generated code`<br />
 `AudioInputI2S            lineIn;         //xy=830`<br />
 `AudioOutputI2S           audioOut;       //xy=980`<br />
