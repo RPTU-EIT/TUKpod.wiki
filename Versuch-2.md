@@ -1,11 +1,11 @@
 In Versuch 2 soll der analoge Line-In Input an den Teensy angeschlossen werden und dann über das AudioShield augegeben werden Line-Out (Druchschleifen). Dabei werden keine Veränderungen am Signal vorgenommen.<br />
 [https://www.pjrc.com/store/teensy3_audio.html](https://www.pjrc.com/store/teensy3_audio.html)<br />
 
-![audioshield-top.jpg](https://github.com/TUK-EIT/tukpod/blob/master/pictures/audioshield-top.jpg)
+![audioshield-top.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%202/audioshield-top.jpg)
 
 ### Audio Routing <br />
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br /><br />
-![Versuch2-audio-passThroughStereo.JPG](https://github.com/TUK-EIT/tukpod/blob/master/pictures/Versuch2-audio-passThroughStereo.JPG)<br />
+![versuch2-audio-passThroughStereo.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%202/versuch2-audio-passThroughStereo.jpg)<br />
 `#include <Audio.h>`<br />
 `#include <Wire.h>`<br />
 `#include <SPI.h>`<br />
