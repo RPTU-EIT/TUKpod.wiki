@@ -49,8 +49,8 @@ Dieser soll ausschließlich die tiefen Frequenzen unter einer bestimmten Grenzfr
   `audioShield.volume(0.6);`<br />
 
   `// Butterworth filter, 12 db/octave`<br />
-  `biquad1.setLowpass(0, 300, 0.707);`<br />
-  `biquad2.setLowpass(0, 300, 0.707);`<br />
+  `biquad1.setLowpass(0, 400, 0.707);`<br />
+  `biquad2.setLowpass(0, 400, 0.707);`<br />
 `}`<br />
 
 
