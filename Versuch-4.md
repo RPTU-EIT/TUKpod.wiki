@@ -75,7 +75,6 @@ Nun wollen wir eine Frequenzweiche erstellen. Diese soll einmal tiefe Frequenzen
   `audioShield.inputSelect(myInput);`<br />
   `audioShield.volume(0.6);`<br />
 
-  `// Butterworth filter, 12 db/octave`<br />
   `biquadLowpassRight.setLowpass(0, 400, 0.700);`<br />
   `biquadLowpassLeft.setLowpass(0, 400, 0.700);`<br />
   `biquadHighpassRight.setHighpass(0, 5000, 0.700);`<br />
