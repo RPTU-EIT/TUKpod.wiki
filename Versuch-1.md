@@ -6,12 +6,6 @@ Versuch 1 ist geeignet, um die Signale visuell mit einem Oszilloskop darzustelle
 ### Audio Routing
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
 ![versuch1-audio-routing.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%201/versuch1-audio-routing.jpg)<br />
-`#include <Audio.h>`<br />
-`#include <Wire.h>`<br />
-`#include <SPI.h>`<br />
-`#include <SD.h>`<br />
-`#include <SerialFlash.h>`<br />
-
 `// GUItool: begin automatically generated code`<br />
 `AudioSynthWaveform       waveform1;      //xy=500,300`<br />
 `AudioOutputI2S           audioOut;       //xy=700,300`<br />
