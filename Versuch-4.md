@@ -1,7 +1,7 @@
 Nun wollen wir eine Frequenzweiche erstellen. Diese soll einmal tiefe Frequenzen, hohe Frequenzen und mittlere Frequenzen filtern. Die Frequenzweiche teilt das Spektrum des Audiosignals auf die zuständigen Lautsprecher (Hoch-, Mittel-, Tieftöner) auf. Sie stellt im Aufbau im Wesentlichen eine Kombination von mehreren Bandpassfiltern (Filter für bestimmte Frequenzbereiche) dar und ist im einfachsten Fall aus mehreren Spulen und Kondensatoren aufgebaut.
 
 ### Audio Routing
-![versuch4-audio-routing.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%204/versuch4-audio-routing.jpg)<br />
+![versuch4-audio-routing.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%204/versuch4-audio-routing.jpg)<br /><br />
 `// GUItool: begin automatically generated code`<br />
 `AudioInputI2S            lineIn;         //xy=349,269`<br />
 `AudioFilterBiquad        biquadLowpassRight;        //xy=587,189`<br />
