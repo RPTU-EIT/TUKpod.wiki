@@ -5,11 +5,6 @@ Dieser soll ausschließlich die tiefen Frequenzen unter einer bestimmten Grenzfr
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br /><br />
 ![versuch3-audio-routing.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%203/versuch3-audio-routing.jpg)
 
-`#include <Wire.h>`<br />
-`#include <SPI.h>`<br />
-`#include <SD.h>`<br />
-`#include <SerialFlash.h>`<br />
-
 `// GUItool: begin automatically generated code`<br />
 `AudioInputI2S            lineIn;           //xy=204,157`<br />
 `AudioFilterBiquad        biquad1;        //xy=363,136`<br />
