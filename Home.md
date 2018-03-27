@@ -1,11 +1,16 @@
-TUKpod - dein eigener smarter WLAN-Lautsprecher
 
-Dieses Projekt ist im Rahmen des Orientierungsstudienprogramms TUKzero der TU Kaiserslautern entstanden. Hier gibt es die gesamte Dokumentation dazu.
+### TUKpod - Dein eigener smarter WLAN-Lautsprecher
 
+Dieses Projekt ist im Rahmen des Orientierungsstudienprogramms TUKzero der TU Kaiserslautern entstanden. Hier gibt es die gesamte Dokumentation dazu. Gerne bist Du dazu eingeladen Dich durch die Schritt-für-Schritt-Anleitungen durchzuarbeiten und Dir am Ende Deinen eigenen smarten Lautsprecher selbst zu designen. Alles was du zum Start benötigst haben wir in einer Materialliste dokumentiert. Diese ist in der Sidebar zu finden. Wir hoffen Dir damit einen kleinen Einblick in die Welt der Elektrotechnik/Informatik bieten zu können. Falls wir Dein Interesse an einem Studium geweckt haben bist Du gerne dazu eingeladen, Dich mit uns in Verbindung zu setzen. Wir freuen uns auf Dich.<br />
+Nun wünschen wir Dir eine Menge Spaß und natürlich viel Erfolg! 
+<br />
+<br />
+#### Projektüberblick
+Der TUKpod besteht im Wesentlichen aus zwei großen Komponenten, die sich die beiden Fachbereiche Elektrotechnik und Informatik aufgeteilt haben. <br />
+Die Elektrotechnik befasst sich mit der Verarbeitung der Signale in diesem Fall sind es elektrische Wellen, die durch einen Input (beispielsweise von Deinem Smartphone) zu den Lautsprechern gelangen müssen und den entsprechenden Ton ausgeben sollen. Eine Lautsprecherbox besitzt allgemein einen Hochtöner, einen Tieftöner und einen Mitteltöner. Jeder dieser drei Lautsprecher ist für einen bestimmten Frequenzbereich optimiert. Wir müssen also dafür sorgen, dass das Signal, je nach Frequenz, später zum richtigen Lautsprecher gelangt. Hierzu gibt es eine Frequenzweiche. Sie besitzt einen Tiefpassfilter, einen Hochpassfilter und einen Bandpassfilter. In einzelnen Versuchen wirst Du später ihre Funktionsweise näher kennenlernen. Um dies zu realisieren arbeiten wir mit einem Teensy 3.5 USB Mikroconroller Entwicklungsboard und dem passenden Audioshield. Das Board lässt sich mit C programmieren. Zusätzlich gibt es das Audio System Design Tool, welches die Erstellung des Codes erleichtert. Du durchläufst zu Beginn ein Installationstutorial, sowie eine Einführung in die Entwicklungsumgebung. Nachdem du ein erstes Testprogramm ausgeführt hast, sollst du in mehreren Versuchen ein näheres Verständnis für einzelne Komponenten erlangen. Zuletzt werden die einzelnen Komponenten zur Lautsprecherbox zusammengesetzt. 
 
 TODO:
 * Projektüberblick
 * technische Dokumentation
 * Stücklisten / Materiallisten
 * konkrete Aufgaben mit Schritt-für-Schritt-Anleitungen
-
