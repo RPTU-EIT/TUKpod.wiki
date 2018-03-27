@@ -1,5 +1,7 @@
 # Erste Schritte
 ## Hardware
+Dies haben wir für Dich bereits vorbereitet, wir bitten Dich jedoch Dir das trotzdem anzuschauen um ein besseres Verständnis für den Aufbau zu erlangen. <br />
+<br />
 Teensy 3.5 ([https://www.pjrc.com/store/teensy35.html](https://www.pjrc.com/store/teensy35.html))<br />
 * Anlöten der Pin Header (Teensy und AudioShield)<br />
   ![pin-header.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/teensy%20setup/pin-header.jpg)
@@ -11,16 +13,25 @@ Teensy 3.5 ([https://www.pjrc.com/store/teensy35.html](https://www.pjrc.com/stor
 
 ## Software
 ### Herunterladen der benötigten Dateien
-* Teensy Loader Programm [https://www.pjrc.com/teensy/loader.html](https://www.pjrc.com/teensy/loader.html)
-* Arduino IDE [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software) (Version: 1.8.5)
-* Teensyduino [https://www.pjrc.com/teensy/td_download.html](https://www.pjrc.com/teensy/td_download.html) (Version: 1.41)
+* **Teensy Loader Programm:** <br />
+Klicke bitte auf den folgenden Link und lade dir das Teenys Loader Programm herunter: [https://www.pjrc.com/teensy/loader.html](https://www.pjrc.com/teensy/loader.html) 
+* **Arduino IDE:** <br />
+Lade das Programm bitte unter folgendem Link herunter: [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software) (Version: 1.8.5)
+* **Teensyduino:** <br />
+Lade bitte unter dem folgenden Link das Teensyduino Add-on: [https://www.pjrc.com/teensy/td_download.html](https://www.pjrc.com/teensy/td_download.html) (Version: 1.41)
 ### Installation
-* Arduino IDE installieren
-* Teensyduino installieren
+* **Arduino IDE:** <br />
+Zuerst musst Du die Arduino IDE installieren. Hierzu öffnest Du bitte das geladene Programm und befolgst anschließend die Vorgaben des Installationsprogramms.
+* **Teensyduino installieren:**
   * Windows: 
-    * Bei “Select Arduino Folder” das Arduino Installations Verzeichniss angeben<br />
+    *   -------Bilder einfügen-------
+
+Bei “Select Arduino Folder” das Arduino Installations Verzeichniss angeben<br />
       (z.B: „C:/Program Files (x86)/Arduino/“)
     * Alle Libraries installieren lassen
+
+        -------zusätzlich für Mac---------
+
 ### Einrichten der Arduino IDE
 Ausführliche Anleitung: [https://www.pjrc.com/teensy/td_usage.html](https://www.pjrc.com/teensy/td_usage.html)
 * Tools/Werkzeuge -> Board -> Teensy3.5 auswählen
