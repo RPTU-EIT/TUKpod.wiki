@@ -1,0 +1,1 @@
+Das [Audio System Design Tool](https://www.pjrc.com/teensy/gui/index.html) ermöglicht die einfache Konfiguration des Teensys und dem AudioShield
