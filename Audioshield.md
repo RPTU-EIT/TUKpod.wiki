@@ -1,6 +1,7 @@
 ### PJRC Store
 [https://www.pjrc.com/store/teensy3_audio.html](https://www.pjrc.com/store/teensy3_audio.html)
-
+* 16 bit
+* 44.1 kHz sample rate
 ### Schematics
 ![https://www.pjrc.com/store/teensy3_audio_pins.png](https://www.pjrc.com/store/teensy3_audio_pins.png)
 ![https://www.pjrc.com/store/schematic_audio2.gif](https://www.pjrc.com/store/schematic_audio2.gif)
