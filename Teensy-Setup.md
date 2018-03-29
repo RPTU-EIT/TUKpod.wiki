@@ -4,11 +4,11 @@ Dies haben wir für Dich bereits vorbereitet, wir bitten Dich jedoch Dir das tro
 <br />
 Teensy 3.5 ([https://www.pjrc.com/store/teensy35.html](https://www.pjrc.com/store/teensy35.html))<br />
 * Anlöten der Pin Header (Teensy und AudioShield)<br />
-  ![pin-header.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/teensy%20setup/pin-header.jpg)
-![teensy3_5-top.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/teensy%20setup/teensy3_5-top.jpg)<br />
-![audioshield-bottom.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/teensy%20setup/audioshield-bottom.jpg)
+  ![pin-header.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/teensy%20setup/pin-header.jpg)
+![teensy3_5-top.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/teensy%20setup/teensy3_5-top.jpg)<br />
+![audioshield-bottom.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/teensy%20setup/audioshield-bottom.jpg)
 * Teensy und AudioShield auf Steckboard befestigen<br />
-![teensy-audioShield-breadboard.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/teensy%20setup/teensy-audioShield-breadboard.jpg)
+![teensy-audioShield-breadboard.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/teensy%20setup/teensy-audioShield-breadboard.jpg)
 * Teensy mit einem micro USB Kabel anschließen
 
 ## Software
