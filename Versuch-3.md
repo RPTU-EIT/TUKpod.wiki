@@ -3,7 +3,7 @@ Dieser soll ausschließlich die tiefen Frequenzen unter einer bestimmten Grenzfr
 
 ### Audio Routing
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br /><br />
-![versuch3-audio-routing.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%203/versuch3-audio-routing.jpg)
+![versuch3-audio-routing.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%203/versuch3-audio-routing.jpg)
 
 `// GUItool: begin automatically generated code`<br />
 `AudioInputI2S            lineIn;           //xy=204,157`<br />
