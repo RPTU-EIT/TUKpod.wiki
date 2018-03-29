@@ -5,7 +5,7 @@ Es werden zwei sinusförmige Signale mit den Frequenzen 300Hz und 600Hz vom Teen
 Versuch 1 ist geeignet, um die Signale visuell mit einem Oszilloskop darzustellen.
 ### Audio Routing
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
-![versuch1-audio-routing.jpg](https://github.com/TUK-EIT/tukpod/blob/dev/wiki/versuch%201/versuch1-audio-routing.jpg)<br />
+![versuch1-audio-routing.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%201/versuch1-audio-routing.jpg)<br />
 `// GUItool: begin automatically generated code`<br />
 `AudioSynthWaveform       waveform1;      //xy=500,300`<br />
 `AudioOutputI2S           audioOut;       //xy=700,300`<br />
