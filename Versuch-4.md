@@ -42,8 +42,8 @@ Methode:
   * Lowpass mit 400Hz und Q 0.7
   * Highpass mit 5000Hz und Q 0.7
   * Lowpass mit 400Hz, Highpass mit 5000Hz jeweils mit Q 0.7
-* Spektralanalyse mit Audacity
-* Überlagerung der Diagramme mithilfe von GIMP
+* Spektralanalyse mit [audacity](https://www.audacityteam.org/)
+* Überlagerung der Diagramme mithilfe von [GIMP](https://www.gimp.org/)
 
 **Lowpass 400Hz:**<br />
 ![spektrum-lowpass-400hz.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%204/ueberlagerung/spektrum-lowpass-400hz.jpg)<br /><br />
