@@ -2,7 +2,7 @@
 ## Hardware
 Dies haben wir für Dich bereits vorbereitet, wir bitten Dich jedoch Dir das trotzdem anzuschauen um ein besseres Verständnis für den Aufbau zu erlangen. <br />
 <br />
-Teensy 3.5 ([https://www.pjrc.com/store/teensy35.html](https://www.pjrc.com/store/teensy35.html))<br />
+[Teensy 3.5](https://github.com/TUK-EIT/tukpod/wiki/Teensy-3.5)<br />
 * Anlöten der Pin Header (Teensy und AudioShield)<br />
   ![pin-header.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/teensy%20setup/pin-header.jpg)
 ![teensy3_5-top.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/teensy%20setup/teensy3_5-top.jpg)<br />
