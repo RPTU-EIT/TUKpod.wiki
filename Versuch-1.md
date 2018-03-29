@@ -15,6 +15,7 @@ Versuch 1 ist geeignet, um die Signale visuell mit einem Oszilloskop darzustelle
 `// GUItool: end automatically generated code`<br />
 
 ### Code:<br />
+[https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_1/Versuch_1.ino](https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_1/Versuch_1.ino)
 
 `//Versuch 1`<br />
 `#include <Audio.h>`<br />
