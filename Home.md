@@ -1,7 +1,7 @@
 
 ### TUKpod - Dein eigener smarter WLAN-Lautsprecher
 
-Dieses Projekt ist im Rahmen des Orientierungsstudienprogramms [TUKzero](https://www.uni-kl.de/TUKzero/) der TU Kaiserslautern entstanden. Hier gibt es die gesamte Dokumentation dazu. Gerne bist Du dazu eingeladen Dich durch die Schritt-für-Schritt-Anleitungen durchzuarbeiten und Dir am Ende Deinen eigenen smarten Lautsprecher selbst zu designen. Alles was du zum Start benötigst haben wir in einer [Materialliste](https://github.com/TUK-EIT/tukpod/blob/master/material.txt) dokumentiert. Diese ist in der Sidebar zu finden. Wir hoffen Dir damit einen kleinen Einblick in die Welt der Elektrotechnik/Informatik bieten zu können. Falls wir Dein Interesse an einem Studium geweckt haben bist Du gerne dazu eingeladen, Dich mit uns in Verbindung zu setzen. Wir freuen uns auf Dich.<br />
+Dieses Projekt ist im Rahmen des Orientierungsstudienprogramms [TUKzero](https://www.uni-kl.de/TUKzero/) der TU Kaiserslautern entstanden. Hier gibt es die gesamte Dokumentation dazu. Gerne bist Du dazu eingeladen Dich durch die Schritt-für-Schritt-Anleitungen durchzuarbeiten und Dir am Ende Deinen eigenen smarten Lautsprecher selbst zu designen. Alles was du zum Start benötigst haben wir in einer [Materialliste](https://github.com/TUK-EIT/tukpod/wiki/Materialliste) dokumentiert. Diese ist in der Sidebar zu finden. Wir hoffen Dir damit einen kleinen Einblick in die Welt der Elektrotechnik/Informatik bieten zu können. Falls wir Dein Interesse an einem Studium geweckt haben bist Du gerne dazu eingeladen, Dich mit uns in Verbindung zu setzen. Wir freuen uns auf Dich.<br />
 Nun wünschen wir Dir eine Menge Spaß und natürlich viel Erfolg! 
 <br />
 <br />
