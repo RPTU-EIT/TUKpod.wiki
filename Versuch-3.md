@@ -1,4 +1,4 @@
-In Versuch 3 wollen wir mithilfe eines Filters einen Tiefpass erstellen. 
+In Versuch 3 wollen wir mithilfe eines [Filters](https://en.wikipedia.org/wiki/Audio_filter) einen Tiefpass erstellen. 
 Dieser soll ausschließlich die tiefen Frequenzen unter einer bestimmten Grenzfrequenz passieren lassen.
 
 ### Audio Routing
