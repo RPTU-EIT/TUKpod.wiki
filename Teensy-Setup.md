@@ -12,25 +12,10 @@ Dies haben wir für Dich bereits vorbereitet, wir bitten Dich jedoch Dir das tro
 * Teensy mit einem micro USB Kabel anschließen
 
 ## Software
-### Herunterladen der benötigten Dateien
-* **Teensy Loader Programm:** <br />
-Klicke bitte auf den folgenden Link und lade dir das Teenys Loader Programm herunter: [https://www.pjrc.com/teensy/loader.html](https://www.pjrc.com/teensy/loader.html) 
-* **Arduino IDE:** <br />
-Lade das Programm bitte unter folgendem Link herunter: [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software) (Version: 1.8.5)
-* **Teensyduino:** <br />
-Lade bitte unter dem folgenden Link das Teensyduino Add-on: [https://www.pjrc.com/teensy/td_download.html](https://www.pjrc.com/teensy/td_download.html) (Version: 1.41)
-### Installation
-* **Arduino IDE:** <br />
-Zuerst musst Du die Arduino IDE installieren. Hierzu öffnest Du bitte das geladene Programm und befolgst anschließend die Vorgaben des Installationsprogramms.
-* **Teensyduino installieren:**
-  * Windows: 
-    *   -------Bilder einfügen-------
-
-Bei “Select Arduino Folder” das Arduino Installations Verzeichniss angeben<br />
-      (z.B: „C:/Program Files (x86)/Arduino/“)
-    * Alle Libraries installieren lassen
-
-        -------zusätzlich für Mac---------
+Eine ausführliche Anleitung für dein Betriebsystem findest du auf den verlinkten Seiten: <br />
+* [Windows](https://github.com/TUK-EIT/tukpod/wiki/Windows)
+* [Linux/Ubuntu](https://github.com/TUK-EIT/tukpod/wiki/Linux-Ubuntu)
+* [MacOS](https://github.com/TUK-EIT/tukpod/wiki/macOS)
 
 ### Einrichten der Arduino IDE
 Ausführliche Anleitung: [https://www.pjrc.com/teensy/td_usage.html](https://www.pjrc.com/teensy/td_usage.html)
