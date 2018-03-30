@@ -1,5 +1,4 @@
-In Versuch 2 soll der analoge Line-In Input an den Teensy angeschlossen werden und dann über das AudioShield augegeben werden Line-Out (Druchschleifen). Dabei werden keine Veränderungen am Signal vorgenommen.<br />
-[https://www.pjrc.com/store/teensy3_audio.html](https://www.pjrc.com/store/teensy3_audio.html)<br />
+In Versuch 2 soll der analoge Line-In Input an den Teensy angeschlossen werden und dann über das [AudioShield](https://github.com/TUK-EIT/tukpod/wiki/Audioshield) augegeben werden Line-Out (Druchschleifen). Dabei werden keine Veränderungen am Signal vorgenommen.<br />
 
 ![audioshield-top.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%202/audioshield-top.jpg)
 
