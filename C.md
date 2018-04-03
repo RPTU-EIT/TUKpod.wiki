@@ -1,4 +1,4 @@
-[C++](https://en.wikipedia.org/wiki/C%2B%2B) ist als Erweiterung der Programmiersprache [c](https://de.wikipedia.org/wiki/C_(Programmiersprache)) entwickelt worden.
+[C++](https://en.wikipedia.org/wiki/C%2B%2B) ist als Erweiterung der Programmiersprache [C](https://de.wikipedia.org/wiki/C_(Programmiersprache)) entwickelt worden.
 ### Links
 Teensy Libary: [https://github.com/PaulStoffregen/cores/tree/master/teensy3](https://github.com/PaulStoffregen/cores/tree/master/teensy3)<br />
 Teensy Audio Library: [https://github.com/PaulStoffregen/Audio](https://github.com/PaulStoffregen/Audio)<br />
