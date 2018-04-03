@@ -1,4 +1,3 @@
-### Beschreibung
 Der Audio Adapter ermöglicht es dir, deinen Teensy in einen hochqualitatives (16 bit, 44.1 kHz) audio Gerät zu verwandeln. Es bietet unter anderem einen stereo Kopfhörer und LineOut Ausgang und einen stereo LineIn oder mono  Mikrofon Eingang.
 
 Desweiteren kannst du den Audio Adapter mit den vielfältigen Audio Effekten und Routing Möglichkeiten nutzen, um somit eine vielzahl an audio Projekten zu realisieren. Z.B. kannst du mehrere Musikdateien abspielen, Synthesizer Effecte erzeugen, mehrere Eingänge miteinander mischen oder Effekt (Delay, ...) hinzufügen.
