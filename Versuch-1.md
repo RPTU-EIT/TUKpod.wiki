@@ -1,8 +1,8 @@
 **Ziel**: _Erlernen des Umgangs mit dem_ [_Audio System Design Tool_](https://www.pjrc.com/teensy/gui/index.html) _und der_ [_Arduino IDE_](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE) <br />
 ### Übersicht
-* [Beschreibung](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1/_edit#audio-routing)
-* [Audio Routing](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1/_edit#audio-routing)
-* [Arduino IDE](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1/_edit#code)
+* [Beschreibung](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1#beschreibung)
+* [Audio Routing](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1#audio-routing)
+* [Arduino IDE](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1#code)
 * Upload zum Teensy<br />
 
 ### Beschreibung
