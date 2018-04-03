@@ -6,12 +6,12 @@ Die Konfiguration der Audio Streams wird durch das [Audio System Design Tool](ht
 ### PJRC Store
 Erworben werden kann der Audio Adapter unter: [https://www.pjrc.com/store/teensy3_audio.html](https://www.pjrc.com/store/teensy3_audio.html)
 
+### Ein- und Ausgänge
+Eine Dokumentation findet sich unter: [https://github.com/PaulStoffregen/Audio#supported-hardware](https://github.com/PaulStoffregen/Audio#supported-hardware)
+
 ### Technische Zeichnungen
 ![https://www.pjrc.com/store/teensy3_audio_pins.png](https://www.pjrc.com/store/teensy3_audio_pins.png)
 ![https://www.pjrc.com/store/schematic_audio2.gif](https://www.pjrc.com/store/schematic_audio2.gif)
 ![https://www.pjrc.com/store/teensy3_audio_back.jpg](https://www.pjrc.com/store/teensy3_audio_back.jpg)<br />
 -> Line In siehe:<br />
 ![https://github.com/TUK-EIT/tukpod/raw/master/wiki/versuch%202/audioshield-top.jpg](https://github.com/TUK-EIT/tukpod/raw/master/wiki/versuch%202/audioshield-top.jpg)
-
-### Ein- und Ausgabe
-Eine Dokumentation findet sich unter: [https://github.com/PaulStoffregen/Audio#supported-hardware](https://github.com/PaulStoffregen/Audio#supported-hardware)
