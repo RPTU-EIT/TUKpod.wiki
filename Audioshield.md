@@ -1,8 +1,11 @@
+### Beschreibung
+Der Audio Adapter ermöglicht es dir, deinen Teensy in einen hochqualitatives (16 bit, 44.1 kHz) audio Gerät zu verwandeln. Es bietet unter anderem einen stereo Kopfhörer und LineOut Ausgang und einen stereo LineIn oder mono  Mikrofon Eingang.
+
+Desweiteren kannst du den Audio Adapter mit den vielfältigen Audio Effekten und Routing Möglichkeiten nutzen, um somit eine vielzahl an audio Projekten zu realisieren. Z.B. kannst du mehrere Musikdateien abspielen, Synthesizer Effecte erzeugen, mehrere Eingänge miteinander mischen oder Effekt (Delay, ...) hinzufügen.
 ### PJRC Store
-[https://www.pjrc.com/store/teensy3_audio.html](https://www.pjrc.com/store/teensy3_audio.html)
-* 16 bit
-* 44.1 kHz sample rate
-### Schematics
+Erworben werden kann der Audio Adapter unter: [https://www.pjrc.com/store/teensy3_audio.html](https://www.pjrc.com/store/teensy3_audio.html)
+
+### Technische Zeichnungen
 ![https://www.pjrc.com/store/teensy3_audio_pins.png](https://www.pjrc.com/store/teensy3_audio_pins.png)
 ![https://www.pjrc.com/store/schematic_audio2.gif](https://www.pjrc.com/store/schematic_audio2.gif)
 ![https://www.pjrc.com/store/teensy3_audio_back.jpg](https://www.pjrc.com/store/teensy3_audio_back.jpg)<br />
