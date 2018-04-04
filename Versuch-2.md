@@ -1,13 +1,15 @@
-**Ziel**: _Ausgabe eines externen audio Signals_
+**Ziel**: _Ausgabe eines externen audio Signals und Verwendung eines Poti zu Steuerung der Lautstärke_
 ### Übersicht
-
+* [Beschreibung](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2#beschreibung)
+* [Audio Routing](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2#audio-routing)
+* [Code](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2#code)
 ### Beschreibung
-In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...) an unseren Teensy anschließen und das Signal ohne Veränderung am Kopfhörer Ausgang ausgeben. Dies ist der nächste Schritt in für unseren tukpod.
+In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...) an unseren Teensy anschließen und das Signal ohne Veränderung am Kopfhörer Ausgang ausgeben. Zudem möchten wir ein Potentiometer nutzen, um die Lautstärke am Kopfhörer Ausgang zu steuern.<br />
 
-
+Der Line In Eingang am AudioShield wurde in der unteren Grafik markiert. Details zum Anschluss finden sich unter: [https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen](https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen)
 ![audioshield-top.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%202/audioshield-top.jpg)<br />
-Details: [https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen](https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen)
-### Audio Routing <br />
+
+### Audio Routing<br />
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br /><br />
 ![versuch2-audio-passThroughStereo.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%202/versuch2-audio-passThroughStereo.jpg)<br />
 `// GUItool: begin automatically generated code`<br />
@@ -20,4 +22,14 @@ Details: [https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnun
 
 ### Code
 [https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_2/Versuch_2.ino](https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_2/Versuch_2.ino)<br />
-Der Code ist im Vergleich zum Code aus Versuch 1 deutlich übersichtlicher. Mit `audioShield.inputSelect(AUDIO_INPUT_LINEIN)` setzen wir den Input des audioShields auf den LineIn Input.
+Damit wir den Poti nutzen können, werden zuerst zwei Variablen festgelegt.
+* Mit `int volumePin = A12` legen wir den physischen Pin am Teensy fest (hier [A12](https://github.com/TUK-EIT/tukpod/wiki/Teensy-3.5#pin-assignment))
+* Mit `float maxVolume = 0.7` setzen wir eine Lautstärken Obergrenze.<br />
+
+Damit unser Teensy jetzt weiß, wie er mit Pin A12 arbeiten kann, setzen wir mit der Zeile `pinMode(volumePin, INPUT)` den Modus auf INPUT. D.h. wir messen die Spannung an Pin A12. <br />
+
+In der `loop()` Funktion überprüfen wir jetzt alle 20ms, ob am Lautstärkeregler gedreht wurde. Um dies festzustellen, speichern wir den aktuellen Wert des Eingangs in einer Variable `vol = analogRead(volumePin)`. Unsere Variable sollte nun Werte im Bereich zwischen 0 und 1023 haben. Um dies zu erzwingen nutzen wir die Funktion `constrain(vol, 0, 1023)` damit wir wirklich nur Wert zwischen 0 und 1023 bekommen. [https://www.arduino.cc/reference/en/language/functions/math/constrain/](https://www.arduino.cc/reference/en/language/functions/math/constrain/)<br />
+
+Da wir aber die Lautstärke im Bereich zwischen 0 bis 1 benötigen (nachzulesen [https://www.pjrc.com/teensy/gui/index.html?info=AudioControlSGTL5000](https://www.pjrc.com/teensy/gui/index.html?info=AudioControlSGTL5000), rechte Spalte: _volume(level)_) transformieren wir den Wert mit `(vol/1023)*maxVolume` auf den passenden Wertebereich (hier 0 bis 0.7).<br />
+
+Anschließend setzen wir mit `audioShield.volume(vol)` die Kopfhörer Lautstärke auf den passenden Wert.
