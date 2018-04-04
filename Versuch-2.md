@@ -1,7 +1,12 @@
-In Versuch 2 soll der analoge Line-In Input an den Teensy angeschlossen werden und dann über das [AudioShield](https://github.com/TUK-EIT/tukpod/wiki/Audioshield) augegeben werden Line-Out (Druchschleifen). Dabei werden keine Veränderungen am Signal vorgenommen.<br />
+**Ziel**: _Ausgabe eines externen audio Signals_
+### Übersicht
 
-![audioshield-top.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%202/audioshield-top.jpg)
+### Beschreibung
+In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...) an unseren Teensy anschließen und das Signal ohne Veränderung am Kopfhörer Ausgang ausgeben. Dies ist der nächste Schritt in für unseren tukpod.
 
+
+![audioshield-top.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%202/audioshield-top.jpg)<br />
+Details: [https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen](https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen)
 ### Audio Routing <br />
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br /><br />
 ![versuch2-audio-passThroughStereo.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%202/versuch2-audio-passThroughStereo.jpg)<br />
@@ -14,4 +19,5 @@ In Versuch 2 soll der analoge Line-In Input an den Teensy angeschlossen werden u
 `// GUItool: end automatically generated code`<br />
 
 ### Code
-[https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_2/Versuch_2.ino](https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_2/Versuch_2.ino)
+[https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_2/Versuch_2.ino](https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_2/Versuch_2.ino)<br />
+Der Code ist im Vergleich zum Code aus Versuch 1 deutlich übersichtlicher. Mit `audioShield.inputSelect(AUDIO_INPUT_LINEIN)` setzen wir den Input des audioShields auf den LineIn Input.
