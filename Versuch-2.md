@@ -4,7 +4,7 @@
 * [Audio Routing](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2#audio-routing)
 * [Code](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2#code)
 ### Beschreibung
-In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...) an unseren Teensy anschließen und das Signal ohne Veränderung am Kopfhörer Ausgang ausgeben. Zudem möchten wir ein Potentiometer nutzen, um die Lautstärke am Kopfhörer Ausgang zu steuern.<br />
+In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...) an unseren Teensy anschließen und das Signal ohne Veränderung am Kopfhörer Ausgang ausgeben. Zudem möchten wir ein [Potentiometer](https://github.com/TUK-EIT/tukpod/wiki/Potentiometer) nutzen, um die Lautstärke am Kopfhörer Ausgang zu steuern.<br />
 
 Der Line In Eingang am AudioShield wurde in der unteren Grafik markiert. Details zum Anschluss finden sich unter: [https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen](https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen)
 ![audioshield-top.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%202/audioshield-top.jpg)<br />
