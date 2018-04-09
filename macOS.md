@@ -10,6 +10,6 @@ Klicke bitte auf den folgenden Link und lade dir das Teenys Loader Programm heru
 ### Installation
 * **Arduino IDE:** <br />
 Zuerst musst Du die Arduino IDE installieren. Hierzu öffnest Du das zuvor heruntergeladene Programm und befolgst anschließend die Vorgaben des Installationsprogramms.
-* Teensyduino installieren: <br />
+* **Teensyduino installieren:** <br />
 Bei Aufforderung den Ordner "Downloads" wählen und "Arduino" anklicken. 
 Nun alle Libraries installieren lassen.
