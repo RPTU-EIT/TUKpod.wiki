@@ -8,3 +8,8 @@ Lade bitte unter dem folgenden Link das Teensyduino Add-on: [https://www.pjrc.co
 Klicke bitte auf den folgenden Link und lade dir das Teenys Loader Programm herunter: [https://www.pjrc.com/teensy/loader.html](https://www.pjrc.com/teensy/loader.html) 
 
 ### Installation
+* **Arduino IDE:** <br />
+Zuerst musst Du die Arduino IDE installieren. Hierzu öffnest Du das zuvor heruntergeladene Programm und befolgst anschließend die Vorgaben des Installationsprogramms.
+* Teensyduino installieren: <br />
+Bei Aufforderung den Ordner "Downloads" wählen und "Arduino" anklicken. 
+Nun alle Libraries installieren lassen.
