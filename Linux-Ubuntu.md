@@ -14,7 +14,7 @@ Klicke bitte auf den folgenden Link und lade dir das Teenys Loader Programm heru
 (**aufgrund von updates können sich die Dateinamen geändert haben. Stand 29.03.2018**)<br />
 * **Vorbereitungen:**<br />
 Einen neuen Ordner erstellen:<br />
-`mkdir Dpcuments/teensy`<br /><br />
+`mkdir Documents/teensy`<br /><br />
 Die heruntergeladenen Dateien in den erstellten Ordner verschieben:<br />
 `mv Downloads/49-teensy.rules Documents/teensy`<br />
 `mv Downloads/arduino-1.8.5-linux64.tar.xz Documents/teensy`<br />
