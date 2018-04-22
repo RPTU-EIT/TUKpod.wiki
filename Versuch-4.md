@@ -36,7 +36,7 @@ Diese soll einmal tiefe Frequenzen, hohe Frequenzen und mittlere Frequenzen filt
 `// GUItool: end automatically generated code`<br />
 
 ### Code
-[https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_4/Versuch_4.ino](https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_4/Versuch_4.ino)
+[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino)
 
 ### Spektralanalyse
 Um zu testen, ob unsere digitalen Filter funktioniert haben, wollen wir eine [Spektralanalyse](https://de.wikipedia.org/wiki/Spektrumanalysator) durchführen.
