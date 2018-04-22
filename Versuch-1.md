@@ -48,7 +48,7 @@ Nun können wir anfangen unseren Teensy zu programmieren. Dazu öffnen wir die [
    5. Mit `waveform1.begin(0.4, 300, WAVEFORM_SINE)` starten wir das Sinusförmige Geräusch mit  einer Frequenz von 300 Hz und mit Sinus Form. Andere Formen sind: WAVEFORM_SINE, WAVEFORM_SAWTOOTH, WAVEFORM_SQUARE, WAVEFORM_TRIANGLE, ...<br />Änderung des Form Parameters können mithilfe eine Oszilloskops beobachtet werden.
 3. In der `loop()` Funktion kümmern wir uns um unser "Martinshorn".<br /> Dazu nutzen wir den Befehl `waveform1.frequency()` und `delay()`. Mit dem Befehl `waveform1.frequency(300)` setzen wir die Frequenz auf 300 Hz und mit delay(1000) verzögern wir die Ausführung des nächsten Befehls um 1000ms. Durch Nutzung dieser zwei Befehle erhalten wir zwei abwechselnde Töne mit 300HZ und 600Hz, die nach 1 Sekunde wechselt.
 
-Die Datei ist unter [https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_1/Versuch_1.ino](https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_1/Versuch_1.ino) gespeichert.
+Die Datei ist unter [https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example1.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example1.ino) gespeichert.
 Das Programm sollte nun wie folgt aussehen: <br />
 
 `//Versuch 1`<br />
