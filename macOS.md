@@ -1,4 +1,4 @@
-[![YouTube Video Link](images/video-thumbnails/ubuntu-thumbnail.jpg)](https://www.youtube.com/watch?v=qNiQO47vEN4)
+[![YouTube Video Link](images/video-thumbnails/macos-thumbnail.jpg)](https://www.youtube.com/watch?v=qNiQO47vEN4)
 ### Herunterladen der benötigten Dateien
 * **Arduino IDE:** <br />
 Lade das Programm bitte unter folgendem Link herunter: [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software) (Version: 1.8.5)
