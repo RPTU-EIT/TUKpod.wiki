@@ -21,7 +21,7 @@ Der Line In Eingang am AudioShield wurde in der unteren Grafik markiert. Details
 `// GUItool: end automatically generated code`<br />
 
 ### Code
-[https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_2/Versuch_2.ino](https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_2/Versuch_2.ino)<br />
+[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example2.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example2.ino)<br />
 Damit wir den Poti nutzen können, werden zuerst zwei Variablen festgelegt.
 * Mit `int volumePin = A12` legen wir den physischen Pin am Teensy fest (hier [A12](https://github.com/TUK-EIT/tukpod/wiki/Teensy-3.5#pin-assignment))
 * Mit `float maxVolume = 0.7` setzen wir eine Lautstärken Obergrenze.<br />
