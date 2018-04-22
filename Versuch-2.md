@@ -7,11 +7,11 @@
 In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...) an unseren Teensy anschließen und das Signal ohne Veränderung am Kopfhörer Ausgang ausgeben. Zudem möchten wir ein [Potentiometer](https://github.com/TUK-EIT/tukpod/wiki/Potentiometer) nutzen, um die Lautstärke am Kopfhörer Ausgang zu steuern.<br />
 
 Der Line In Eingang am AudioShield wurde in der unteren Grafik markiert. Details zum Anschluss finden sich unter: [https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen](https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen)
-![audioshield-top.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%202/audioshield-top.jpg)<br />
+![audioshield-top.jpg](images/versuch%202/audioshield-top.jpg)<br />
 
 ### Audio Routing<br />
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br /><br />
-![versuch2-audio-passThroughStereo.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%202/versuch2-audio-passThroughStereo.jpg)<br />
+![versuch2-audio-passThroughStereo.jpg](images/versuch%202/versuch2-audio-passThroughStereo.jpg)<br />
 `// GUItool: begin automatically generated code`<br />
 `AudioInputI2S            lineIn;         //xy=830`<br />
 `AudioOutputI2S           audioOut;       //xy=980`<br />

@@ -22,7 +22,7 @@ Zunächst müssen wir uns Gedanken über das "Audio System" machen. Damit wir ni
 
 Nachdem wir jeden dieser Bausteine per Drag'n'Drop in unseren Arbeitsbereich gezogen haben und jeden passend benannt haben, können wir nun die einzelnen Bausteine miteinander verbinden. Da wir bei einem einzelnen Ton nicht auf Stereo achten, können wir beiden Channel unseres Ausgangs (audioOut) dasselbe Signal (waveform1) zuordnen.<br />
 Nun sind wir mit dem erstellen unseres ersten Audio Systems fertig und klicken oben auf Export. Es öffnet sich nun ein Fenster, indem wir aufgefordet werden mit STRG+C den C++ Code zu kopieren: <br />
-![versuch1-audio-routing.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%201/versuch1-audio-routing.jpg)<br />
+![versuch1-audio-routing.jpg](images/versuch%201/versuch1-audio-routing.jpg)<br />
 `#include <Audio.h>`<br />
 `#include <Wire.h>`<br />
 `#include <SPI.h>`<br />
@@ -87,7 +87,7 @@ Nun wollen wir unseren Code auf den Teensy hochladen. Doch wir dies tun können,
 1. Zuerst wird der Teensy über ein USB Kabel mit einem Computer verbunden. 
 2. [Überprüft](https://github.com/TUK-EIT/tukpod/wiki/Teensy-Setup#einrichten-der-arduino-ide) nun, ob das richtige Board und der richtige Port (hinter dem richtigen Port steht "_Teensy_") ausgewählt sind
 3. Nun kannst du aus [Hochladen](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE#kompilieren-und-hochladen) drücken
-4. **ACHTUNG:** _Vorsicht beim Umgang mit Lautsprechern und Teensys. Bei einer falschen Einstellung(Lautstärke, Frequenz, etc ...) kann das Signal sehr lauter und unangenehm sein!_<br />Jetzt könnt ihr ein 3,5 mm Klinke Kabel an den Audio Ausgang des AudioShields anschließen und testen, ob das "Martinshorn" funktioniert.<br />![https://raw.githubusercontent.com/TUK-EIT/tukpod/master/wiki/teensy%20setup/teensy-audioShield-breadboard.jpg](https://raw.githubusercontent.com/TUK-EIT/tukpod/master/wiki/teensy%20setup/teensy-audioShield-breadboard.jpg)
+4. **ACHTUNG:** _Vorsicht beim Umgang mit Lautsprechern und Teensys. Bei einer falschen Einstellung(Lautstärke, Frequenz, etc ...) kann das Signal sehr lauter und unangenehm sein!_<br />Jetzt könnt ihr ein 3,5 mm Klinke Kabel an den Audio Ausgang des AudioShields anschließen und testen, ob das "Martinshorn" funktioniert.<br />![images/teensy%20setup/teensy-audioShield-breadboard.jpg](images/teensy%20setup/teensy-audioShield-breadboard.jpg)
 
 
 Sollten beim Kompilieren Fehler aufgetreten sein, überprüft, ob alle Klammern `{`, `}` richtig gesetzt wurden und ob alle Anweisungen durch ein Semikolon `;` abgeschlossen wurden.

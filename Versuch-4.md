@@ -5,7 +5,7 @@ Diese soll einmal tiefe Frequenzen, hohe Frequenzen und mittlere Frequenzen filt
 
 ### Audio Routing
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
-![versuch4-audio-routing.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%204/versuch4-audio-routing.jpg)<br /><br />
+![versuch4-audio-routing.jpg](images/versuch%204/versuch4-audio-routing.jpg)<br /><br />
 `// GUItool: begin automatically generated code`<br />
 `AudioInputI2S            lineIn;         //xy=349,269`<br />
 `AudioFilterBiquad        biquadLowpassRight;        //xy=587,189`<br />
@@ -50,11 +50,11 @@ Methode:
 * Graphische Überlagerung der Diagramme mithilfe von [GIMP](https://www.gimp.org/)
 
 **Lowpass 400Hz:**<br />
-![spektrum-lowpass-400hz.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%204/ueberlagerung/spektrum-lowpass-400hz.jpg)<br /><br />
+![spektrum-lowpass-400hz.jpg](images/versuch%204/ueberlagerung/spektrum-lowpass-400hz.jpg)<br /><br />
 **Highpass 5000Hz:**<br />
-![Highpass-5000Hz.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%204/ueberlagerung/Highpass-5000Hz.jpg)<br /><br />
+![Highpass-5000Hz.jpg](images/wiki/versuch%204/ueberlagerung/Highpass-5000Hz.jpg)<br /><br />
 **Lowpass & Highpass:**<br />
-![spektrum-lowpass-400hz-highpass-5000Hz.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%204/ueberlagerung/spektrum-lowpass-400hz-highpass-5000Hz.jpg)<br /><br />
+![spektrum-lowpass-400hz-highpass-5000Hz.jpg](images/versuch%204/ueberlagerung/spektrum-lowpass-400hz-highpass-5000Hz.jpg)<br /><br />
 **Graphische Überlagerung:**<br />
-![uberlagerung.png](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%204/ueberlagerung/uberlagerung.png)
+![uberlagerung.png](images/versuch%204/ueberlagerung/uberlagerung.png)
 In der Graphischen Überlagerung wird deutlich, dass die Überlagerung des Lowpasses (grün) und Highpasses (rot) mit geringer Abweichung mit dem blauen Graphen übereinstimmt. Die Abweichnung kann durch verschiedene Achsenskalierungen erklärt werden die bei der graphischen Überlagerung entstehen. Desweiteren tragen Messungenauigkeiten bzw. Schankungen der "Messgeräte" (Handy, USB-Interface, Audacity, Teensy) zu einer Verschiebung bei.

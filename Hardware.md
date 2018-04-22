@@ -2,9 +2,9 @@ Der Teensy wird mit dem AudioShield über sogenannte Pin Header verbunden. Durch
 
 
 * Anlöten der Pin Header ([Teensy 3.5](https://github.com/TUK-EIT/tukpod/wiki/Teensy-3.5) und [AudioShield](https://github.com/TUK-EIT/tukpod/wiki/Audioshield))<br />
-  ![pin-header.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/teensy%20setup/pin-header.jpg)
-![teensy3_5-top.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/teensy%20setup/teensy3_5-top.jpg)<br />
-![audioshield-bottom.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/teensy%20setup/audioshield-bottom.jpg)
+![pin-header.jpg](images/teensy%20setup/pin-header.jpg)
+![teensy3_5-top.jpg](images/teensy%20setup/teensy3_5-top.jpg)<br />
+![audioshield-bottom.jpg](images/teensy%20setup/audioshield-bottom.jpg)
 * Teensy und AudioShield auf Steckboard befestigen<br />
-![teensy-audioShield-breadboard.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/teensy%20setup/teensy-audioShield-breadboard.jpg)
+![teensy-audioShield-breadboard.jpg](images/teensy%20setup/teensy-audioShield-breadboard.jpg)
 * Teensy mit einem micro USB Kabel anschließen

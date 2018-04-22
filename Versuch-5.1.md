@@ -3,11 +3,11 @@
 In Versuch 5.1 wollen wir mittels 10 Leds die Amplitude des Line-In Signals analog darstellen.
 Zur Vorlage der Schaltung sollte folgende Zeichnung dienen:
 
-![ersuch5-peak-meter-circuit.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%205/versuch5-peak-meter-circuit.jpg)
+![ersuch5-peak-meter-circuit.jpg](images/versuch%205/versuch5-peak-meter-circuit.jpg)
 
 ### Audio Routing
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
-![versuch5-peak-meter-gui.jpg](https://github.com/TUK-EIT/tukpod/blob/master/wiki/versuch%205/versuch5-peak-meter-gui.jpg)<br />
+![versuch5-peak-meter-gui.jpg](images/versuch%205/versuch5-peak-meter-gui.jpg)<br />
 `// GUItool: begin automatically generated code`<br />
 `AudioInputI2S            lineIn;         //xy=325,204`<br />
 `AudioMixer4              mixer1;         //xy=563,133`<br />
