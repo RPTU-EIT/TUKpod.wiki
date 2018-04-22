@@ -20,4 +20,4 @@ Dieser soll ausschließlich die tiefen Frequenzen unter einer bestimmten Grenzfr
 `// GUItool: end automatically generated code`<br />
 
 ### Code
-[https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_3/Versuch_3.ino](https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_3/Versuch_3.ino)
+[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example3.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example3.ino)
