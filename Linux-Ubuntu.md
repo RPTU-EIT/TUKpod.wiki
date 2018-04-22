@@ -1,4 +1,3 @@
-Youtube Video:<br />
 [![YouTube Video Link](images/video-thumbnails/ubuntu-thumbnail.jpg)](https://www.youtube.com/watch?v=ytpJh8y5u6E)
 ### Herunterladen der benötigten Dateien
 * **Arduino IDE:** <br />
