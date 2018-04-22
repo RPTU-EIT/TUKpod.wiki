@@ -22,4 +22,4 @@ Zur Vorlage der Schaltung sollte folgende Zeichnung dienen:
 `// GUItool: end automatically generated code`<br />
 
 ### Code
-[https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_5_1/Versuch_5_1.ino](https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_5_1/Versuch_5_1.ino)
+[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-1.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-1.ino)
