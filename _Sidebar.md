@@ -7,4 +7,4 @@
   * [Versuch 4](https://github.com/TUK-EIT/tukpod/wiki/Versuch-4)
   * [Versuch 5.1](https://github.com/TUK-EIT/tukpod/wiki/Versuch-5.1)
   * [Versuch 5.2](https://github.com/TUK-EIT/tukpod/wiki/Versuch-5.2)
-* [tukpod](https://github.com/TUK-EIT/tukpod/wiki/)
+* [tukpod](https://github.com/TUK-EIT/tukpod/wiki/tukpod)
