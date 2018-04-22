@@ -1,5 +1,5 @@
 Youtube Video:<br />
-[![YouTube Video Link](https://img.youtube.com/vi/ytpJh8y5u6E/0.jpg)](https://www.youtube.com/watch?v=ytpJh8y5u6E)
+[![YouTube Video Link](images/video-thumbnails/ubuntu-thumbnail.jpg)](https://www.youtube.com/watch?v=ytpJh8y5u6E)
 ### Herunterladen der benötigten Dateien
 * **Arduino IDE:** <br />
 Lade das Programm bitte unter folgendem Link herunter: [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software) (Version: 1.8.5)
