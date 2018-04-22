@@ -52,7 +52,7 @@ Methode:
 **Lowpass 400Hz:**<br />
 ![spektrum-lowpass-400hz.jpg](images/versuch%204/ueberlagerung/spektrum-lowpass-400hz.jpg)<br /><br />
 **Highpass 5000Hz:**<br />
-![Highpass-5000Hz.jpg](images/wiki/versuch%204/ueberlagerung/Highpass-5000Hz.jpg)<br /><br />
+![Highpass-5000Hz.jpg](images/versuch%204/ueberlagerung/Highpass-5000Hz.jpg)<br /><br />
 **Lowpass & Highpass:**<br />
 ![spektrum-lowpass-400hz-highpass-5000Hz.jpg](images/versuch%204/ueberlagerung/spektrum-lowpass-400hz-highpass-5000Hz.jpg)<br /><br />
 **Graphische Überlagerung:**<br />
