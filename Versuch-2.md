@@ -31,6 +31,8 @@ AudioControlSGTL5000     audioShield;    //xy=501,286
 ```
 
 ### Code
+**Achtung:** _Damit die Übertragung des Codes erfolgreich ist, muss unter **Werkzeuge/"USB Type"/Audio** eingestellt werden!_<br />Für die anderen Versuche muss der USB Type wieder auf Serial eingestellt werden.<br />
+
 [https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example2.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example2.ino)<br />
 Damit wir den Poti nutzen können, werden zuerst zwei Variablen festgelegt.
 * Mit `int volumePin = A12` legen wir den physischen Pin am Teensy fest (hier [A12](https://github.com/TUK-EIT/tukpod/wiki/Teensy-3.5#pin-assignment))
