@@ -5,7 +5,7 @@
 <br />
 
 **Ziel**:
-* _Erlernen des Umgangs mit dem_ [_Audio System Design Tool_](https://github.com/TUK-EIT/tukpod/wiki/Audio-System-Design-Tool) _und der_ [_Arduino IDE_](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE) <br />
+* Erlernen des Umgangs mit dem [_Audio System Design Tool_](https://github.com/TUK-EIT/tukpod/wiki/Audio-System-Design-Tool) und der [_Arduino IDE_](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE) <br />
 
 ### Übersicht
 * [Beschreibung](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1#beschreibung)
