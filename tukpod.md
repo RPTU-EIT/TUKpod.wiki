@@ -1,5 +1,5 @@
 
-### Audio Routing
+# Audio Routing
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
 ![versuch4-audio-routing.jpg](images/versuch%204/versuch4-audio-routing.jpg)<br /><br />
 ```c++
@@ -32,5 +32,5 @@ AudioConnection          patchCord15(mixerLeft, 0, lineOut, 0);
 AudioControlSGTL5000     audioShield;    //xy=540,446
 // GUItool: end automatically generated code
 ```
-### Code
+# Code
 [https://github.com/TUK-EIT/tukpod/blob/master/src/tukpod.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/tukpod.ino)
