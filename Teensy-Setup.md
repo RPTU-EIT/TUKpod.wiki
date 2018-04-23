@@ -1,21 +1,20 @@
-# Erste Schritte
-## Hardware
+# Hardware
 Dies haben wir für Dich bereits vorbereitet, wir bitten Dich jedoch Dir das trotzdem anzuschauen um ein besseres Verständnis für den Aufbau zu erlangen. <br />
 [https://github.com/TUK-EIT/tukpod/wiki/Hardware](https://github.com/TUK-EIT/tukpod/wiki/Hardware)
 <br />
-## Software
+# Software
 Eine ausführliche Anleitung für dein Betriebsystem findest du auf den verlinkten Seiten: <br />
 * [Windows](https://github.com/TUK-EIT/tukpod/wiki/Windows)
 * [Linux/Ubuntu](https://github.com/TUK-EIT/tukpod/wiki/Linux-Ubuntu)
 * [MacOS](https://github.com/TUK-EIT/tukpod/wiki/macOS)
 
-### Einrichten der Arduino IDE
+# Einrichten der Arduino IDE
 Ausführliche Anleitung: [https://www.pjrc.com/teensy/td_usage.html](https://www.pjrc.com/teensy/td_usage.html)
 * Tools/Werkzeuge -> Board -> Teensy3.5 auswählen
 * Tools/Werkzeuge -> Keyboard Layout -> Deutsch
 * Tools/Werkzeuge -> Port auswählen
 
-### Funktionstest
+# Funktionstest
 * Arduino IDE öffnen
 * Teensy Program Loader starten
 * Neues Programm erzeugen:<br />
