@@ -1,5 +1,6 @@
 **Was ist zu tun?**
 * Schaltung nach Plan auf Breadboard erstellen
+* Audio Routing
 * Code implementieren
 * Eingabegerät anschließen und Lautstärke über Potentiometer steuern
 <br />
