@@ -3,16 +3,14 @@
 * Kurzes Brainstorming über vorgehen in der Gruppe
 * Audio Routing 
 * Code implementieren
-* Spektralanalyse
-<br />
+* Spektralanalyse<br />
 
 **Ziel:** 
-* Frequenzweiche erstellen. 
-<br />
-<br />
+* Frequenzweiche erstellen.<br />
+
 Diese soll einmal tiefe Frequenzen, hohe Frequenzen und mittlere Frequenzen filtern. Die Frequenzweiche teilt das Spektrum des Audiosignals auf die zuständigen Lautsprecher (Hoch-, Mittel-, Tieftöner) auf. Sie stellt im Aufbau im Wesentlichen eine Kombination von mehreren Bandpassfiltern (Filter für bestimmte Frequenzbereiche) dar und ist im einfachsten Fall aus mehreren Spulen und Kondensatoren aufgebaut.
 
-### Audio Routing
+# Audio Routing
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
 ![versuch4-audio-routing.jpg](images/versuch%204/versuch4-audio-routing.jpg)<br />
 ```c++
@@ -46,10 +44,10 @@ AudioControlSGTL5000     audioShield;    //xy=540,446
 // GUItool: end automatically generated code
 ```
 
-### Code
+# Code
 [https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino)
 
-### Spektralanalyse
+# Spektralanalyse
 Um zu testen, ob unsere digitalen Filter funktioniert haben, wollen wir eine [Spektralanalyse](https://de.wikipedia.org/wiki/Spektrumanalysator) durchführen.
 Mithilfe von [Audacity](https://www.audacityteam.org/) und einem Audio Interface (Focusrite Scarlett 2i2 1st gen) wird eine Spektralsanalyse durchgeführt (Analayse/Spektrum zeichenen).
 
