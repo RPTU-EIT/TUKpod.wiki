@@ -1,6 +1,7 @@
 **Was ist zu tun?**
 * [Wikipedia - Artikel](https://en.wikipedia.org/wiki/Audio_filter) über Audio Filter lesen
-* Filter erstellen (Code implementieren)
+* Filter erstellen (Audio Routing)
+* Code implementieren
 * Kurzes Brainstorming über über Funktion und Einsatz von Filtern
 <br />
 
