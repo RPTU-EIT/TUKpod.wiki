@@ -1,4 +1,11 @@
-**Ziel**: _Erlernen des Umgangs mit dem_ [_Audio System Design Tool_](https://github.com/TUK-EIT/tukpod/wiki/Audio-System-Design-Tool) _und der_ [_Arduino IDE_](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE) <br />
+**Was ist zu tun?**
+* Erstellen des Audio Systems
+* Anpassung des C++ Codes
+* Testen der Funktionalität
+<br />
+
+**Ziel**:
+* _Erlernen des Umgangs mit dem_ [_Audio System Design Tool_](https://github.com/TUK-EIT/tukpod/wiki/Audio-System-Design-Tool) _und der_ [_Arduino IDE_](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE) <br />
 
 ### Übersicht
 * [Beschreibung](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1#beschreibung)
@@ -8,8 +15,8 @@
 
 ### Beschreibung
 In Versuch 1 wollen wir uns mit den Grundlagen des Audio System Design Tools und der Arduino IDE vertraut machen. Dazu dient als erstes Projekt ein "Martinshorn" (dazu muss gesagt werden, dass was wir hören werden, wird sich nicht wirklich wie ein Martinshorn anhören. Wir werden lediglich zwei unterschiedliche Töne hören).<br />
-1. Erstellung des Audio System.
-2. Anpassung des C++ Codes.
+1. Erstellen des Audio Systems
+2. Anpassung des C++ Codes
 3. Testen der Funktionalität
 
 ### Audio Routing
