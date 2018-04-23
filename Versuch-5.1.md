@@ -1,5 +1,5 @@
 **Was ist zu tun?**
-* Versuchsaufbau nach Schaltplan
+* Versuchsaufbau nach Schaltplan erstellen
 * Audio Routing 
 * Code implementieren
 <br />
