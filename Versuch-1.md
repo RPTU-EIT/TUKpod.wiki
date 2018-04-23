@@ -8,19 +8,19 @@
 **Ziel**:
 * Erlernen des Umgangs mit dem [_Audio System Design Tool_](https://github.com/TUK-EIT/tukpod/wiki/Audio-System-Design-Tool) und der [_Arduino IDE_](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE) <br />
 
-### Übersicht
+# Übersicht
 * [Beschreibung](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1#beschreibung)
 * [Audio Routing](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1#audio-routing)
 * [C++ Code](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1#code)
 * [Upload und Test](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1#upload)<br />
 
-### Beschreibung
+# Beschreibung
 In Versuch 1 wollen wir uns mit den Grundlagen des Audio System Design Tools und der Arduino IDE vertraut machen. Dazu dient als erstes Projekt ein "Martinshorn" (dazu muss gesagt werden, dass was wir hören werden, wird sich nicht wirklich wie ein Martinshorn anhören. Wir werden lediglich zwei unterschiedliche Töne hören).<br />
 1. Erstellen des Audio Systems
 2. Anpassung des C++ Codes
 3. Testen der Funktionalität
 
-### Audio Routing
+# Audio Routing
 <-- Platzhalter Video -->[audio-system-design-tool-versuch1.mp4](https://github.com/TUK-EIT/tukpod/blob/master/wiki/audio-system-design-tool/audio-system-design-tool-versuch1.mp4)
 
 Zunächst müssen wir uns Gedanken über das "Audio System" machen. Damit wir nicht von Hand den C++ Code schreiben müssen nutzen wir das [Audio System Design Tool](https://www.pjrc.com/teensy/gui/index.html). <br />
@@ -46,7 +46,7 @@ AudioConnection          patchCord2(waveform1, 0, audioOut, 1);
 AudioControlSGTL5000     audioShield;    //xy=500,400
 // GUItool: end automatically generated code
 ```
-### Code:<br />
+# Code:<br />
 Nun können wir anfangen unseren Teensy zu programmieren. Dazu öffnen wir die [Arduino IDE](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE) und erstellen eine neue Datei und speichern diese unter "Versuch_1.ino" ab.<br />
 1. Nun fügen wir den vom zuvor kopieren C++ Code vom Audio System Design Tool ganz oben ein.
 2. Jetzt berarbeiten wir die `setup()` Funktion. 
@@ -91,7 +91,7 @@ void loop() {
 	delay(1000);
 }
 ```
-### Upload
+# Upload
 Nun wollen wir unseren Code auf den Teensy hochladen. Doch wir dies tun können, ist es erforderlich, dass die Arduino IDE mit Teensyduino richtig [installiert](https://github.com/TUK-EIT/tukpod/wiki/Teensy-Setup#software) worden sind!
 1. Zuerst wird der Teensy über ein USB Kabel mit einem Computer verbunden. 
 2. [Überprüft](https://github.com/TUK-EIT/tukpod/wiki/Teensy-Setup#einrichten-der-arduino-ide) nun, ob das richtige Board und der richtige Port (hinter dem richtigen Port steht "_Teensy_") ausgewählt sind
