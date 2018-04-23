@@ -20,7 +20,7 @@ Ausführliche Anleitung: [https://www.pjrc.com/teensy/td_usage.html](https://www
 * Teensy Program Loader starten
 * Neues Programm erzeugen:<br />
 **blink-1000-500.ino**<br /><br />
-`const int LED = 13;`<br /><br />
+```c++const int LED = 13;`<br /><br />
 `void setup() {`<br />
 `   delay(1000);`<br />
 `   pinMode(LED, OUTPUT);`<br />
