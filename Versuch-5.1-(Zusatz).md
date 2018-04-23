@@ -8,14 +8,14 @@
 * Musik über Aussteuerungsanzeige visuell darstellen
 <br />
 
-### Beschreibung
+# Beschreibung
 
 In Versuch 5.1 wollen wir mittels 10 Leds die Amplitude des Line-In Signals analog darstellen.
 Zur Vorlage der Schaltung sollte folgende Zeichnung dienen:
 
 ![ersuch5-peak-meter-circuit.jpg](images/versuch%205/versuch5-peak-meter-circuit.jpg)
 
-### Audio Routing
+# Audio Routing
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
 ![versuch5-peak-meter-gui.jpg](images/versuch%205/versuch5-peak-meter-gui.jpg)<br />
 ```c++
@@ -32,5 +32,5 @@ AudioConnection          patchCord5(mixer1, peak1);
 AudioControlSGTL5000     audioShield;    //xy=340,265
 // GUItool: end automatically generated code
 ```
-### Code
+# Code
 [https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-1.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-1.ino)
