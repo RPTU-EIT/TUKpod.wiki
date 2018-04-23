@@ -1,4 +1,13 @@
-**Ziel**: _Ausgabe eines externen audio Signals und Verwendung eines Poti zu Steuerung der Lautstärke_
+**Was ist zu tun?**
+* Schaltung nach Plan auf Breadboard erstellen
+* Code implementieren
+* Eingabegerät anschließen und Lautstärke über Potentiometer steuern
+<br />
+
+**Ziel**: 
+* Ausgabe eines externen audio Signals und Verwendung eines Poti zu Steuerung der Lautstärke
+<br />
+
 ### Übersicht
 * [Beschreibung](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2#beschreibung)
 * [Audio Routing](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2#audio-routing)
