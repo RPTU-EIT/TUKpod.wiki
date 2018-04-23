@@ -8,7 +8,7 @@
 * Mithilfe eines [Filters](https://en.wikipedia.org/wiki/Audio_filter) einen Tiefpass erstellen. Dieser soll ausschließlich die tiefen Frequenzen unter einer bestimmten Grenzfrequenz passieren lassen.
 ### Beschreibung
 
-### Audio Routing
+# Audio Routing
 In diesem Versuch möchten wir den analogen LineIn Eingang nutzen. Dazu müssen wir die Kabel wie im Bild gezeigt anschließen. Details zum Anschluss finden sich unter: [https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen](https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen)
 ![audioshield-top.jpg](images/versuch%202/audioshield-top.jpg)<br />
 
@@ -27,5 +27,5 @@ AudioConnection          patchCord4(biquad2, 0, lineOut, 1);
 AudioControlSGTL5000     audioShield;     //xy=215,217
 // GUItool: end automatically generated code
 ```
-### Code
+# Code
 [https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example3.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example3.ino)
