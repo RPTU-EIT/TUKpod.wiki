@@ -1,4 +1,11 @@
-**Ziel:** _Mithilfe eines [Filters](https://en.wikipedia.org/wiki/Audio_filter) einen Tiefpass erstellen._
+**Was ist zu tun?**
+* [Wikipedia - Artikel](https://en.wikipedia.org/wiki/Audio_filter) über Audio Filter lesen
+* Filter erstellen (Code implementieren)
+* Kurzes Brainstorming über über Funktion und Einsatz von Filtern
+<br />
+
+**Ziel:** 
+* Mithilfe eines [Filters](https://en.wikipedia.org/wiki/Audio_filter) einen Tiefpass erstellen.
 <br />
 <br />
 Dieser soll ausschließlich die tiefen Frequenzen unter einer bestimmten Grenzfrequenz passieren lassen.
