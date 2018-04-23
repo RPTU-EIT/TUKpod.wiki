@@ -46,7 +46,7 @@ AudioConnection          patchCord2(waveform1, 0, audioOut, 1);
 AudioControlSGTL5000     audioShield;    //xy=500,400
 // GUItool: end automatically generated code
 ```
-# Code:<br />
+# Code
 Nun können wir anfangen unseren Teensy zu programmieren. Dazu öffnen wir die [Arduino IDE](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE) und erstellen eine neue Datei und speichern diese unter "Versuch_1.ino" ab.<br />
 1. Nun fügen wir den vom zuvor kopieren C++ Code vom Audio System Design Tool ganz oben ein.
 2. Jetzt berarbeiten wir die `setup()` Funktion. 
