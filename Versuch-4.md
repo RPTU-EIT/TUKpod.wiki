@@ -1,4 +1,13 @@
-**Ziel:** _Frequenzweiche erstellen._ 
+**Was ist zu tun?**
+* Wikipedia Artikel zur [Frequenzweiche](https://de.wikipedia.org/wiki/Frequenzweiche_(Lautsprecher)) lesen
+* Kurzes Brainstorming über vorgehen in der Gruppe
+* Audio Routing 
+* Code implementieren
+* Spektralanalyse
+<br />
+
+**Ziel:** 
+* Frequenzweiche erstellen. 
 <br />
 <br />
 Diese soll einmal tiefe Frequenzen, hohe Frequenzen und mittlere Frequenzen filtern. Die Frequenzweiche teilt das Spektrum des Audiosignals auf die zuständigen Lautsprecher (Hoch-, Mittel-, Tieftöner) auf. Sie stellt im Aufbau im Wesentlichen eine Kombination von mehreren Bandpassfiltern (Filter für bestimmte Frequenzbereiche) dar und ist im einfachsten Fall aus mehreren Spulen und Kondensatoren aufgebaut.
@@ -36,7 +45,7 @@ Diese soll einmal tiefe Frequenzen, hohe Frequenzen und mittlere Frequenzen filt
 `// GUItool: end automatically generated code`<br />
 
 ### Code
-[https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_4/Versuch_4.ino](https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_4/Versuch_4.ino)
+[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino)
 
 ### Spektralanalyse
 Um zu testen, ob unsere digitalen Filter funktioniert haben, wollen wir eine [Spektralanalyse](https://de.wikipedia.org/wiki/Spektrumanalysator) durchführen.

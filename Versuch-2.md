@@ -1,27 +1,37 @@
-**Ziel**: _Ausgabe eines externen audio Signals und Verwendung eines Poti zu Steuerung der Lautstärke_
+**Was ist zu tun?**
+* Schaltung nach Plan auf Breadboard erstellen
+* Audio Routing
+* Code implementieren
+* Eingabegerät anschließen und Lautstärke über Potentiometer steuern<br />
+
+**Ziel**: 
+* Ausgabe eines externen audio Signals und Verwendung eines Poti zu Steuerung der Lautstärke
 ### Übersicht
 * [Beschreibung](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2#beschreibung)
 * [Audio Routing](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2#audio-routing)
 * [Code](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2#code)
+
 ### Beschreibung
 In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...) an unseren Teensy anschließen und das Signal ohne Veränderung am Kopfhörer Ausgang ausgeben. Zudem möchten wir ein [Potentiometer](https://github.com/TUK-EIT/tukpod/wiki/Potentiometer) nutzen, um die Lautstärke am Kopfhörer Ausgang zu steuern.<br />
 
-Der Line In Eingang am AudioShield wurde in der unteren Grafik markiert. Details zum Anschluss finden sich unter: [https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen](https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen)
-![audioshield-top.jpg](images/versuch%202/audioshield-top.jpg)<br />
 
 ### Audio Routing<br />
+In Versuch 2 nehmen wir den USB Eingang. D.h. unser Teensy wird uns als USB-Ausgabegerät in unserem Betriebssystem angezeigt. Weitere Infos oder sind in der [PJRC Dokumentation](https://www.pjrc.com/teensy/gui/index.html?info=AudioInputUSB) dokumentiert.<br />
+Es ist **wichtig** das "_Digital Audio Interface (Teensy Audio)_" als Wiedergabegerät auszuwählen.<br /><br />
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br /><br />
 ![versuch2-audio-passThroughStereo.jpg](images/versuch%202/versuch2-audio-passThroughStereo.jpg)<br />
-`// GUItool: begin automatically generated code`<br />
-`AudioInputI2S            lineIn;         //xy=830`<br />
-`AudioOutputI2S           audioOut;       //xy=980`<br />
-`AudioConnection          patchCord1(lineIn, 0, audioOut, 0);`<br />
-`AudioConnection          patchCord2(lineIn, 1, audioOut, 1);`<br />
-`AudioControlSGTL5000     audioShield;     //xy=830,40`<br />
-`// GUItool: end automatically generated code`<br />
+```c++
+// GUItool: begin automatically generated code
+AudioInputUSB            usbIn;           //xy=488,247`
+AudioOutputI2S           audioOut;       //xy=648,247
+AudioConnection          patchCord1(usbIn, 0, audioOut, 0);
+AudioConnection          patchCord2(usbIn, 1, audioOut, 1);
+AudioControlSGTL5000     audioShield;    //xy=501,286
+// GUItool: end automatically generated code
+```
 
 ### Code
-[https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_2/Versuch_2.ino](https://github.com/TUK-EIT/tukpod/blob/master/versuche/Versuch_2/Versuch_2.ino)<br />
+[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example2.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example2.ino)<br />
 Damit wir den Poti nutzen können, werden zuerst zwei Variablen festgelegt.
 * Mit `int volumePin = A12` legen wir den physischen Pin am Teensy fest (hier [A12](https://github.com/TUK-EIT/tukpod/wiki/Teensy-3.5#pin-assignment))
 * Mit `float maxVolume = 0.7` setzen wir eine Lautstärken Obergrenze.<br />
