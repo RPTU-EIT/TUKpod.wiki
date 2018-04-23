@@ -1,3 +1,13 @@
+**Was ist zu tun?**
+* Versuchsaufbau nach Schaltplan
+* Audio Routing 
+* Code implementieren
+<br />
+
+**Ziel:**
+* Musik über Aussteuerungsanzeige visuell darstellen
+<br />
+
 ### Beschreibung
 
 In Versuch 5.1 wollen wir mittels 10 Leds die Amplitude des Line-In Signals analog darstellen.
