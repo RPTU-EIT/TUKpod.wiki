@@ -47,9 +47,3 @@ Diese Filter werden in Versuch 4 zu einer Frequenzweiche erweitert.
 Die Zusatzversuche 5.1 und 5.2 zeigen Dir, wie Du verschiedene Aussteuerungsanzeigen erstellst.
 <br />
 Zuletzt werden die einzelnen Komponenten zur Lautsprecherbox zusammengesetzt. 
-
-TODO:
-* Projektüberblick
-* technische Dokumentation
-* Stücklisten / Materiallisten
-* konkrete Aufgaben mit Schritt-für-Schritt-Anleitungen
