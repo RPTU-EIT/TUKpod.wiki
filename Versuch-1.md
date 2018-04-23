@@ -31,20 +31,21 @@ Zunächst müssen wir uns Gedanken über das "Audio System" machen. Damit wir ni
 Nachdem wir jeden dieser Bausteine per Drag'n'Drop in unseren Arbeitsbereich gezogen haben und jeden passend benannt haben, können wir nun die einzelnen Bausteine miteinander verbinden. Da wir bei einem einzelnen Ton nicht auf Stereo achten, können wir beiden Channel unseres Ausgangs (audioOut) dasselbe Signal (waveform1) zuordnen.<br />
 Nun sind wir mit dem erstellen unseres ersten Audio Systems fertig und klicken oben auf Export. Es öffnet sich nun ein Fenster, indem wir aufgefordet werden mit STRG+C den C++ Code zu kopieren: <br />
 ![versuch1-audio-routing.jpg](images/versuch%201/versuch1-audio-routing.jpg)<br />
-`#include <Audio.h>`<br />
-`#include <Wire.h>`<br />
-`#include <SPI.h>`<br />
-`#include <SD.h>`<br />
-`#include <SerialFlash.h>`<br /><br />
+```c++
+#include <Audio.h>
+#include <Wire.h>
+#include <SPI.h>
+#include <SD.h>
+#include <SerialFlash.h>
 
-`// GUItool: begin automatically generated code`<br />
-`AudioSynthWaveform       waveform1;      //xy=500,300`<br />
-`AudioOutputI2S           audioOut;       //xy=700,300`<br />
-`AudioConnection          patchCord1(waveform1, 0, audioOut, 0);`<br />
-`AudioConnection          patchCord2(waveform1, 0, audioOut, 1);`<br />
-`AudioControlSGTL5000     audioShield;    //xy=500,400`<br />
-`// GUItool: end automatically generated code`<br />
-
+// GUItool: begin automatically generated code
+AudioSynthWaveform       waveform1;      //xy=500,300
+AudioOutputI2S           audioOut;       //xy=700,300
+AudioConnection          patchCord1(waveform1, 0, audioOut, 0);
+AudioConnection          patchCord2(waveform1, 0, audioOut, 1);
+AudioControlSGTL5000     audioShield;    //xy=500,400
+// GUItool: end automatically generated code
+```
 ### Code:<br />
 Nun können wir anfangen unseren Teensy zu programmieren. Dazu öffnen wir die [Arduino IDE](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE) und erstellen eine neue Datei und speichern diese unter "Versuch_1.ino" ab.<br />
 1. Nun fügen wir den vom zuvor kopieren C++ Code vom Audio System Design Tool ganz oben ein.
@@ -59,37 +60,37 @@ Nun können wir anfangen unseren Teensy zu programmieren. Dazu öffnen wir die [
 Die Datei ist unter [https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example1.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example1.ino) gespeichert.
 Das Programm sollte nun wie folgt aussehen: <br />
 
-`//Versuch 1`<br />
-`#include <Audio.h>`<br />
-`#include <Wire.h>`<br />
-`#include <SPI.h>`<br />
-`#include <SD.h>`<br />
-`#include <SerialFlash.h>`<br />
+```c++
+//example 1
+#include <Audio.h>
+#include <Wire.h>
+#include <SPI.h>
+#include <SD.h>
+#include <SerialFlash.h>
 
-`// GUItool: begin automatically generated code`<br />
-`AudioSynthWaveform waveform1; //xy=500,300`<br />
-`AudioOutputI2S audioOut; //xy=700,300`<br />
-`AudioConnection patchCord1(waveform1, 0, audioOut, 0);`<br />
-`AudioConnection patchCord2(waveform1, 0, audioOut, 1);`<br />
-`AudioControlSGTL5000 audioShield; //xy=500,400`<br />
-`// GUItool: end automatically generated code`<br />
+// GUItool: begin automatically generated code
+AudioSynthWaveform waveform1; //xy=500,300
+AudioOutputI2S audioOut; //xy=700,300
+AudioConnection patchCord1(waveform1, 0, audioOut, 0);
+AudioConnection patchCord2(waveform1, 0, audioOut, 1);
+AudioControlSGTL5000 audioShield; //xy=500,400
+// GUItool: end automatically generated code
 
-`void setup(void)`<br />
-`{`
-	`AudioMemory(8);`<br />
-	`audioShield.enable();`<br />
-	`audioShield.volume(0.6);`<br />
-	`waveform1.pulseWidth(0.5);`<br />
-	`waveform1.begin(0.4, 300, WAVEFORM_SINE);`<br />
-`}`<br />
+void setup(void){
+	AudioMemory(8);
+	audioShield.enable();
+	audioShield.volume(0.6);
+	waveform1.pulseWidth(0.5);
+	waveform1.begin(0.4, 300, WAVEFORM_SINE);
+}
 
-`void loop() {`<br />
-	`waveform1.frequency(300); //set frequency to 300Hz`<br />
-	`delay(1000);`<br />
-	`waveform1.frequency(600); //set frequency to 600Hz`<br />
-	`delay(1000);`<br />
-`}`<br />
-
+void loop() {
+	waveform1.frequency(300); //set frequency to 300Hz
+	delay(1000);
+	waveform1.frequency(600); //set frequency to 600Hz
+	delay(1000);
+}
+```
 ### Upload
 Nun wollen wir unseren Code auf den Teensy hochladen. Doch wir dies tun können, ist es erforderlich, dass die Arduino IDE mit Teensyduino richtig [installiert](https://github.com/TUK-EIT/tukpod/wiki/Teensy-Setup#software) worden sind!
 1. Zuerst wird der Teensy über ein USB Kabel mit einem Computer verbunden. 
