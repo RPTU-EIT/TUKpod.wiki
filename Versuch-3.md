@@ -2,16 +2,16 @@
 * [Wikipedia Artikel](https://en.wikipedia.org/wiki/Audio_filter) über Audio Filter lesen
 * Filter erstellen (Audio Routing)
 * Code implementieren
-* Kurzes Brainstorming über über Funktion und Einsatz von Filtern
-<br />
+* Kurzes Brainstorming über über Funktion und Einsatz von Filtern<br />
 
 **Ziel:** 
-* Mithilfe eines [Filters](https://en.wikipedia.org/wiki/Audio_filter) einen Tiefpass erstellen.
-<br />
-<br />
-Dieser soll ausschließlich die tiefen Frequenzen unter einer bestimmten Grenzfrequenz passieren lassen.
+* Mithilfe eines [Filters](https://en.wikipedia.org/wiki/Audio_filter) einen Tiefpass erstellen. Dieser soll ausschließlich die tiefen Frequenzen unter einer bestimmten Grenzfrequenz passieren lassen.
+### Beschreibung
 
 ### Audio Routing
+In diesem Versuch möchten wir den analogen LineIn Eingang nutzen. Dazu müssen wir die Kabel wie im Bild gezeigt anschließen. Details zum Anschluss finden sich unter: [https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen](https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen)
+![audioshield-top.jpg](images/versuch%202/audioshield-top.jpg)<br />
+
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br /><br />
 ![versuch3-audio-routing.jpg](images/versuch%203/versuch3-audio-routing.jpg)
 
