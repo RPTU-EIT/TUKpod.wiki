@@ -1,5 +1,6 @@
 **Was ist zu tun?**
 * Erstellen des Audio Systems
+* Audio Routing
 * Anpassung des C++ Codes
 * Testen der Funktionalität
 <br />
