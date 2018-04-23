@@ -2,32 +2,30 @@
 * Schaltung nach Plan auf Breadboard erstellen
 * Audio Routing
 * Code implementieren
-* Eingabegerät anschließen und Lautstärke über Potentiometer steuern
-<br />
+* Eingabegerät anschließen und Lautstärke über Potentiometer steuern<br />
 
 **Ziel**: 
 * Ausgabe eines externen audio Signals und Verwendung eines Poti zu Steuerung der Lautstärke
-<br />
-
 ### Übersicht
 * [Beschreibung](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2#beschreibung)
 * [Audio Routing](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2#audio-routing)
 * [Code](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2#code)
+
 ### Beschreibung
 In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...) an unseren Teensy anschließen und das Signal ohne Veränderung am Kopfhörer Ausgang ausgeben. Zudem möchten wir ein [Potentiometer](https://github.com/TUK-EIT/tukpod/wiki/Potentiometer) nutzen, um die Lautstärke am Kopfhörer Ausgang zu steuern.<br />
 
-Der Line In Eingang am AudioShield wurde in der unteren Grafik markiert. Details zum Anschluss finden sich unter: [https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen](https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen)
-![audioshield-top.jpg](images/versuch%202/audioshield-top.jpg)<br />
 
 ### Audio Routing<br />
+In Versuch 2 nehmen wir den USB Eingang. D.h. unser Teensy wird uns als USB-Ausgabegerät in unserem Betriebssystem angezeigt. Weitere Infos oder bei Probleme sind in der [PJRC Dokumentation](https://www.pjrc.com/teensy/gui/index.html?info=AudioInputUSB) dokumentiert.<br />
+Es ist **wichtig** das "_Digital Audio Interface (Teensy Audio)_" als Wiedergabegerät auszuwählen.<br /><br />
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br /><br />
 ![versuch2-audio-passThroughStereo.jpg](images/versuch%202/versuch2-audio-passThroughStereo.jpg)<br />
 `// GUItool: begin automatically generated code`<br />
-`AudioInputI2S            lineIn;         //xy=830`<br />
-`AudioOutputI2S           audioOut;       //xy=980`<br />
-`AudioConnection          patchCord1(lineIn, 0, audioOut, 0);`<br />
-`AudioConnection          patchCord2(lineIn, 1, audioOut, 1);`<br />
-`AudioControlSGTL5000     audioShield;     //xy=830,40`<br />
+`AudioInputUSB            usbIn;           //xy=488,247`<br />
+`AudioOutputI2S           audioOut;       //xy=648,247`<br />
+`AudioConnection          patchCord1(usbIn, 0, audioOut, 0);`<br />
+`AudioConnection          patchCord2(usbIn, 1, audioOut, 1);`<br />
+`AudioControlSGTL5000     audioShield;    //xy=501,286`<br />
 `// GUItool: end automatically generated code`<br />
 
 ### Code
