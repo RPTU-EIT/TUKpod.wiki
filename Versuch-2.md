@@ -16,7 +16,7 @@ In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...)
 
 
 ### Audio Routing<br />
-In Versuch 2 nehmen wir den USB Eingang. D.h. unser Teensy wird uns als USB-Ausgabegerät in unserem Betriebssystem angezeigt. Weitere Infos oder bei Probleme sind in der [PJRC Dokumentation](https://www.pjrc.com/teensy/gui/index.html?info=AudioInputUSB) dokumentiert.<br />
+In Versuch 2 nehmen wir den USB Eingang. D.h. unser Teensy wird uns als USB-Ausgabegerät in unserem Betriebssystem angezeigt. Weitere Infos oder sind in der [PJRC Dokumentation](https://www.pjrc.com/teensy/gui/index.html?info=AudioInputUSB) dokumentiert.<br />
 Es ist **wichtig** das "_Digital Audio Interface (Teensy Audio)_" als Wiedergabegerät auszuwählen.<br /><br />
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br /><br />
 ![versuch2-audio-passThroughStereo.jpg](images/versuch%202/versuch2-audio-passThroughStereo.jpg)<br />
