@@ -20,17 +20,20 @@ Ausführliche Anleitung: [https://www.pjrc.com/teensy/td_usage.html](https://www
 * Teensy Program Loader starten
 * Neues Programm erzeugen:<br />
 **blink-1000-500.ino**<br /><br />
-```c++const int LED = 13;`<br /><br />
-`void setup() {`<br />
-`   delay(1000);`<br />
-`   pinMode(LED, OUTPUT);`<br />
-`}`<br /><br />
-`void loop() {`<br />
-   `digitalWrite(LED, HIGH);`<br />
-   `delay(1000);`<br />
-   `digitalWrite(LED, LOW);`<br />
-   `delay(500);`<br />
-`}`<br /><br />
+```c++
+const int LED = 13;
+void setup() {
+   delay(1000);
+   pinMode(LED, OUTPUT);
+}
+
+void loop() {
+   digitalWrite(LED, HIGH);
+   delay(1000);
+   digitalWrite(LED, LOW);
+   delay(500);
+}
+```
 * Program Loader (teensy.exe) auf auto stellen
 * Bootloader Button drücken (auf Teensy)
 * In der Arduino IDE auf Hochladen klicken<br />
