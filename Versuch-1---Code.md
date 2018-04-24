@@ -1,6 +1,6 @@
 # Versuch 1 - Code
 Nun können wir anfangen unseren Teensy zu programmieren. Dazu öffnen wir die [Arduino IDE](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE) und erstellen eine neue Datei und speichern diese unter "Versuch_1.ino" ab.<br />
-1. Nun fügen wir den vom zuvor kopieren C++ Code vom Audio System Design Tool ganz oben ein.
+1. Nun fügen wir den vom zuvor kopieren C++ Code vom Audio System Design Tool _ganz oben_ ein.
 2. Jetzt berarbeiten wir die `setup()` Funktion. 
    1. Zuerst weisen wir den Teensy mit `AudioMemory(8)` an, 8 sample blocks zu reservieren. (Für die, die es interessiert: [https://www.pjrc.com/teensy/td_libs_AudioConnection.html](https://www.pjrc.com/teensy/td_libs_AudioConnection.html))
    2. Mit `audioShield.enable()` aktivieren wir das AudioShield
