@@ -1,3 +1,7 @@
+| | |
+| | |
+| | |
+| | |
 **Was ist zu tun?**
 * [Wikipedia Artikel](https://en.wikipedia.org/wiki/Audio_filter) über Audio Filter lesen
 * Filter erstellen (Audio Routing)
