@@ -3,7 +3,7 @@ Eine ausführliche Anleitung findet man unter: [https://www.arduino.cc/en/Guide/
 # Installation
 Eine Anleitung zur Installation der Arduino IDE mit den Librarys für den Teensy findet sich unter:
 [https://github.com/TUK-EIT/tukpod/wiki/Teensy-Setup#software](https://github.com/TUK-EIT/tukpod/wiki/Teensy-Setup#software)<br />
-oder in unserem [Getting Started](https://github.com/TUK-EIT/tukpod/wiki/Teensy-Setup) Guide.
+oder in unserem [Getting Started](https://github.com/TUK-EIT/tukpod/wiki/Teensy-Setup#software) Guide.
 
 # Kompilieren und Hochladen
 Damit ein Programm auf dem Teensy ausgeführt werden kann, muss der C++ Code erst noch in Maschienencode umgewandelt werden. Diese Arbeit erledigt für uns der integrierte Compiler. Nachdem das Programnm kompiliert wurde ("_Überprüfen_" oder "_Verify_"), kann der Maschienencode nun an den Teensy übertragen werden. Dies geschieht wenn auf die Schaltfläche "_Hochladen_" oder "_Upload_" geklickt wird.<br />
