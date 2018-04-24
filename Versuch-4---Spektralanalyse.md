@@ -1,8 +1,9 @@
 # Spektralanalyse
 Um zu testen, ob unsere digitalen Filter funktioniert haben, wollen wir eine [Spektralanalyse](https://de.wikipedia.org/wiki/Spektrumanalysator) durchführen.
-Mithilfe von [Audacity](https://www.audacityteam.org/) und einem Audio Interface (Focusrite Scarlett 2i2 1st gen) wird eine Spektralsanalyse durchgeführt (Analayse/Spektrum zeichenen).
+Mithilfe von [Audacity](https://www.audacityteam.org/) und einem Audio Interface (Focusrite Scarlett 2i2 1st gen) wird eine Spektralsanalyse durchgeführt.<br />
+Die Spektralanalyse führen wir dann in Audacity durch mit dem Tool unter **Analayse/"Spektrum zeichenen"**.
 
-Methode: 
+## Methode: 
 * Aufzeichnung von demselben Liedausschnitt in drei Durchläufen:
   * Lowpass mit 400Hz und Q 0.7
   * Highpass mit 5000Hz und Q 0.7
