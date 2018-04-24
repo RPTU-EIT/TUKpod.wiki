@@ -1,14 +1,14 @@
-**Was ist zu tun?**
-* Wikipedia Artikel zur [Frequenzweiche](https://de.wikipedia.org/wiki/Frequenzweiche_(Lautsprecher)) lesen
-* Kurzes Brainstorming über vorgehen in der Gruppe
-* Audio Routing 
-* Code implementieren
-* Spektralanalyse<br />
+| | |
+|-|-|
+|**Was ist zu tun?**|Wikipedia Artikel zur [Frequenzweiche](https://de.wikipedia.org/wiki/Frequenzweiche_(Lautsprecher)) lesen|
+| |Kurzes Brainstorming über vorgehen in der Gruppe|
+| |Audio Routing |
+| |Code implementieren|
+| |Spektralanalyse|
+| | |
+|**Ziel:**|Frequenzweiche erstellen|
 
-**Ziel:** 
-* Frequenzweiche erstellen.<br />
-
-Diese soll einmal tiefe Frequenzen, hohe Frequenzen und mittlere Frequenzen filtern. Die Frequenzweiche teilt das Spektrum des Audiosignals auf die zuständigen Lautsprecher (Hoch-, Mittel-, Tieftöner) auf. Sie stellt im Aufbau im Wesentlichen eine Kombination von mehreren Bandpassfiltern (Filter für bestimmte Frequenzbereiche) dar und ist im einfachsten Fall aus mehreren Spulen und Kondensatoren aufgebaut.
+Die Frequenzweiche soll einmal tiefe Frequenzen, hohe Frequenzen und mittlere Frequenzen filtern. Diese teilt das Spektrum des Audiosignals auf die zuständigen Lautsprecher (Hoch-, Mittel-, Tieftöner) auf. Sie stellt im Aufbau im Wesentlichen eine Kombination von mehreren Bandpassfiltern (Filter für bestimmte Frequenzbereiche) dar und ist im einfachsten Fall aus mehreren Spulen und Kondensatoren aufgebaut.
 
 # Audio Routing
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
@@ -45,26 +45,7 @@ AudioControlSGTL5000     audioShield;    //xy=540,446
 ```
 
 # Code
-[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino)
+[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino)<br /><br />
 
-# Spektralanalyse
-Um zu testen, ob unsere digitalen Filter funktioniert haben, wollen wir eine [Spektralanalyse](https://de.wikipedia.org/wiki/Spektrumanalysator) durchführen.
-Mithilfe von [Audacity](https://www.audacityteam.org/) und einem Audio Interface (Focusrite Scarlett 2i2 1st gen) wird eine Spektralsanalyse durchgeführt (Analayse/Spektrum zeichenen).
 
-Methode: 
-* Aufzeichnung von demselben Liedausschnitt in drei Durchläufen:
-  * Lowpass mit 400Hz und Q 0.7
-  * Highpass mit 5000Hz und Q 0.7
-  * Lowpass mit 400Hz, Highpass mit 5000Hz jeweils mit Q 0.7
-* Spektralanalyse mit audacity für jede aufnahme
-* Graphische Überlagerung der Diagramme mithilfe von [GIMP](https://www.gimp.org/)
-
-**Lowpass 400Hz:**<br />
-![spektrum-lowpass-400hz.jpg](images/versuch%204/ueberlagerung/spektrum-lowpass-400hz.jpg)<br /><br />
-**Highpass 5000Hz:**<br />
-![Highpass-5000Hz.jpg](images/versuch%204/ueberlagerung/Highpass-5000Hz.jpg)<br /><br />
-**Lowpass & Highpass:**<br />
-![spektrum-lowpass-400hz-highpass-5000Hz.jpg](images/versuch%204/ueberlagerung/spektrum-lowpass-400hz-highpass-5000Hz.jpg)<br /><br />
-**Graphische Überlagerung:**<br />
-![uberlagerung.png](images/versuch%204/ueberlagerung/uberlagerung.png)
-In der Graphischen Überlagerung wird deutlich, dass die Überlagerung des Lowpasses (grün) und Highpasses (rot) mit geringer Abweichung mit dem blauen Graphen übereinstimmt. Die Abweichnung kann durch verschiedene Achsenskalierungen erklärt werden die bei der graphischen Überlagerung entstehen. Desweiteren tragen Messungenauigkeiten bzw. Schankungen der "Messgeräte" (Handy, USB-Interface, Audacity, Teensy) zu einer Verschiebung bei.
+Im [nächsten Schritt](https://github.com/TUK-EIT/tukpod/wiki/Versuch-4---Spektralanalyse) führen wir eine Spektralanalyse durch, um zu überprüfen, ob unsere Filter ihre Funktion erfüllen.
