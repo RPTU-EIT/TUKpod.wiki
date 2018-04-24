@@ -1,12 +1,11 @@
-**Was ist zu tun?**
-* Erstellen des Audio Systems
-* Audio Routing
-* Anpassung des C++ Codes
-* Testen der Funktionalität
-<br />
-
-**Ziel**:
-* Erlernen des Umgangs mit dem [_Audio System Design Tool_](https://github.com/TUK-EIT/tukpod/wiki/Audio-System-Design-Tool) und der [_Arduino IDE_](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE) <br />
+| | |
+|-|-|
+|**Was ist zu tun?**|Erstellen des Audio Systems|
+| |Audio Routing|
+| |Anpassung des C++ Codes|
+| |Testen der Funktionalität|
+| | |
+|**Ziel:**|Erlernen des Umgangs mit dem [_Audio System Design Tool_](https://github.com/TUK-EIT/tukpod/wiki/Audio-System-Design-Tool) und der [_Arduino IDE_](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE)|
 
 # Übersicht
 * [Beschreibung](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1#beschreibung)
