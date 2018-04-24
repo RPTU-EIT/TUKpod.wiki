@@ -30,7 +30,7 @@ In einzelnen Versuchen wirst Du später ihre Funktionsweise näher kennenlernen.
 <br />
 Um dies zu realisieren arbeiten wir mit einem [Teensy 3.5](https://github.com/TUK-EIT/tukpod/wiki/Teensy-3.5) USB Mikroconroller Entwicklungsboard und dem passenden [Audioshield](https://github.com/TUK-EIT/tukpod/wiki/Audioshield). 
 <br />
-Das Board lässt sich mit C++ [programmieren](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE). 
+Das Board lässt sich mit [C++](https://github.com/TUK-EIT/tukpod/wiki/C) [programmieren](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE). 
 <br />
 Zusätzlich gibt es das Audio System Design [Tool](https://github.com/TUK-EIT/tukpod/wiki/Audio-System-Design-Tool), welches die Erstellung des Codes erleichtert. Wir geben Dir zuerst einen Überblick über die Hardwarekomponenenten. Diese haben wir aus zeitlichen Gründen jedoch bereits für Dich vorbereitet. 
 <br />
