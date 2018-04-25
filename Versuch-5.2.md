@@ -1,5 +1,5 @@
 # Beschreibung
-Versuch 5.2 baut auf Versuch 5.1 auf. Der Unterschied zwischen Versuch 5.1 und 5.2 ist die Anzeige. Während die Anzeige in Versuch 5.1 über LEDs erfolgte, soll die Ausschlagsanzeige in Verusch 5.2 digital, hier über die Serielle Schnittstelle erfolgen. 
+Versuch 5.2 baut auf Versuch 5.1 auf. Der Unterschied zwischen Versuch 5.1 und 5.2 ist die Anzeige. Während die Anzeige in Versuch 5.1 über LEDs erfolgte, soll die Ausschlagsanzeige in Versuch 5.2 digital, hier über die Serielle Schnittstelle erfolgen. 
 
 # Audio Routing
 ![Versuch5-2-audio-routing.jpg](images/versuch%205/Versuch5-2-audio-routing.jpg)<br />
