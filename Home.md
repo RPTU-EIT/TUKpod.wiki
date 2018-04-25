@@ -1,5 +1,5 @@
 
-### TUKpod - Dein eigener smarter WLAN-Lautsprecher
+# TUKpod - Dein eigener smarter WLAN-Lautsprecher
 
 Dieses Projekt ist im Rahmen des Orientierungsstudienprogramms [TUKzero](https://www.uni-kl.de/TUKzero/) der TU Kaiserslautern entstanden.
 <br />
@@ -13,7 +13,7 @@ Falls wir Dein Interesse an einem Studium geweckt haben bist Du gerne dazu einge
 Nun wünschen wir Dir eine Menge Spaß und natürlich viel Erfolg! 
 <br />
 <br />
-#### Projektüberblick
+# Projektüberblick
 Der TUKpod besteht im Wesentlichen aus zwei großen Komponenten, die sich die beiden Fachbereiche [Elektrotechnik](https://www.eit.uni-kl.de/startseite/) und [Informatik](https://www.informatik.uni-kl.de/) aufgeteilt haben. <br />
 Die Elektrotechnik befasst sich mit der Verarbeitung der Signale in diesem Fall sind es elektrische Wellen, die durch einen Input (beispielsweise von Deinem Smartphone) zu den Lautsprechern gelangen müssen und den entsprechenden Ton ausgeben sollen. 
 <br />
@@ -30,7 +30,7 @@ In einzelnen Versuchen wirst Du später ihre Funktionsweise näher kennenlernen.
 <br />
 Um dies zu realisieren arbeiten wir mit einem [Teensy 3.5](https://github.com/TUK-EIT/tukpod/wiki/Teensy-3.5) USB Mikroconroller Entwicklungsboard und dem passenden [Audioshield](https://github.com/TUK-EIT/tukpod/wiki/Audioshield). 
 <br />
-Das Board lässt sich mit C++ [programmieren](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE). 
+Das Board lässt sich mit [C++](https://github.com/TUK-EIT/tukpod/wiki/C) [programmieren](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE). 
 <br />
 Zusätzlich gibt es das Audio System Design [Tool](https://github.com/TUK-EIT/tukpod/wiki/Audio-System-Design-Tool), welches die Erstellung des Codes erleichtert. Wir geben Dir zuerst einen Überblick über die Hardwarekomponenenten. Diese haben wir aus zeitlichen Gründen jedoch bereits für Dich vorbereitet. 
 <br />
