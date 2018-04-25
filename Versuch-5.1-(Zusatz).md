@@ -1,14 +1,15 @@
-**Was ist zu tun?**
-* Versuchsaufbau nach Schaltplan erstellen
-* Audio Routing 
-* Code implementieren<br />
+| | |
+|-|-|
+|**Was ist zu tun?**|Versuchsaufbau nach Schaltplan erstellen|
+| |Audio Routing |
+| |Code schreiben und testen<br />|
+| | |
+|**Ziel:**|Musik über Aussteuerungsanzeige visuell darstellen|
 
-**Ziel:**
-* Musik über Aussteuerungsanzeige visuell darstellen
 # Beschreibung
 
-In Versuch 5.1 wollen wir mittels 10 Leds die Amplitude des Line-In Signals analog darstellen.
-Zur Vorlage der Schaltung sollte folgende Zeichnung dienen:
+In Versuch 5.1 wollen wir mittels 10 Leds die Amplitude des Line-In Signals analog darstellen. Diese Funktion findet sich oft in Audiogeräten wie Mischpulten, Equalizern, Effektgeräten, etc und dient als Anzeige der Lautstärke.
+Zur Vorlage der Schaltung dient folgende Zeichnung:
 
 ![ersuch5-peak-meter-circuit.jpg](images/versuch%205/versuch5-peak-meter-circuit.jpg)
 
