@@ -17,4 +17,4 @@ AudioControlSGTL5000     audioShield;    //xy=580,310
 // GUItool: end automatically generated code
 ```
 # Code
-[https://github.com/PaulStoffregen/Audio/blob/master/examples/Analysis/PeakMeterStereo/PeakMeterStereo.ino](https://github.com/PaulStoffregen/Audio/blob/master/examples/Analysis/PeakMeterStereo/PeakMeterStereo.ino)
+[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-2.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-2.ino)
