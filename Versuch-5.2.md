@@ -18,3 +18,4 @@ AudioControlSGTL5000     audioShield;    //xy=580,310
 ```
 # Code
 [https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-2.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-2.ino)
+![versuch5-2-serial-output.jpg](images/versuch%205/versuch5-2-serial-output.jpg)
