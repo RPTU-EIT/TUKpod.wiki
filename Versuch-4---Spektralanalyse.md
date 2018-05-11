@@ -8,7 +8,7 @@ Die Spektralanalyse führen wir dann in Audacity durch, mit dem Tool unter **Ana
   * Lowpass mit 400Hz und Q 0.7
   * Highpass mit 5000Hz und Q 0.7
   * Lowpass mit 400Hz, Highpass mit 5000Hz jeweils mit Q 0.7
-* Spektralanalyse mit audacity für jede aufnahme
+* Spektralanalyse mit audacity für jede einzelne Aufnahme
 * Graphische Überlagerung der Diagramme mithilfe von [GIMP](https://www.gimp.org/)
 
 **Lowpass 400Hz:**<br />
@@ -19,4 +19,4 @@ Die Spektralanalyse führen wir dann in Audacity durch, mit dem Tool unter **Ana
 ![spektrum-lowpass-400hz-highpass-5000Hz.jpg](images/versuch%204/ueberlagerung/spektrum-lowpass-400hz-highpass-5000Hz.jpg)<br /><br />
 **Graphische Überlagerung:**<br />
 ![uberlagerung.png](images/versuch%204/ueberlagerung/uberlagerung.png)
-In der Graphischen Überlagerung wird deutlich, dass die Überlagerung des Lowpasses (grün) und Highpasses (rot) mit geringer Abweichung mit dem blauen Graphen übereinstimmt. Die Abweichnung kann durch verschiedene Achsenskalierungen erklärt werden die bei der graphischen Überlagerung entstehen. Desweiteren tragen Messungenauigkeiten bzw. Schankungen der "Messgeräte" (Handy, USB-Interface, Audacity, Teensy) zu einer Verschiebung bei.
+In der Graphischen Überlagerung wird deutlich, dass die Überlagerung des Lowpasses (grün) und Highpasses (rot) mit kleinem Fehler mit dem blauen Graphen übereinstimmt.<br />Die Abweichnung kann durch verschiedene Achsenskalierungen erklärt werden. Bei der graphischen Überlagerung können diese nicht vollständig ausgeglichen werden. Desweiteren tragen Messungenauigkeiten bzw. Schankungen der "Messgeräte" (Handy, USB-Interface, Audacity, Teensy) zu einer Verschiebung bei.
