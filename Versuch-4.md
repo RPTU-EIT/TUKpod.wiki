@@ -15,7 +15,8 @@ Wir bauen für den TukPod eine digitale Frequenzweiche, welche die Signale digit
 
 # Audio Routing
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
-In Versuch 4 bauen wir eine Frequenzweiche mit einem Highpass und Lowpass. Da wir nur ein AudioShield zur Verfügung haben, werden wir auf den Stereo Sound verzichten müssen. _(Es gibt auch einen Ansatz für Quad Channel I2S Audio unter https://www.pjrc.com/store/teensy3_audio.html : Schematic, Version 2 oder https://www.sparkfun.com/news/2055)_<br />
+In Versuch 4 bauen wir eine Frequenzweiche mit einem Highpass und Lowpass. Da wir nur ein AudioShield zur Verfügung haben, werden wir auf den Stereo Sound verzichten müssen.<br />
+_(Es gibt auch einen Ansatz für Quad Channel I2S Audio unter https://www.pjrc.com/store/teensy3_audio.html : Schematic, Version 2 oder https://www.sparkfun.com/news/2055)_<br /><br />
 Damit sich das Hochpass Signal später nicht mit dem des Lowpass Signals vermischt, wird das Signal für den **Highpass auf den linken Channel** und das für dem **Lowpass auf dem rechten Channel** ausgegeben. Die Grenzfrequenz der jeweiligen Hoch-/oder Tieftönern muss auf diesen abgelesen werden.<br />
 ![versuch4-audio-routing.jpg](images/versuch%204/versuch4-audio-routing.jpg)<br />
 ```c++
