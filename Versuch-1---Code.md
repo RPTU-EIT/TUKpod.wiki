@@ -6,7 +6,7 @@ Nun können wir anfangen unseren Teensy zu programmieren. Dazu öffnen wir die [
    2. Mit `audioShield.enable()` aktivieren wir das AudioShield
    3. Mit `audioShield.volume(0.6)` setzen wir die Lautstärke auf 0.6 (ab 0.8 wird das Signal verzerrt)
    4. Mit `waveform1.pulseWidth(0.5)` geben wir die Zeit (prozentual) an, in der das Signal aktiv ist
-   5. Mit `waveform1.begin(0.4, 300, WAVEFORM_SINE)` starten wir das Sinusförmige Geräusch mit  einer Frequenz von 300 Hz und mit Sinus Form. Andere Formen sind: `WAVEFORM_SINE`, `WAVEFORM_SAWTOOTH`, `WAVEFORM_SQUARE`, `WAVEFORM_TRIANGLE`, ... .<br />Änderung des Form Parameters können mithilfe eine Oszilloskops beobachtet werden.
+   5. Mit `waveform1.begin(0.4, 300, WAVEFORM_SINE)` starten wir das Sinusförmige Geräusch mit  einer Frequenz von 300 Hz und mit Sinus Form. Andere Formen sind: `WAVEFORM_SINE`, `WAVEFORM_SAWTOOTH`, `WAVEFORM_SQUARE`, `WAVEFORM_TRIANGLE`, ... .<br />Änderung des Form Parameters können mithilfe eine [Oszilloskops](https://en.wikipedia.org/wiki/Oscilloscope) [beobachtet](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1---Upload) werden.
 3. In der `loop()` Funktion kümmern wir uns um unser "Martinshorn".<br /> Dazu nutzen wir den Befehl `waveform1.frequency()` und `delay()`. Mit dem Befehl `waveform1.frequency(300)` setzen wir die Frequenz auf 300 Hz und mit delay(1000) verzögern wir die Ausführung des nächsten Befehls um 1000ms. Durch Nutzung dieser zwei Befehle erhalten wir abwechselnde zwei Töne mit 300HZ und 600Hz, die nach 1 Sekunde geändert werden.
 
 Die Datei ist unter [https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example1.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example1.ino) gespeichert.
