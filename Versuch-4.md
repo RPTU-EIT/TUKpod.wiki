@@ -18,31 +18,18 @@ Wir bauen für den TukPod eine digitale Frequenzweiche, welche die Signale digit
 ![versuch4-audio-routing.jpg](images/versuch%204/versuch4-audio-routing.jpg)<br />
 ```c++
 // GUItool: begin automatically generated code
-AudioInputI2S            lineIn;           //xy=336,301
-AudioFilterBiquad        biquadLowpassRight; //xy=592,225
-AudioFilterBiquad        biquadLowpassLeft; //xy=594,189
-AudioFilterBiquad        biquadHighpassLeft; //xy=594,285
-AudioFilterBiquad        biquadHighpassRight; //xy=594,324
-AudioFilterBiquad        biquadBandpassLeft; //xy=596,374
-AudioFilterBiquad        biquadBandpassRight; //xy=596,413
-AudioMixer4              mixerRight;     //xy=829,347
-AudioMixer4              mixerLeft;      //xy=830,257
-AudioOutputI2S           lineOut;        //xy=983,301
-AudioConnection          patchCord1(lineIn, 0, biquadLowpassLeft, 0);
-AudioConnection          patchCord2(lineIn, 0, biquadHighpassLeft, 0);
-AudioConnection          patchCord3(lineIn, 0, biquadBandpassLeft, 0);
-AudioConnection          patchCord4(lineIn, 1, biquadLowpassRight, 0);
-AudioConnection          patchCord5(lineIn, 1, biquadHighpassRight, 0);
-AudioConnection          patchCord6(lineIn, 1, biquadBandpassRight, 0);
-AudioConnection          patchCord7(biquadLowpassRight, 0, mixerRight, 0);
-AudioConnection          patchCord8(biquadLowpassLeft, 0, mixerLeft, 0);
-AudioConnection          patchCord9(biquadHighpassLeft, 0, mixerLeft, 1);
-AudioConnection          patchCord10(biquadHighpassRight, 0, mixerRight, 1);
-AudioConnection          patchCord11(biquadBandpassLeft, 0, mixerLeft, 2);
-AudioConnection          patchCord12(biquadBandpassRight, 0, mixerRight, 2);
-AudioConnection          patchCord13(mixerRight, 0, lineOut, 1);
-AudioConnection          patchCord14(mixerLeft, 0, lineOut, 0);
-AudioControlSGTL5000     audioShield;    //xy=351.,461
+AudioInputI2S            lineIn;         //xy=185,291
+AudioMixer4              mixer;         //xy=332,304
+AudioFilterBiquad        biquadHighpass; //xy=545,284
+AudioFilterBiquad        biquadLowpass; //xy=546,324
+AudioOutputI2S           lineOut;        //xy=759,306
+AudioConnection          patchCord1(lineIn, 0, mixer, 0);
+AudioConnection          patchCord2(lineIn, 1, mixer, 1);
+AudioConnection          patchCord3(mixer, biquadLowpass);
+AudioConnection          patchCord4(mixer, biquadHighpass);
+AudioConnection          patchCord5(biquadHighpass, 0, lineOut, 0);
+AudioConnection          patchCord6(biquadLowpass, 0, lineOut, 1);
+AudioControlSGTL5000     audioShield;    //xy=200,381
 // GUItool: end automatically generated code
 ```
 
