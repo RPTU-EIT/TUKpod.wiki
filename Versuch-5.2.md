@@ -1,6 +1,7 @@
 # Beschreibung
-Versuch 5.2 baut auf Versuch 5.1 auf. Der Unterschied zwischen Versuch 5.1 und 5.2 ist die Anzeige. Während die Anzeige in Versuch 5.1 über LEDs erfolgte, soll die Ausschlagsanzeige in Versuch 5.2 digital, hier über die Serielle Schnittstelle erfolgen. 
-
+Versuch 5.2 baut auf Versuch 5.1 auf. Der Unterschied zwischen Versuch 5.1 und 5.2 ist die Anzeige. Während die Anzeige in Versuch 5.1 über LEDs erfolgte, soll die Ausschlagsanzeige in Versuch 5.2 digital, hier über die Serielle Schnittstelle erfolgen. Da wir digital nicht durch LEDs und Widerstände begrenzt sind, zeigen wir in diesem Versuch sowohl das rechte als auch das linke Signal an.<br /><br />
+Das Bild zeigt einen zeitlichen Verlauf der Ausgabe. Die Ausgabe wurde aus Platzgründen nebeneinander angeordnet, anstelle untereinander. <br />
+![versuch5-2-serial-output.jpg](images/versuch%205/versuch5-2-serial-output.jpg)
 # Audio Routing
 ![Versuch5-2-audio-routing.jpg](images/versuch%205/Versuch5-2-audio-routing.jpg)<br />
 ```c++
@@ -17,4 +18,4 @@ AudioControlSGTL5000     audioShield;    //xy=580,310
 // GUItool: end automatically generated code
 ```
 # Code
-[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-2.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-2.ino)
+Der Code für Versuch 5.2 findet sich unter: [https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-2.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-2.ino)

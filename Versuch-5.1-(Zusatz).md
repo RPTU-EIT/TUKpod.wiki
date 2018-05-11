@@ -8,7 +8,8 @@
 
 # Beschreibung
 
-In Versuch 5.1 wollen wir mittels 10 Leds die Amplitude des Line-In Signals analog darstellen. Diese Funktion findet sich oft in Audiogeräten wie Mischpulten, Equalizern, Effektgeräten, etc und dient als Anzeige der Lautstärke.
+In Versuch 5.1 wollen wir, mittels 10 Leds, die Amplitude des Line-In Signals analog darstellen. Diese Funktion findet sich oft in Audiogeräten wie Mischpulten, Equalizern, Effektgeräten, etc und dient als Anzeige der Lautstärke. Die 10 LEDs werden mit den analogen Ausgängen am Teensy-Board verbunden. Jede LED wird mit einem 470 Ohm Widerstand in Reihe geschaltet. Zuletzt wird der Stromkreis durch die Verbindung zum Ground-Anschluss des Boards geschlossen.
+<br />
 Zur Vorlage der Schaltung dient folgende Zeichnung:
 
 ![ersuch5-peak-meter-circuit.jpg](images/versuch%205/versuch5-peak-meter-circuit.jpg)

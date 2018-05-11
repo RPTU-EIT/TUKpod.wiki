@@ -12,8 +12,7 @@
 # Zubehör Versuche
 |Menge|Bezeichnung|Quelle|Artikelnummer|
 |-----|-----------|------|-------------|
-|1|1000 Ohm Potentiometer|[Zentrale Elektronik TUK](https://www.uni-kl.de/universitaet/verwaltung/ha-5/zentrale-elektronik/materialbereitstellung/preisliste-elektroniklager/#DREHPOTI_(linear)_____________)|428443|
+|1|1000 Ohm Potentiometer|[Zentrale Elektronik TUK](https://www.uni-kl.de/elektronik-lager/428223)|428223|
 |10|LED 3mm rot, 1.2 mcd|[Zentrale Elektronik TUK](https://www.uni-kl.de/elektronik-lager/415023)|415023|
 |10|Metallfilmwid. 680 Ohm 1%|[Zentrale Elektronik TUK](https://www.uni-kl.de/elektronik-lager/424118)|424118|
 |1|Breadboard BB400|[Amazon.com](https://www.amazon.com/BB400-Solderless-Plug-BreadBoard-tie-points/dp/B0040Z1ERO)|B0040Z1ERO|
-
