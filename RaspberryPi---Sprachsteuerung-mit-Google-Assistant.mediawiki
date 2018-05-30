@@ -110,6 +110,7 @@ Datei speichern und schließen
 ### Register Custom Device Actions abhandeln
 JetztFolgende Befehl in eine Datei einfügen, der Befehl der unter dem Link
 eingegeben ist, ist für LED, der unten stehende Link ist für Stop and Play Music:
+
  {
  "manifest": {
  "displayName": "play music",
@@ -223,6 +224,7 @@ eingegeben ist, ist für LED, der unten stehende Link ist für Stop and Play M
  }
  ]
  }
+
 ### gactions runterladen:
 ### hier: https://developers.google.com/actions/tools/gactions-cli
 unter „Linux“ dann „arm“ rechter Mausklick und link kopieren
