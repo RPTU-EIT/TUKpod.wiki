@@ -15,6 +15,8 @@ Nun wünschen wir Dir eine Menge Spaß und natürlich viel Erfolg!
 <br />
 # Projektüberblick
 Der TUKpod besteht im Wesentlichen aus zwei großen Komponenten, die sich die beiden Fachbereiche [Elektrotechnik](https://www.eit.uni-kl.de/startseite/) und [Informatik](https://www.informatik.uni-kl.de/) aufgeteilt haben. <br />
+
+## (Audio-)Signalverarbeitung - Elektrotechnik
 Die Elektrotechnik befasst sich mit der Verarbeitung der Signale in diesem Fall sind es elektrische Wellen, die durch einen Input (beispielsweise von Deinem Smartphone) zu den Lautsprechern gelangen müssen und den entsprechenden Ton ausgeben sollen. 
 <br />
 Eine Lautsprecherbox besitzt allgemein einen Hochtöner, einen Tieftöner und einen Mitteltöner. 
@@ -46,4 +48,11 @@ Diese Filter werden in Versuch 4 zu einer Frequenzweiche erweitert.
 <br />
 Die Zusatzversuche 5.1 und 5.2 zeigen Dir, wie Du verschiedene Aussteuerungsanzeigen erstellst.
 <br />
-Zuletzt werden die einzelnen Komponenten zur Lautsprecherbox zusammengesetzt. 
+
+## Mini-Computer zur Audiowiedergabe mit Sprachsteuerung - Informatik
+Ein RaspberryPi ist ein Mini-Computer, der zwar die Größe einer handelsüblichen EC-Karte hat (ok, er ist etwas "dicker") aber in seiner Funktionsweise einem normal-großen PC oder Laptop ähnelt. Durch seine frei steuerbaren Pins, erlaubt er jedoch zusätzlich einfache Schaltungen, sowie komplexere Systeme zu steuern und zu kontrollieren. Nicht nur deshalb wird er häufig zur Entwicklung von Prototypen eingesetzt.
+
+Bei eurem kurzen Ausflug in die Informatik werdet ihr den "Kleinen" kennen und schätzen lernen! Am Ende unserer Arbeit steht ein System, welches euch ermöglicht Musik und ähnliches aus unterschiedlichen Quellen abzuspielen. Außerdem werdet ihr in der Lage sein das Ganze mit Sprachbefehlen zu steuern, wie man es beispielsweise von Alexa, Google Home und Apple's HomePod bereits kennt. Bequemer geht es kaum :)
+
+
+Zuletzt werden die beiden Komponenten, also die Ergebnisse aus Elektrotechnik und Informatik zur Lautsprecherbox zusammengesetzt. 
