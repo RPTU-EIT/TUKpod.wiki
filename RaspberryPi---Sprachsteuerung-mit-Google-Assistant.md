@@ -1,4 +1,5 @@
-Kurzanleitung TUKpod
+**TODO: Formatierung!**
+
 Tag 2: Sprachsteuerung mit Google Assistant
 1. Google Assistant installieren
 1.1. hier: https://developers.google.com/assistant/sdk/guides/service/python/
