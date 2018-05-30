@@ -54,5 +54,11 @@ Ein RaspberryPi ist ein Mini-Computer, der zwar die Größe einer handelsüblich
 
 Bei eurem kurzen Ausflug in die Informatik werdet ihr den "Kleinen" kennen und schätzen lernen! Am Ende unserer Arbeit steht ein System, welches euch ermöglicht Musik und ähnliches aus unterschiedlichen Quellen abzuspielen. Außerdem werdet ihr in der Lage sein das Ganze mit Sprachbefehlen zu steuern, wie man es beispielsweise von Alexa, Google Home und Apple's HomePod bereits kennt. Bequemer geht es kaum :)
 
+Passend zum RaspberryPi fangen wir aber erst einmal klein an. Im ersten Teil machen wir uns erst einmal mit der Hardware vertraut. Wir installieren das Betriebssystem, wir nehmen erste Einstellungen vor und lernen den
+grundlegenden Umgang mit dem RaspberryPi. Wer bereits mit Linux als Betriebssystem vertraut ist findet sich hier schnell zurecht. Natürlich werden aber auch Neueinsteiger in der Lage sein unserer Anleitung zu folgen. Und wer lernt nicht gerne noch etwas dazu? Am Ende der ersten Einheit werdet ihr euch durch die Linux-welt bewegen können und über eine Weboberfläche bereits eure Lieblingsmusik auswählen und auf dem RaspberryPi abspielen können.
+
+Als einfacher WLAN-fähiger Lautsprecher ist der "Pi" nun schon zu gebrauchen. Jedoch würden wir ihn gerne auch "hands-free" über Sprachbefehle steuern und mit ihm interagieren können. Dazu werden wir das frei verfügbare [Assistant SDK](https://developers.google.com/assistant/sdk/) von Google verwenden und ihm unsere ganz eigenen Befehle beibringen. Frei nach dem Motto: "OK, Google. Spiele Musik".
+Ganz nebenbei können wir damit dann auch alle anderen Funktionen und Dienste nutzen, die uns der Google Assistant bietet und wie man sie bereits vom Android Smartphone kennt.
+Ihr werdet dabei auch lernen, wie ihr eure eigenen, weiteren Befehle einprogrammieren könnt um so eine LED, eine Lampe oder die Kaffeemaschine ein- bzw. auszuschalten. Letzteres ist jedoch nicht mehr Bestandteil unseres Projektes...
 
 Zuletzt werden die beiden Komponenten, also die Ergebnisse aus Elektrotechnik und Informatik zur Lautsprecherbox zusammengesetzt. 
