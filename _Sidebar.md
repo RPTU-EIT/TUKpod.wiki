@@ -15,5 +15,5 @@
   * [Versuch 5.1](https://github.com/TUK-EIT/tukpod/wiki/Versuch-5.1-(Zusatz))
   * [Versuch 5.2](https://github.com/TUK-EIT/tukpod/wiki/Versuch-5.2)
 * [tukpod](https://github.com/TUK-EIT/tukpod/wiki/tukpod)
-* [RaspberryPi - erste Schritte]()
-* [Google Assistant - Sprachsteuerung]()
+* [RaspberryPi - erste Schritte](https://github.com/TUK-EIT/tukpod/wiki/RaspberryPi---erste-Schritte)
+* [Google Assistant - Sprachsteuerung](https://github.com/TUK-EIT/tukpod/wiki/RaspberryPi---Sprachsteuerung-mit-Google-Assistant)
