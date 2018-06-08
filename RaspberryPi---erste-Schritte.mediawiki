@@ -66,7 +66,7 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
 ## den Anweisungen folgen (1.2.3. Befehl runterladen)
 ## Config anpassen (punkt 4 im Link) 
 ###Als Service ausführen, welcher automatisch gestartet wird. Befehl: 
-###"sudo dpkg-reconfigure mopidy"
+####"sudo dpkg-reconfigure mopidy"
 ### jetzt Ordner erstellen mit Namen
 #### Befehl: „sudo nano /etc/mopidy/mopidy.conf
 ### in Datei Kopieren:
@@ -78,14 +78,15 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
  zeroconf = Mopidy HTTP server on $hostname
 ### dann Speicher und verlassen
 ## Service (Mopidy) Starten: Befehl: „sudo service mopidy start“
-## Weboberfläche kann geöffnet werden: http://Ip-adresse:Port (6680)
+## Weboberfläche kann geöffnet werden: http://Ip-adresse:Port (Port=6680)
 
 # Pip installieren
 ## Befehl: „sudo apt install python-pip“
 
-# TuneIn installieren
+
+# Eine Musikquell, z.B. TuneIn installieren (man kann beliebig weiter wählen)
 ## https://docs.mopidy.com/en/latest/ext/backends/
-## Befehl immer mir sudo: „sudo pip install Mopidy-TuneIn“
+## Befehl immer mit sudo: „sudo pip install Mopidy-TuneIn“
 ## dann Plugin installieren <br />
 Befehl: „sudo apt-get install gstreamer1.0-plugins-bad“
 
