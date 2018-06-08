@@ -64,7 +64,8 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
 
 # [https://docs.mopidy.com/en/latest/installation/debian/#debian-install Mopidy] runterladen
 ## den Anweisungen folgen (1.2.3. Befehl runterladen)
-## Config anpassen (punkt 4 im Link)
+## Config anpassen (punkt 4 im Link) 
+###Als Service ausführen, welcher automatisch gestartet wird. Befehl: sudo dpkg-reconfigure mopidy
 ### jetzt Ordner erstellen mit Namen
 #### Befehl: „sudo nano /etc/mopidy/mopidy.conf
 ### in Datei Kopieren:
