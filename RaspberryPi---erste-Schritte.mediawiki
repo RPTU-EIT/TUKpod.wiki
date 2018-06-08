@@ -26,7 +26,7 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
 ## Passwort: raspberry
 ## Nach Updates schauen und aktualisieren
 ### Befehl: „sudo apt update“ (schaut nach neuer Software)
-### Befehl: „sudo apt upgrade“ (aktualisiert)
+### Befehl: „sudo apt upgrade“ (aktualisiert -> kann bis zu 15 min dauern!)
 ### Grundlegende Einstellungen vornehmen über „raspi-config“
 
 # Lautsprecher Test (alles anschließen)
