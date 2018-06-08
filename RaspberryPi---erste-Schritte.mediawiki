@@ -17,9 +17,12 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
 ### PI an Strom stecken
 
 # Verbindung herstellen
-## Terminal öffnen (Linus & Mac schon vorhanden;; Windows Programm "Putty" wird benötigt)
+## Terminal öffnen (Linux & Mac schon vorhanden;; Windows -> Programm "Putty" wird benötigt)
 ## Mit Raspberry verbinden über ssh
-
+###ssh pi@raspberrypi    (original-Name)
+###ssh pi@"IP-Adresse"
+###ssh pi@"Pi-Name"
+###Windows: Putty starten -> Typ "SSH" auswählen -> Hostnamen/Pi-Name/IP-Adresse eingeben
 ## Passwort: raspberry
 ## Nach Updates schauen und aktualisieren
 ### Befehl: „sudo apt update“ (schaut nach neuer Software)
