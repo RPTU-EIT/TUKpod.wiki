@@ -28,7 +28,7 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 ## jetzt neues Terminal öffnen, dort befehl hineinkopieren und evtl folgendes ersetzen: <surname> durch pi und
 <device ip> durch ip-adresse und <path/totalassistant> durch /home/pi
 (achtung auch die spitzen klammern löschen)
-## scp ~/Downloads/credentials.json pi@raspberry-pi-ip-address:/home/pi/
+## Befehl: scp ~/Downloads/credentials.json pi@raspberry-pi-ip-address:/home/pi/
 ### Für Windows: credentials.json mit winscp auf den raspberry kopieren
 ## dann auf „NEXT“
 ## und dann auf „SKIP“
