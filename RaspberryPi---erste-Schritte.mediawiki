@@ -5,11 +5,11 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
 ## [https://www.raspberrypi.org/downloads/raspbian/ Raspbian] Betriebssystem herunterladen
 ##* in der "Lite" Version wird keine graphische Oberfläche installiert. Das reicht uns völlig aus
 ##* wer lieber einen Bildschirm anschließen möchte, läd die Version "with Desktop" herunter
-## „Etcher“ runterladen (gleiche Seite)
-## SD-Karte in PC/Mac einlegen
+## „Etcher“ runterladen -> siehe Installation Guid
+## SD-Karte in PC einlegen
 
 ### „.img“- Datei aus der obigen ZIP-Datei mit Etcher auf SD-Karte laden
-### Datei mit Namen „ssh“ erstellen (mit Texteditor für normale Textdateien und auf boot-Partition der SD-Karte laden. WICHTIG: Die Datei hat KEINE endung!)
+### Datei mit Namen „ssh“ erstellen; benötigt keinen Inhalt (mit Texteditor für normale Textdateien und auf boot-Partition der SD-Karte laden. WICHTIG: Die Datei hat KEINE endung!)
 ### Datei mit Namen „wpa_supplicant.conf“ auf boot laden (mit Inhalt) <br />[https://www.dahlen.org/2017/10/raspberry-pi-zero-w-headless-setup/ hier] die entsprechenden Felder sind anzupassen (ssid und psk)
 ## SD-Karte verwenden
 ### SD-Karte sicher trennen
