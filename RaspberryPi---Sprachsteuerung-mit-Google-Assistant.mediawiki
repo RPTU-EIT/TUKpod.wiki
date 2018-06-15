@@ -91,15 +91,12 @@ tcp auth-ip… machen die Raute weg und ändern die IP-adresse 127.0.0.1
 ## pulseaudio —start (zweimal minus)
 
 # emacs /etc/mopidy/mopidy.conf
- [audio]
 
+ [audio]
  mixer = software
  mixer_volume =
-
  #output = alsasink
-
  output = pulsesink server=127.0.0.1
-
  buffer_time =
 
 Datei speichern und schließen
