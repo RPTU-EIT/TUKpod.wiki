@@ -106,6 +106,7 @@ Datei speichern und schließen
 
 # Für anderen Befehle:
 ## jetzt hier: https://developers.google.com/assistant/sdk/guides/service/python/extend/register-device-traits
+## für LED kann der Trait "on/of" verwendet werden
 ### Die Punkte unter „Register Traits for the Device“ abhandeln (Für die LED)
 ### Die Punkte unter „Handle Commands on the Device“ abhandeln (Für die LED)
 ### Add More Traits and Handlers abhandeln (Für LED)
