@@ -65,12 +65,13 @@ cpstest-ab5ee-cps-workshop-zwhnho
 ## werden aufgefordert Enter zu drücken, das tun wir
 ## und sagen in Mikrofon „Who am I“ (oder auf Deutsch wenn Deutsch eingestellt ist und bekommen eine Antwort
 
+# Um Mopidy und Google Assistant gleichzeitig zu benutzen müssen wir pulse Audio installieren
 # pulseaudio installieren
 ## Befehl: „sudo apt install pulseaudio pulseaudio-utils“
 ## Mopidy stoppen
 ## „sudo service mopidy stop“
 
-# Um Mopidy und Google Assistant gleichzeitig zu benutzen müssen wir pulse Audio installieren
+Konfiguration anpassen
 ## „sudo emacs /etc/asound.conf“
 ## den Inhalt löschen und folgendes einfügen:
  pcm.pulse { type pulse }
