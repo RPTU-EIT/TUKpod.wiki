@@ -51,9 +51,11 @@ durch Project-ID ersetzen und my-model durch Model-ID Erstzen. (unter
 „Actions Console“ bekommen wir die Model-ID und wenn wir ganz oben links auf
 den „Zahnrad“ und auf "project Settings“ gehen bekommen wir Project-ID
 
+
 Mopidy und Google Assistant können nicht gleichzeitig laufen, da aber in Tag 1 durch das
 herunterfahren Mopidy getrennt wurde, ist Mopidy „Heute“ nicht aktiv und wir können mit
 Google Assistant weiter machen
+
 Mein Befehl sieht dann so aus:
 googlesamples-assistant-pushtotalk --project-id cpstest-ab5ee --device-model-id
 cpstest-ab5ee-cps-workshop-zwhnho
