@@ -57,9 +57,6 @@ den „Zahnrad“ und auf "project Settings“ gehen bekommen wir Project-ID
 Mein Befehl sieht dann so aus:
 googlesamples-assistant-pushtotalk --project-id cpstest-ab5ee --device-model-id
 cpstest-ab5ee-cps-workshop-zwhnho
-Bekommen im Terminal folgende Meldung und drücken „Enter“
-dort auf den Link gehen:
-dann auf Aktivieren klicken
 
 # Sprachfunktion testen
 ## googlesamples-assistant-pushtotalk --project-id cpstest-ab5ee --device-model-id
