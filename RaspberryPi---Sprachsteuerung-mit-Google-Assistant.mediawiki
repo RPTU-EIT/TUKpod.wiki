@@ -111,8 +111,8 @@ Datei speichern und schließen
 ### Die Punkte unter „Handle Commands on the Device“ abhandeln (Für die LED)
 ### Add More Traits and Handlers abhandeln (Für LED)
 ### Register Custom Device Actions abhandeln
-JetztFolgende Befehl in eine Datei einfügen, der Befehl der unter dem Link
-eingegeben ist, ist für LED, der unten stehende Link ist für Stop and Play Music:
+####JetztFolgenden code in eine Datei einfügen. Der Beispielcode in der Anleitung ist für eine LED.
+####hier unten steht unser spezifischer Code für Stop and Play Music:
 
  {
  "manifest": {
