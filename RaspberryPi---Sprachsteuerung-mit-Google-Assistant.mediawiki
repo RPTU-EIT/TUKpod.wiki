@@ -127,4 +127,4 @@ Beispiel: wget https://dl.google.com/gactions/updates/bin/linux/arm/gactions"
 ### Dann auf die Url der im Terminal gegeben wird. und den code kopieren und einfügen
 ### Jetzt weiter mit „Modify the sample“
 ### Auf der Weboberfläche unter api-explorer finden wir links Playback finden wir wieder die verschiedenen Befehle, die wir unter pushtotalk.py einfügen können (Beispiel: play and stop)
-### Anschließend gehts weiter mit „Run the Time“
+### Anschließend gehts weiter mit „Run the Sample“
