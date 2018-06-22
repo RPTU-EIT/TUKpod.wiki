@@ -46,6 +46,7 @@ Kurzanleitung TUKpod
 ## den link, der im Terminal angezeigt wird besuchen
 ## den code dort kopieren und im Terminal eingeben
 ## Jetzt unter „Install the SDK and Sample Code“ ganz unten auf „Next Step“
+## ab hier gehen wir für alles folgende davon aus, dass wir uns in einer virtuellen Umgebung befinden. Das kann man durch folgende Anzeige erkennen: (env) 
 ## Jetzt sind wir bei „Run the Sample Code“, dort den Link kopieren und my-devproject
 durch Project-ID ersetzen und my-model durch Model-ID Erstzen. (unter
 „Actions Console“ bekommen wir die Model-ID und wenn wir ganz oben links auf
