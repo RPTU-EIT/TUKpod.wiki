@@ -127,4 +127,30 @@ Beispiel: wget https://dl.google.com/gactions/updates/bin/linux/arm/gactions"
 ### Dann auf die Url der im Terminal gegeben wird. und den code kopieren und einfügen
 ### Jetzt weiter mit „Modify the sample“
 ### Auf der Weboberfläche unter api-explorer finden wir links Playback finden wir wieder die verschiedenen Befehle, die wir unter pushtotalk.py einfügen können (Beispiel: play and stop)
+### hier ist unser spezifischer Code:
+
+@device_handler.command('com.acme.commands.play_music')
+    def playMusic(playback):
+        logging.info('play music handler')
+        url = "http://localhost:6680/mopidy/rpc"
+        data = '''{
+            "method": "core.playback.play",
+            "jsonrpc": "2.0",
+            "params": {},
+            "id": 1
+         }'''
+        response = requests.post(url, data=data)
+
+    @device_handler.command('com.acme.commands.stop_music')
+    def playMusic(playback):
+        logging.info('stop music handler')
+        url = "http://localhost:6680/mopidy/rpc"
+        data = '''{
+            "method": "core.playback.stop",
+            "jsonrpc": "2.0",
+            "params": {},
+            "id": 1
+         }'''
+        response = requests.post(url, data=data)
+
 ### Anschließend gehts weiter mit „Run the Sample“
