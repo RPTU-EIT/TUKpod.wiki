@@ -9,7 +9,7 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
 ## SD-Karte in PC einlegen
 
 ### „.img“- Datei aus der obigen ZIP-Datei mit Etcher auf SD-Karte laden
-### Datei mit Namen „ssh“ erstellen; benötigt keinen Inhalt (mit Texteditor für normale Textdateien und auf boot-Partition der SD-Karte laden. WICHTIG: Die Datei hat KEINE endung!. in Windows und Mac wird evtl. nur die Boot-Partition angezeigt)
+### Datei mit Namen „ssh“ erstellen; benötigt keinen Inhalt (mit Texteditor für normale Textdateien und auf boot-Partition der SD-Karte laden. WICHTIG: Die Datei hat KEINE endung!. in Windows und Mac wird evtl. nur die Boot-Partition angezeigt)
 ### Datei mit Namen „wpa_supplicant.conf“ auf boot laden (mit Inhalt) <br />[https://www.dahlen.org/2017/10/raspberry-pi-zero-w-headless-setup/ hier] die entsprechenden Felder sind anzupassen (ssid und psk)
 ## SD-Karte verwenden
 ### SD-Karte sicher trennen
@@ -27,13 +27,13 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
 ## Nach Updates schauen und aktualisieren
 ### Befehl: „sudo apt update“ (schaut nach neuer Software)
 ### Befehl: „sudo apt upgrade“ (aktualisiert -> kann bis zu 15 min dauern!)
-### Grundlegende Einstellungen vornehmen über „raspi-config“
+### Grundlegende Einstellungen vornehmen über „raspi-config“
 
 # Lautsprecher Test (alles anschließen)
-## Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)
+## Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)
 ## Befehl: „speaker-test -c 2 -D hw:1 jetzt hört man einen Ton
 ## Lautstärke einstellen
-### Befehl: „alsamixer“ (über fn-f6 Soundkarte auswählen „USB Audio Device“ und einstellen)
+### Befehl: „alsamixer“ (über fn-f6 Soundkarte auswählen „USB Audio Device“ und einstellen)
 ## Lautsprecher als Standard auswählen
 ### Dazu: „sudo nano /etc/asound.conf“ und folgendes einfügen:
  pcm.!default {
@@ -99,7 +99,7 @@ Empfehlung: Mopidy-MusicBox-Webclient
 ## „sudo service mopidy stop“
 ## „sudo service mopidy start“
 
-# Weboberfläche prüfen
+# Weboberfläche prüfen
 ## Gehen wir auf MusicBox-Webclient -> Browse -> TuneIn-Music, können wir was hören
 
 # Um von Terminal zu bedienen:
@@ -108,7 +108,7 @@ Empfehlung: Mopidy-MusicBox-Webclient
 „sudo pip install Mopidy-API-Explorer“
 ## Mopidy neu Starten (stop und start)
 
-# Weboberfläche prüfen (zusätzlich api-explorer)
+# Weboberfläche prüfen (zusätzlich api-explorer)
 ## Jetzt auf Playback und ausprobieren (cURL Codes kopieren)
 
 # Raspberry herunterfahren bevor man es rauszieht
