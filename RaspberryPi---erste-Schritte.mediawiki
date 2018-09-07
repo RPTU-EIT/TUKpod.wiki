@@ -1,42 +1,76 @@
 == Grundlegende Einrichtung + Mopidy ==
 Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw. Nach-programmieren:
 
-# Betriebssystem vorbereiten und installieren
-## [https://www.raspberrypi.org/downloads/raspbian/ Raspbian] Betriebssystem herunterladen
-##* in der "Lite" Version wird keine graphische Oberfläche installiert. Das reicht uns völlig aus
-##* wer lieber einen Bildschirm anschließen möchte, läd die Version "with Desktop" herunter
-## „Etcher“ runterladen -> siehe Installation Guid
-## SD-Karte in PC einlegen
 
-### „.img“- Datei aus der obigen ZIP-Datei mit Etcher auf SD-Karte laden
-### Datei mit Namen „ssh“ erstellen; benötigt keinen Inhalt (mit Texteditor für normale Textdateien und auf boot-Partition der SD-Karte laden. WICHTIG: Die Datei hat KEINE endung!. in Windows und Mac wird evtl. nur die Boot-Partition angezeigt)
-### Datei mit Namen „wpa_supplicant.conf“ auf boot laden (mit Inhalt) <br />[https://www.dahlen.org/2017/10/raspberry-pi-zero-w-headless-setup/ hier] die entsprechenden Felder sind anzupassen (ssid und psk)
-## SD-Karte verwenden
-### SD-Karte sicher trennen
-### SD-Karten in PI einlegen
-### PI an Strom stecken
-
-# Verbindung herstellen
-## Terminal öffnen (Linux & Mac schon vorhanden;; Windows -> Programm "Putty" wird benötigt)
-## Mit Raspberry verbinden über ssh
-###ssh pi@raspberrypi    (original-Name)
-###ssh pi@"IP-Adresse"
-###ssh pi@"Pi-Name"
-###Windows: Putty starten -> Typ "SSH" auswählen -> Hostnamen/Pi-Name/IP-Adresse eingeben
-## Passwort: raspberry
-## Nach Updates schauen und aktualisieren
-### Befehl: „sudo apt update“ (schaut nach neuer Software)
-### Befehl: „sudo apt upgrade“ (aktualisiert -> kann bis zu 15 min dauern!)
-### Grundlegende Einstellungen vornehmen über „raspi-config“
-
-# Lautsprecher Test (alles anschließen)
-## Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)
-## Befehl: „speaker-test -c 2 -D hw:1 jetzt hört man einen Ton
-## Lautstärke einstellen
-### Befehl: „alsamixer“ (über fn-f6 Soundkarte auswählen „USB Audio Device“ und einstellen)
-## Lautsprecher als Standard auswählen
-### Dazu: „sudo nano /etc/asound.conf“ und folgendes einfügen:
- pcm.!default {
+<ol>
+<li> Betriebssystem vorbereiten und installieren
+ <ol>
+ <li>[https://www.raspberrypi.org/downloads/raspbian/ Raspbian]           Betriebssystem herunterladen
+  <ul>
+  <li> in der "Lite" Version wird keine graphische Oberfläche       installiert. Das reicht uns völlig aus
+  </li>
+  <li> wer lieber einen Bildschirm anschließen möchte, läd die Version "with Desktop" herunter
+  </li>
+  </ul>
+ </li>
+ <li> „Etcher“ runterladen -> siehe Installation Guid</li>
+ <li> SD-Karte in PC einlegen
+  <ul>
+  <li> „.img“- Datei aus der obigen ZIP-Datei mit Etcher auf SD-Karte laden
+  </li>
+  <li> Datei mit Namen „ssh“ erstellen; benötigt keinen Inhalt (mit Texteditor für normale Textdateien und auf boot-Partition der SD-Karte laden. WICHTIG: Die Datei hat KEINE endung!. in Windows und Mac wird evtl. nur die Boot-Partition angezeigt)
+  </li>
+  <li> Datei mit Namen „wpa_supplicant.conf“ auf boot laden (mit Inhalt) <br />[https://www.dahlen.org/2017/10/raspberry-pi-zero-w-headless-setup/ hier] die entsprechenden Felder sind anzupassen (ssid und psk)
+  </li>
+  </ul>
+ </li>
+ <li> SD-Karte verwenden
+  <ul>
+  <li>SD-Karte sicher trennen</li>
+  <li> SD-Karten in PI einlegen</li>
+  <li> PI an Strom stecken</li>
+  </ul>
+ </li> 
+ </ol>
+</li>
+<li> Verbindung herstellen
+ <ol> 
+ <li> Terminal öffnen (Linux & Mac schon vorhanden;; Windows -> Programm "Putty" wird benötigt)
+ </li>
+ <li> Mit Raspberry verbinden über ssh
+  <ul>
+  <li> ssh pi@raspberrypi (original-Name)</li>
+  <li> ssh pi@"IP-Adresse"</li>
+  <li> ssh pi@"Pi-Name"</li>
+  <li> Windows: Putty starten -> Typ "SSH" auswählen -> Hostnamen/Pi-Name/IP-Adresse eingeben</li>
+  </ul>
+ </li>
+ <li> Passwort: raspberry</li>
+ <li> Nach Updates schauen und aktualisieren
+  <ul>
+  <li> Befehl: „sudo apt update“ (schaut nach neuer Software)   
+  </li>
+  <li> Befehl: „sudo apt upgrade“ (aktualisiert -> kann bis zu 15 min dauern!)</li>
+  <li> Grundlegende Einstellungen vornehmen über „raspi-config“
+  </li>
+  </ul> 
+ </li>
+ </ol>
+</li>
+<li> Lautsprecher Test (alles anschließen)
+ <ol> 
+ <li> Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)</li>
+ <li> Befehl: „speaker-test -c 2 -D hw:1 jetzt hört man einen Ton</li>
+ <li> Lautstärke einstellen
+  <ul>
+  <li> Befehl: „alsamixer“ (über fn-f6 Soundkarte auswählen „USB Audio Device“ und einstellen)</li>
+  </ul> 
+ </li>
+ <li> Lautsprecher als Standard auswählen
+  <ul>
+  <li> Dazu: „sudo nano /etc/asound.conf“ und folgendes einfügen:
+  <pre>
+pcm.!default {
    type asym
    capture.pcm "mic"
    playback.pcm "speaker"
@@ -53,63 +87,116 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
    pcm "hw:1,0"
    }
  }
-### dann Speichern und verlassen (Strg + O; Strg + X)
+</pre>
+  </li>
+  <li> dann Speichern und verlassen (Strg + O; Strg + X)</li>
+  </ul>
+ </li>
+ </ol>
+</li>
+ 
+<li> Raspberry neustarten
+ <ol>
+ <li> „sudo reboot“</li>
+ <li> „ssh pi@ip-adresse“</li>
+ </ol>
+</li>
+<li> Lautsprecher nochmal testen
+ <ol>
+ <li> „speaker-test -c 2“ Wenn ton, dann alles gut</li>
+ </ol>
+</li>
+<li> [https://docs.mopidy.com/en/latest/installation/debian/#debian-install Mopidy] runterladen
+ <ol>
+  <li> den Anweisungen folgen (1.2.3. Befehl runterladen)</li>
+  <li> Config anpassen (punkt 4 im Link)
+   <ul>
+   <li> Als Service ausführen, welcher automatisch gestartet wird. Befehl:
+    <ul>
+    <li> "sudo dpkg-reconfigure mopidy"</li>
+    </ul>
+   </li>
+   <li> jetzt Ordner erstellen mit Namen
+    <ul>
+     <li> Befehl: „sudo nano /etc/mopidy/mopidy.conf</li>
+    </ul>
+   </li>
+   <li> in Datei Kopieren:
+   <pre> [http]
+         enabled = true
+         hostname = 0.0.0.0
+         port = 6680
+         static_dir =
+         zeroconf = Mopidy HTTP server on $hostname
+   </pre>
+   </li>
+   </ul>
+  </li>
+  <li> dann Speicher und verlassen</li>
+  <li> Service (Mopidy) Starten: Befehl: „sudo service mopidy start“</li>
+  <li> Weboberfläche kann geöffnet werden: http://Ip-adresse:Port (Port=6680)</li>
+ </ol>
+</li>
+<li> Pip installieren
+ <ol>
+ <li> Befehl: „sudo apt install python-pip“</li>
+ </ol>
+</li>
+<li> Eine Musikquell, z.B. TuneIn installieren (man kann beliebig weiter wählen)
+ <ol>
+ <li> https://docs.mopidy.com/en/latest/ext/backends/</li>
+ <li> Befehl immer mit sudo: „sudo pip install Mopidy-TuneIn“</li>
+ <li> dann Plugin installieren
+  <ul>
+  <li> Befehl: „sudo apt-get install gstreamer1.0-plugins-bad“</li>
+  <li> [https://docs.mopidy.com/en/latest/ext/web/ Frontend] auswählen</li>
+  </ul>
+  </li>
+  <li> Empfehlung: Mopidy-MusicBox-Webclient
+   <ul>
+   <li> installieren: (sudo davor hängen wegen Administrator
+    <ul>
+   <li> „sudo pip install Mopidy-MusicBox-Webclient“</li>
+    </ul>
+   </li>
+   </ul>
+  </li>
+ </ol>
+</li>
+<li> Mopidy neu Starten
+ <ol>
+ <li> „sudo service mopidy stop“</li>
+ <li> „sudo service mopidy start“</li>
+ </ol>
+</li>
+<li> Weboberfläche prüfen
+ <ol>
+ <li> Gehen wir auf MusicBox-Webclient -> Browse -> TuneIn-Music, können wir was hören
+ </li>
+ </ol>
+</li>
+<li> Um von Terminal zu bedienen:
+ <ol>
+ <li> https://docs.mopidy.com/en/latest/ext/web/ </li>
+ <li> Mopidy-API-Explorer runterladen
+  <ul>
+  <li> „sudo pip install Mopidy-API-Explorer“
+  </li>
+  </ul> 
+ </li>
+ <li> Mopidy neu Starten (stop und start) </li>
+ </ol>
+</li>
+<li> Weboberfläche prüfen (zusätzlich api-explorer)
+ <ol>
+ <li> Jetzt auf Playback und ausprobieren (cURL Codes kopieren)
+ </li>
+ </ol>
+</li>
+<li> Raspberry herunterfahren bevor man es rauszieht
+ <ol>
+ <li> Befehl: „sudo poweroff“</li>
+ </ol>
+</li>
+</ol>
 
-# Raspberry neustarten
-## „sudo reboot“
-## „ssh pi@ip-adresse“
-
-# Lautsprecher nochmal testen
-## „speaker-test -c 2“ Wenn ton, dann alles gut
-
-# [https://docs.mopidy.com/en/latest/installation/debian/#debian-install Mopidy] runterladen
-## den Anweisungen folgen (1.2.3. Befehl runterladen)
-## Config anpassen (punkt 4 im Link) 
-###Als Service ausführen, welcher automatisch gestartet wird. Befehl: 
-####"sudo dpkg-reconfigure mopidy"
-### jetzt Ordner erstellen mit Namen
-#### Befehl: „sudo nano /etc/mopidy/mopidy.conf
-### in Datei Kopieren:
- [http]
- enabled = true
- hostname = 0.0.0.0
- port = 6680
- static_dir =
- zeroconf = Mopidy HTTP server on $hostname
-### dann Speicher und verlassen
-## Service (Mopidy) Starten: Befehl: „sudo service mopidy start“
-## Weboberfläche kann geöffnet werden: http://Ip-adresse:Port (Port=6680)
-
-# Pip installieren
-## Befehl: „sudo apt install python-pip“
-
-
-# Eine Musikquell, z.B. TuneIn installieren (man kann beliebig weiter wählen)
-## https://docs.mopidy.com/en/latest/ext/backends/
-## Befehl immer mit sudo: „sudo pip install Mopidy-TuneIn“
-## dann Plugin installieren <br />
-Befehl: „sudo apt-get install gstreamer1.0-plugins-bad“
-
-# [https://docs.mopidy.com/en/latest/ext/web/ Frontend] auswählen <br />
-Empfehlung: Mopidy-MusicBox-Webclient
-## installieren: (sudo davor hängen wegen Administrator Rechte)
-### „sudo pip install Mopidy-MusicBox-Webclient“
-
-# Mopidy neu Starten
-## „sudo service mopidy stop“
-## „sudo service mopidy start“
-
-# Weboberfläche prüfen
-## Gehen wir auf MusicBox-Webclient -> Browse -> TuneIn-Music, können wir was hören
-
-# Um von Terminal zu bedienen:
-## https://docs.mopidy.com/en/latest/ext/web/
-## Mopidy-API-Explorer runterladen <br />
-„sudo pip install Mopidy-API-Explorer“
-## Mopidy neu Starten (stop und start)
-
-# Weboberfläche prüfen (zusätzlich api-explorer)
-## Jetzt auf Playback und ausprobieren (cURL Codes kopieren)
-
-# Raspberry herunterfahren bevor man es rauszieht
-## Befehl: „sudo poweroff“
