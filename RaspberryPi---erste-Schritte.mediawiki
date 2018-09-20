@@ -39,18 +39,18 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
  </li>
  <li> Mit Raspberry verbinden über ssh
   <ul>
-  <li> ssh pi@raspberrypi (original-Name)</li>
-  <li> ssh pi@"IP-Adresse"</li>
-  <li> ssh pi@"Pi-Name"</li>
+  <li> <pre>ssh pi@raspberrypi (original-Name)</pre></li>
+  <li> <pre>ssh pi@"IP-Adresse"</pre></li>
+  <li> <pre>ssh pi@"Pi-Name"</pre></li>
   <li> Windows: Putty starten -> Typ "SSH" auswählen -> Hostnamen/Pi-Name/IP-Adresse eingeben</li>
   </ul>
  </li>
  <li> Passwort: raspberry</li>
  <li> Nach Updates schauen und aktualisieren
   <ul>
-  <li> Befehl: „sudo apt update“ (schaut nach neuer Software)   
+  <li> Befehl: <pre>„sudo apt update“ </pre>(schaut nach neuer Software)   
   </li>
-  <li> Befehl: „sudo apt upgrade“ (aktualisiert -> kann bis zu 15 min dauern!)</li>
+  <li> Befehl: <pre>„sudo apt upgrade“ </pre>(aktualisiert -> kann bis zu 15 min dauern!)</li>
   <li> Grundlegende Einstellungen vornehmen über „raspi-config“
   </li>
   </ul> 
@@ -59,16 +59,16 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
 </li>
 <li> Lautsprecher Test (alles anschließen)
  <ol> 
- <li> Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)</li>
- <li> Befehl: „speaker-test -c 2 -D hw:1 jetzt hört man einen Ton</li>
+ <li> Befehl: <pre>„speaker-test -c 2</pre> (mit ctrl c beenden) (jetzt würde man nichts hören)</li>
+ <li> Befehl: <pre>„speaker-test -c 2 -D hw:1 </pre>jetzt hört man einen Ton</li>
  <li> Lautstärke einstellen
   <ul>
-  <li> Befehl: „alsamixer“ (über fn-f6 Soundkarte auswählen „USB Audio Device“ und einstellen)</li>
+  <li> Befehl: <pre>„alsamixer“ (über fn-f6 Soundkarte auswählen „USB Audio Device“ und einstellen)</pre></li>
   </ul> 
  </li>
  <li> Lautsprecher als Standard auswählen
   <ul>
-  <li> Dazu: „sudo nano /etc/asound.conf“ und folgendes einfügen:
+  <li> Dazu: <pre>„sudo nano /etc/asound.conf“</pre> und folgendes einfügen:
   <pre>
 pcm.!default {
    type asym
@@ -97,13 +97,13 @@ pcm.!default {
  
 <li> Raspberry neustarten
  <ol>
- <li> „sudo reboot“</li>
- <li> „ssh pi@ip-adresse“</li>
+ <li> <pre>„sudo reboot“</pre></li>
+ <li> <pre>„ssh pi@ip-adresse“</pre></li>
  </ol>
 </li>
 <li> Lautsprecher nochmal testen
  <ol>
- <li> „speaker-test -c 2“ Wenn ton, dann alles gut</li>
+ <li> <pre>„speaker-test -c 2“ </pre>Wenn ton, dann alles gut</li>
  </ol>
 </li>
 <li> [https://docs.mopidy.com/en/latest/installation/debian/#debian-install Mopidy] runterladen
@@ -113,12 +113,12 @@ pcm.!default {
    <ul>
    <li> Als Service ausführen, welcher automatisch gestartet wird. Befehl:
     <ul>
-    <li> "sudo dpkg-reconfigure mopidy"</li>
+    <li> <pre>"sudo dpkg-reconfigure mopidy"</pre></li>
     </ul>
    </li>
    <li> jetzt Ordner erstellen mit Namen
     <ul>
-     <li> Befehl: „sudo nano /etc/mopidy/mopidy.conf</li>
+     <li> Befehl: <pre>„sudo nano /etc/mopidy/mopidy.conf</pre></li>
     </ul>
    </li>
    <li> in Datei Kopieren:
@@ -133,22 +133,22 @@ pcm.!default {
    </ul>
   </li>
   <li> dann Speicher und verlassen</li>
-  <li> Service (Mopidy) Starten: Befehl: „sudo service mopidy start“</li>
+  <li> Service (Mopidy) Starten: Befehl: <pre>„sudo service mopidy start“</pre></li>
   <li> Weboberfläche kann geöffnet werden: http://Ip-adresse:Port (Port=6680)</li>
  </ol>
 </li>
 <li> Pip installieren
  <ol>
- <li> Befehl: „sudo apt install python-pip“</li>
+ <li> Befehl: <pre>„sudo apt install python-pip“</pre></li>
  </ol>
 </li>
 <li> Eine Musikquell, z.B. TuneIn installieren (man kann beliebig weiter wählen)
  <ol>
  <li> https://docs.mopidy.com/en/latest/ext/backends/</li>
- <li> Befehl immer mit sudo: „sudo pip install Mopidy-TuneIn“</li>
+ <li> Befehl immer mit sudo: <pre>„sudo pip install Mopidy-TuneIn“</pre></li>
  <li> dann Plugin installieren
   <ul>
-  <li> Befehl: „sudo apt-get install gstreamer1.0-plugins-bad“</li>
+  <li> Befehl: <pre>„sudo apt-get install gstreamer1.0-plugins-bad“</pre></li>
   <li> [https://docs.mopidy.com/en/latest/ext/web/ Frontend] auswählen</li>
   </ul>
   </li>
@@ -156,7 +156,7 @@ pcm.!default {
    <ul>
    <li> installieren: (sudo davor hängen wegen Administrator
     <ul>
-   <li> „sudo pip install Mopidy-MusicBox-Webclient“</li>
+   <li> <pre>„sudo pip install Mopidy-MusicBox-Webclient“</pre></li>
     </ul>
    </li>
    </ul>
@@ -165,8 +165,8 @@ pcm.!default {
 </li>
 <li> Mopidy neu Starten
  <ol>
- <li> „sudo service mopidy stop“</li>
- <li> „sudo service mopidy start“</li>
+ <li> <pre>„sudo service mopidy stop“</pre></li>
+ <li> <pre>„sudo service mopidy start“</pre></li>
  </ol>
 </li>
 <li> Weboberfläche prüfen
@@ -180,7 +180,7 @@ pcm.!default {
  <li> https://docs.mopidy.com/en/latest/ext/web/ </li>
  <li> Mopidy-API-Explorer runterladen
   <ul>
-  <li> „sudo pip install Mopidy-API-Explorer“
+  <li> <pre>„sudo pip install Mopidy-API-Explorer“</pre>
   </li>
   </ul> 
  </li>
@@ -195,8 +195,7 @@ pcm.!default {
 </li>
 <li> Raspberry herunterfahren bevor man es rauszieht
  <ol>
- <li> Befehl: „sudo poweroff“</li>
+ <li> Befehl: <pre>„sudo poweroff“</pre></li>
  </ol>
 </li>
 </ol>
-
