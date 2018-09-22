@@ -11,36 +11,37 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
   <li>Jetzt auf den Button „Go to the Actions Console“
   <ul>
    <li> einloggen </li>
+   <li> auf „add import project“</li>
+   <li> Name z.B. „CPSTest“ Land: Germany</li>
+   <li> dann auf „Create Project“</li>
+   <li> bisschen warten </li>
   </ul>
   </li>
-
+  <li> jetzt haben wir die Punkte 1-4 auf dem Link unter "Configure a Developer Project and Account Settings“ behandelt</li>
+  <li> weiter mit Schritt 5, auf den Button „Enable The API“</li>
+  <li> auf aktivieren und das erstellte Projekt (CPSTest) anklicken und öffnen</li>
+  <li> jetzt wieder auf dem Link unter "Configure a Developer Project and Account Settings“ auf „Activity Controls page“ (am besten in neuem Tab öffnen)</li>
+  <li> „Web- und App-Aktivitäten“ aktivieren und einen Pfeil neben „Chrome-Browserverlauf…“ setzen und „Geräteinformation“ und „Sprache & Audioaktivitäten“ auch aktivieren</li>
+  <li> dann wieder auf dem Link „configure ..“ ganz unten auf „Next Step“</li>
+  <li> jetzt sind wir bei „Register the Device Model“ unter Punkt 1 auf „Actions Console“</li>
+  <li> dann unser Project wählen (CPSTest)</li>
+  <li> ganz unten links auf „Device registration“</li>
+  <li> Name z.B. „CPS Workshop“</li>
+  <li> Company z.B. „TUK“ </li>
+  <li> Device Typ „Speaker“</li>
+  <li> Download credential.json anklicken und Befehl unten kopieren</li>
+  <li> jetzt neues Terminal öffnen, dort befehl hineinkopieren und evtl folgendes ersetzen: 
+  <pre> <surname> </pre> durch <pre>pi</pre> und <pre><device ip></pre> durch <pre>ip-adresse</pre> und <pre><path/totalassistant></pre> durch <pre> /home/pi </pre> (achtung auch die spitzen klammern löschen)
+  </li>
+  <li> Befehl:
+  <pre> scp ~/Downloads/credentials.json pi@raspberry-pi-ip-address:/home/pi/ </pre>
+  </li>
+ 
 
 
  </ol>
 </ol>
 
-### einloggen
-### auf „add import project“
-### Name z.B. „CPSTest“ Land: Germany
-### dann auf „Create Project“
-### bisschen warten
-##jetzt haben wir die Punkte 1-4 auf dem Link unter "Configure a Developer Project and Account Settings“ behandelt
-
-## weiter mit Schritt 5, auf den Button „Enable The API“
-## auf aktivieren und das erstellte Projekt (CPSTest) anklicken und öffnen
-## jetzt wieder auf dem Link unter "Configure a Developer Project and Account Settings“ auf „Activity Controls page“ (am besten in neuem Tab öffnen)
-## „Web- und App-Aktivitäten“ aktivieren und einen Pfeil neben „Chrome-Browserverlauf…“ setzen und „Geräteinformation“ und „Sprache & Audioaktivitäten“ auch aktivieren
-## dann wieder auf dem Link „configure ..“ ganz unten auf „Next Step“
-## jetzt sind wir bei „Register the Device Model“ unter Punkt 1 auf „Actions Console“
-## dann unser Project wählen (CPSTest)
-## ganz unten links auf „Device registration“
-## Name z.B. „CPS Workshop“
-## Company z.B. „TUK“
-## Device Typ „Speaker“
-## Download credential.json anklicken und Befehl unten kopieren
-## jetzt neues Terminal öffnen, dort befehl hineinkopieren und evtl folgendes ersetzen: <surname> durch pi und
-<device ip> durch ip-adresse und <path/totalassistant> durch /home/pi
-(achtung auch die spitzen klammern löschen)
 ## Befehl: scp ~/Downloads/credentials.json pi@raspberry-pi-ip-address:/home/pi/
 ### Für Windows: credentials.json mit winscp auf den raspberry kopieren
 ## dann auf „NEXT“
