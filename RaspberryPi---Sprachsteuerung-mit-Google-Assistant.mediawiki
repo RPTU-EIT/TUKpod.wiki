@@ -3,32 +3,32 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 
 
 <ol>
- <li>Google Assistant installieren</li>
+ <li>Google Assistant installieren
  <ol>
   <li> hier: https://developers.google.com/assistant/sdk/guides/service/python/</li>
-  <li>dann links auf "Embed the Google Assistant"</li>
-  <li> dort sind die Punkte 1 und 2 schon erledigt also weiter mit 3 „Configure a Developer Project and Account Settings“</li>
-  <li>Jetzt auf den Button „Go to the Actions Console“
+  <li>dann links auf <i>"Embed the Google Assistant"</i></li>
+  <li> dort sind die Punkte 1 und 2 schon erledigt also weiter mit 3 <i>„Configure a Developer Project and Account Settings“</i></li>
+  <li>Jetzt auf den Button <i>„Go to the Actions Console“</i>
   <ul>
    <li> einloggen </li>
-   <li> auf „add import project“</li>
-   <li> Name z.B. „CPSTest“ Land: Germany</li>
-   <li> dann auf „Create Project“</li>
+   <li> auf <i>„add import project“</i></li>
+   <li> Name z.B. <i>„CPSTest“</i> Land: Germany</li>
+   <li> dann auf <i>„Create Project“</i></li>
    <li> bisschen warten </li>
   </ul>
   </li>
-  <li> jetzt haben wir die Punkte 1-4 auf dem Link unter "Configure a Developer Project and Account Settings“ behandelt</li>
-  <li> weiter mit Schritt 5, auf den Button „Enable The API“</li>
+  <li> jetzt haben wir die Punkte 1-4 auf dem Link unter <i>"Configure a Developer Project and Account Settings“</i> behandelt</li>
+  <li> weiter mit Schritt 5, auf den Button <i>„Enable The API“</i></li>
   <li> auf aktivieren und das erstellte Projekt (CPSTest) anklicken und öffnen</li>
-  <li> jetzt wieder auf dem Link unter "Configure a Developer Project and Account Settings“ auf „Activity Controls page“ (am besten in neuem Tab öffnen)</li>
-  <li> „Web- und App-Aktivitäten“ aktivieren und einen Pfeil neben „Chrome-Browserverlauf…“ setzen und „Geräteinformation“ und „Sprache & Audioaktivitäten“ auch aktivieren</li>
-  <li> dann wieder auf dem Link „configure ..“ ganz unten auf „Next Step“</li>
-  <li> jetzt sind wir bei „Register the Device Model“ unter Punkt 1 auf „Actions Console“</li>
+  <li> jetzt wieder auf dem Link unter <i>"Configure a Developer Project and Account Settings“</i> auf <i>„Activity Controls page“</i> (am besten in neuem Tab öffnen)</li>
+  <li> <i>„Web- und App-Aktivitäten“</i> aktivieren und einen Pfeil neben <i>„Chrome-Browserverlauf…“</i> setzen und <i>„Geräteinformation“</i> und <i>„Sprache & Audioaktivitäten“</i> auch aktivieren</li>
+  <li> dann wieder auf dem Link <i>„configure ..“</i> ganz unten auf <i>„Next Step“</i></li>
+  <li> jetzt sind wir bei <i>„Register the Device Model“</i> unter Punkt 1 auf <i>„Actions Console“</i></li>
   <li> dann unser Project wählen (CPSTest)</li>
-  <li> ganz unten links auf „Device registration“</li>
-  <li> Name z.B. „CPS Workshop“</li>
-  <li> Company z.B. „TUK“ </li>
-  <li> Device Typ „Speaker“</li>
+  <li> ganz unten links auf <i>„Device registration“</i></li>
+  <li> Name z.B. <i>„CPS Workshop“</i></li>
+  <li> Company z.B. <i>„TUK“</i> </li>
+  <li> Device Typ <i>„Speaker“</i></li>
   <li> Download credential.json anklicken und Befehl unten kopieren</li>
   <li> jetzt neues Terminal öffnen, dort befehl hineinkopieren und evtl folgendes ersetzen: 
   <pre> <surname> </pre> durch <pre>pi</pre> und <pre><device ip></pre> durch <pre>ip-adresse</pre> und <pre><path/totalassistant></pre> durch <pre> /home/pi </pre> (achtung auch die spitzen klammern löschen)
@@ -36,114 +36,110 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
   <li> Befehl:
   <pre> scp ~/Downloads/credentials.json pi@raspberry-pi-ip-address:/home/pi/ </pre>
   </li>
- 
-
-
- </ol>
-</ol>
-
-## Befehl: scp ~/Downloads/credentials.json pi@raspberry-pi-ip-address:/home/pi/
-### Für Windows: credentials.json mit winscp auf den raspberry kopieren
-## dann auf „NEXT“
-## und dann auf „SKIP“
-## dann auf dem Link unter „Register the Device Model“ auf „Next Step“ ganz
-unten
-## jetzt unter „Install the SDK and Sample Code“ unter „(Recommended) For
-Python 3:“ die Befehle alle ausführen
-## unter „Get the package“ den link mit portaudio und google-assistant installieren
-Befehl: „sudo apt install portaudio19-dev libffi-dev libssl-dev“ und „pip Install
-google-assistant-sdk[samples]“ (sollte ohne sudo funktionieren. Kann ggf. Etwas länger
+  <li> Für Windows:
+  <pre> credentials.json </pre> mit winscp auf den raspberry kopieren </li>
+  <li>dann auf <i>„NEXT“</i></li>
+  <li>und dann auf <i>„SKIP“</i></li>
+  <li>dann auf dem Link unter <i>„Register the Device Model“</i> auf <i>„Next Step“</i> ganz
+unten</li> 
+  <li>jetzt unter <i>„Install the SDK and Sample Code“</i> unter <i>„(Recommended) For
+Python 3:“</i> die Befehle alle ausführen</li>
+  <li>unter <i>„Get the package“</i> den link mit portaudio und google-assistant installieren. <br> Befehl:
+  <pre> sudo apt install portaudio19-dev libffi-dev libssl-dev</pre></li>
+  <li> und
+  <pre>pip Install
+google-assistant-sdk[samples]</pre>(sollte ohne sudo funktionieren. Kann ggf. Etwas länger
 dauern) oder einfach dort kopieren
-Kurzanleitung TUKpod
-## dann genauso den Befehl unter „Generate credentials“ installieren
-## bei dem 2. Link erstzen wir /path/to durch /home/pi
-## den link, der im Terminal angezeigt wird besuchen
-## den code dort kopieren und im Terminal eingeben
-## Jetzt unter „Install the SDK and Sample Code“ ganz unten auf „Next Step“
-## ab hier gehen wir für alles folgende davon aus, dass wir uns in einer virtuellen Umgebung befinden. Das kann man durch folgende Anzeige erkennen: (env) 
-## Jetzt sind wir bei „Run the Sample Code“, dort den Link kopieren und my-devproject
-durch Project-ID ersetzen und my-model durch Model-ID Erstzen. (unter
-„Actions Console“ bekommen wir die Model-ID und wenn wir ganz oben links auf
-den „Zahnrad“ und auf "project Settings“ gehen bekommen wir Project-ID
-
-
-#Mopidy und Google Assistant können nicht gleichzeitig laufen, da aber in Tag 1 durch das herunterfahren Mopidy getrennt wurde, ist Mopidy „Heute“ nicht aktiv und wir können mit Google Assistant weiter machen
-
-Mein Befehl sieht dann so aus:
-googlesamples-assistant-pushtotalk --project-id cpstest-ab5ee --device-model-id
-cpstest-ab5ee-cps-workshop-zwhnho
-
-# Sprachfunktion testen
-## googlesamples-assistant-pushtotalk --project-id cpstest-ab5ee --device-model-id
-cpstest-ab5ee-cps-workshop-zwhnho
-## mit —lang de-DE am ende des codes, können wir auf Deutsch reden
-## werden aufgefordert Enter zu drücken, das tun wir
-## und sagen in Mikrofon „Who am I“ (oder auf Deutsch wenn Deutsch eingestellt ist und bekommen eine Antwort
-
-# Um Mopidy und Google Assistant gleichzeitig zu benutzen müssen wir pulse Audio installieren
-# pulseaudio installieren
-## Befehl: „sudo apt install pulseaudio pulseaudio-utils“
-## Mopidy stoppen
-## „sudo service mopidy stop“
-
-Konfiguration anpassen
-## „sudo emacs /etc/asound.conf“
-## den Inhalt löschen und folgendes einfügen:
- pcm.pulse { type pulse }
+Kurzanleitung TUKpod</li>
+  <li>dann genauso den Befehl unter <i>„Generate credentials“</i> installieren</li>
+  <li>bei dem 2. Link erstzen wir
+  <pre>/path/to</pre> durch <pre>/home/pi</pre></li>
+  <li>den link, der im Terminal angezeigt wird besuchen und den code dort kopieren und im Terminal eingeben</li>
+  <li>Jetzt unter <i>„Install the SDK and Sample Code“</i> ganz unten auf <i>„Next Step“</i></li>
+  <li>ab hier gehen wir für alles folgende davon aus, dass wir uns in einer virtuellen Umgebung befinden. Das kann man durch folgende Anzeige erkennen: (env)</li>
+  <li>Jetzt sind wir bei <i>„Run the Sample Code“</i>, dort den Link kopieren und <pre>my-devproject</pre>durch <pre> Project-ID </pre> und <pre>my-model</pre> durch <pre>Model-ID</pre> ersetzen. (unter
+<i>„Actions Console“</i> bekommen wir die Model-ID und wenn wir ganz oben links auf
+den <i>„Zahnrad“</i> und auf <i>"project Settings“</i> gehen bekommen wir Project-ID </li>
+ </ol>
+ </li>
+<li> Mopidy und Google Assistant können nicht gleichzeitig laufen, da aber in Tag 1 durch das herunterfahren Mopidy getrennt wurde, ist Mopidy „Heute“ nicht aktiv und wir können mit Google Assistant weiter machen
+ <ol> 
+ <li> Sprachfunktion testen
+  <pre>ooglesamples-assistant-pushtotalk --project-id cpstest-ab5ee --device-model-id
+cpstest-ab5ee-cps-workshop-zwhnho</pre>
+ </li>
+ <li> mit —lang de-DE am ende des codes, können wir auf Deutsch reden</li>
+ <li>werden aufgefordert Enter zu drücken, das tun wir</li>
+ <li>und sagen in Mikrofon „Who am I“ (oder auf Deutsch wenn Deutsch eingestellt ist und bekommen eine Antwort</li>
+ </ol>
+ </li>
+ <li>Um Mopidy und Google Assistant gleichzeitig zu benutzen müssen wir pulse Audio installieren
+ <ol>
+ <li>pulseaudio installieren</li>
+ <li>Befehl: <pre>sudo apt install pulseaudio pulseaudio-utils</pre></li>
+ <li> Mopidy stoppen <pre>sudo service mopidy stop</pre></li>
+ </ol>
+ </li>
+ <li> Konfiguration anpassen <pre>sudo emacs /etc/asound.conf</pre>
+ <ol>
+ <li>den Inhalt löschen und folgendes einfügen:
+ <pre> pcm.pulse { type pulse }
  ctl.pulse { type pulse }
  pcm.!default { type pulse }
- ctl.!default { type pulse }
-
-# sudo emacs /etc/pulse/default.pa
-## nach verschiedenen Befehlen suchen
-## suchen nach „alsa-sink“ und ändern bei load-module module-alsa-sink device=hw: wollen wir die raute vorne wegmachen (raute steht für kommentar, wir wollen es nicht mehr als Kommentar) und hinten rechts device=hw1,0 schreiben
-## jetzt suchen wir nach tcp und suchen die Zeile mit load-module module-nativeprotocol-
-tcp auth-ip… machen die Raute weg und ändern die IP-adresse 127.0.0.1
-(falls noch nicht)
-## speichern und schließen
-
-# Pulseaudio starten
-## pulseaudio —start (zweimal minus)
-
-# emacs /etc/mopidy/mopidy.conf
-
- [audio]
+ ctl.!default { type pulse } </pre></li>
+ <li> <pre>sudo emacs /etc/pulse/default.pa</pre></li>
+ <li>nach verschiedenen Befehlen suchen</li>
+ <li>suchen nach <i>„alsa-sink“</i> und ändern bei load-module module-alsa-sink device=hw: wollen wir die raute vorne wegmachen (raute steht für kommentar, wir wollen es nicht mehr als Kommentar) und hinten rechts device=hw1,0 schreiben</li>
+ <li>jetzt suchen wir nach tcp und suchen die Zeile mit load-module module-nativeprotocol-tcp auth-ip… machen die Raute weg und ändern die IP-adresse 127.0.0.1
+(falls noch nicht)</li>
+ <li>speichern und schließen</li>
+ </ol>
+ </li>
+ <li> Pulseaudio starten
+ <pre>pulseaudio —start</pre>(zweimal minus)
+ <pre> emacs /etc/mopidy/mopidy.conf</pre>
+ <pre> [audio]
  mixer = software
  mixer_volume =
  #output = alsasink
  output = pulsesink server=127.0.0.1
- buffer_time =
-
-Datei speichern und schließen
-
-# Mopidy starten
-## sudo service mopidy start
-
-# Für anderen Befehle:
-## jetzt hier: https://developers.google.com/assistant/sdk/guides/service/python/extend/register-device-traits
-## für LED kann der Trait "OnOff" verwendet werden
-### Die Punkte unter „Register Traits for the Device“ abhandeln (Für die LED)
-### Die Punkte unter „Handle Commands on the Device“ abhandeln (Für die LED)
-### Add More Traits and Handlers abhandeln (Für LED)
-### Register Custom Device Actions abhandeln
-####Jetzt folgenden code in eine Datei einfügen. Der Beispielcode in der Anleitung ist für eine LED.
-####unser spezifischer Code findet ihr unter: Code "Beispiel_Play_Music.txt"
-
-
-### gactions runterladen:
-### hier: https://developers.google.com/actions/tools/gactions-cli
+ buffer_time = </pre>
+ <ol><li>Datei speichern und schließen</li>
+ </ol>
+ </li>
+ <li> Mopidy starten
+ <pre>sudo service mopidy start</pre>
+ <ol>
+ <li>Für anderen Befehle: https://developers.google.com/assistant/sdk/guides/service/python/extend/register-device-traits</li>
+ <li>für LED kann der Trait "OnOff" verwendet werden
+ <ul>
+ <li>Die Punkte unter <i>„Register Traits for the Device“</i> abhandeln (Für die LED)</li>
+ <li>Die Punkte unter <i>„Handle Commands on the Device“</i> abhandeln (Für die LED)</li>
+ <li>Add More Traits and Handlers abhandeln (Für LED)</li>
+ <li>Register Custom Device Actions abhandeln</li>
+ <ul>
+ <li>Jetzt folgenden code in eine Datei einfügen. Der Beispielcode in der Anleitung ist für eine LED.</li>
+ <li>unser spezifischer Code findet ihr unter: Code "Beispiel_Play_Music.txt"</li>
+ </ul>
+ <li> gactions runterladen:</li>
+ <li>hier: https://developers.google.com/actions/tools/gactions-cli</li>
+ <ul>
+ <li> hier: https://developers.google.com/actions/tools/gactions-cli
 unter „Linux“ dann „arm“ rechter Mausklick und link kopieren
-Terminal: „wget link einfügen“
-Beispiel: wget https://dl.google.com/gactions/updates/bin/linux/arm/gactions"
-### Anschließen im Terminal „chmod +x gactions“ eingeben
-### Dann im Terminal ./gactions update --action_package actions.json --project project_id eingeben
-### project_id ersetzen (vorher schon gesehen)
-### Dann auf die Url der im Terminal gegeben wird. und den code kopieren und einfügen
-### Jetzt weiter mit „Modify the sample“
-### Auf der Weboberfläche unter api-explorer finden wir links Playback finden wir wieder die verschiedenen Befehle, die wir unter pushtotalk.py einfügen können (Beispiel: play and stop)
-### hier ist unser spezifischer Code:
-
-@device_handler.command('com.acme.commands.play_music')
+Terminal: „wget link einfügen“ <br>
+Beispiel: wget https://dl.google.com/gactions/updates/bin/linux/arm/gactions
+ </ul>
+ <li>Anschließen im Terminal <pre>chmod +x gactions</pre> eingeben</li>
+ <li>Dann im Terminal <pre>./gactions update --action_package actions.json --project project_id</pre>eingeben</li>
+ <li>project_id ersetzen (vorher schon gesehen)</li>
+ <li>Dann auf die Url der im Terminal gegeben wird und den code kopieren und einfügen</li>
+ </ul>
+ </li>
+ </ol>
+ <li>Jetzt weiter mit <i>„Modify the sample“</i></li>
+ <li>Auf der Weboberfläche unter api-explorer finden wir links Playback finden wir wieder die verschiedenen Befehle, die wir unter pushtotalk.py einfügen können (Beispiel: play and stop)     </li>
+ <li>hier ist unser spezifischer Code:
+ <pre>@device_handler.command('com.acme.commands.play_music')
     def playMusic(playback):
         logging.info('play music handler')
         url = "http://localhost:6680/mopidy/rpc"
@@ -153,9 +149,8 @@ Beispiel: wget https://dl.google.com/gactions/updates/bin/linux/arm/gactions"
             "params": {},
             "id": 1
          }'''
-        response = requests.post(url, data=data)
-
-    @device_handler.command('com.acme.commands.stop_music')
+        response = requests.post(url, data=data)</pre>
+ <pre>@device_handler.command('com.acme.commands.stop_music')
     def playMusic(playback):
         logging.info('stop music handler')
         url = "http://localhost:6680/mopidy/rpc"
@@ -165,6 +160,13 @@ Beispiel: wget https://dl.google.com/gactions/updates/bin/linux/arm/gactions"
             "params": {},
             "id": 1
          }'''
-        response = requests.post(url, data=data)
+        response = requests.post(url, data=data)</pre>
+ </li>
+ <li> Anschließend gehts weiter mit <i>„Run the Sample“</i></li>
+ 
+ </ol>
 
-### Anschließend gehts weiter mit „Run the Sample“
+</ol>
+
+
+
