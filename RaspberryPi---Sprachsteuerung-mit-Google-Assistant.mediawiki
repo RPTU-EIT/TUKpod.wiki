@@ -65,7 +65,7 @@ den <i>„Zahnrad“</i> und auf <i>"project Settings“</i> gehen bekommen wir 
 <li> Mopidy und Google Assistant können nicht gleichzeitig laufen, da aber in Tag 1 durch das herunterfahren Mopidy getrennt wurde, ist Mopidy „Heute“ nicht aktiv und wir können mit Google Assistant weiter machen
  <ol> 
  <li> Sprachfunktion testen
-  <pre>ooglesamples-assistant-pushtotalk --project-id cpstest-ab5ee --device-model-id
+  <pre>googlesamples-assistant-pushtotalk --project-id cpstest-ab5ee --device-model-id
 cpstest-ab5ee-cps-workshop-zwhnho</pre>
  </li>
  <li> mit —lang de-DE am ende des codes, können wir auf Deutsch reden</li>
