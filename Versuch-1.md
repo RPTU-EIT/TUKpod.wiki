@@ -36,7 +36,7 @@ AudioControlSGTL5000     audioShield;    //xy=500,400
 ```
 Es ist ratsam, sich diesen Code zu kopieren, da wir diesen im nächsten Schritt unseres kleinen Projektes brauchen werden.
 
-## Code
+## 2. Code
 Nun können wir anfangen unseren Teensy zu programmieren. Dazu öffnen wir die [Arduino IDE](https://github.com/TUK-EIT/tukpod/wiki/Arduino-IDE) und erstellen eine neue Datei und speichern diese unter "Versuch_1.ino" ab.<br />
 1. Nun fügen wir den vom zuvor kopieren C++ Code vom Audio System Design Tool **ganz oben** ein.
 2. Jetzt bearbeiten wir die `setup()` Funktion. 
@@ -81,4 +81,4 @@ void loop() {
 	delay(1000);
 }
 ```
-Im [nächsten Schritt](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1---Upload) laden wir den Code unseres ersten Projektes auf den Teensy und hoffen, dass wir keinen Fehler gemacht haben.
+Im [nächsten Schritt](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1---Upload) laden wir den Code unseres ersten Projektes auf den Teensy.
