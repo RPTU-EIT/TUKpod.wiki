@@ -1,7 +1,7 @@
 * [Übersicht](https://github.com/TUK-EIT/tukpod/wiki/)
 * [Materialliste](https://github.com/TUK-EIT/tukpod/wiki/Materialliste)
 * [Getting started](https://github.com/TUK-EIT/tukpod/wiki/Teensy-Setup)
-* [Versuche](https://github.com/TUK-EIT/tukpod/wiki/)
+* [Versuche](https://github.com/TUK-EIT/tukpod/wiki/Versuche)
   * [Versuch 1](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1)
   * [Versuch 2](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2)
     * [Audio Routing](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2-Audio-Routing)
