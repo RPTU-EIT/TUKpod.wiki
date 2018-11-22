@@ -1,5 +1,4 @@
 * [Übersicht](https://github.com/TUK-EIT/tukpod/wiki/)
-* [Materialliste](https://github.com/TUK-EIT/tukpod/wiki/Materialliste)
 * [Getting started](https://github.com/TUK-EIT/tukpod/wiki/Teensy-Setup)
 * [Versuche](https://github.com/TUK-EIT/tukpod/wiki/Versuche)
   * [Versuch 1](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1)
@@ -14,3 +13,4 @@
 * [tukpod](https://github.com/TUK-EIT/tukpod/wiki/tukpod)
 * [RaspberryPi - erste Schritte](https://github.com/TUK-EIT/tukpod/wiki/RaspberryPi---erste-Schritte)
 * [Google Assistant - Sprachsteuerung](https://github.com/TUK-EIT/tukpod/wiki/RaspberryPi---Sprachsteuerung-mit-Google-Assistant)
+* [Materialliste](https://github.com/TUK-EIT/tukpod/wiki/Materialliste)
