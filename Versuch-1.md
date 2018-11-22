@@ -81,7 +81,7 @@ void loop() {
 	delay(1000);
 }
 ```
-Im [nächsten Schritt](https://github.com/TUK-EIT/tukpod/wiki/Versuch-1---Upload) laden wir den Code unseres ersten Projektes auf den Teensy.
+Im nächsten Schritt laden wir den Code unseres ersten Projektes auf den Teensy.
 
 ## 3. Upload
 Nun wollen wir unseren Code auf den Teensy hochladen. Doch bevor wir dies tun können, ist es erforderlich, dass die Arduino IDE mit Teensyduino richtig [installiert](https://github.com/TUK-EIT/tukpod/wiki/Teensy-Setup#software) worden sind!
