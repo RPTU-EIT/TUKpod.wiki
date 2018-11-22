@@ -93,6 +93,7 @@ Nun wollen wir unseren Code auf den Teensy hochladen. Doch bevor wir dies tun k�
 
 Sollten beim Kompilieren Fehler aufgetreten sein, überprüft, ob alle Klammern `{`, `}` richtig gesetzt wurden und ob alle Anweisungen durch ein Semikolon `;` abgeschlossen wurden.
 
-# Oszilloskop
+## Oszilloskop
+Zum Schluss dieses Versuchs wollen wir über ein Oszilloskop verschiedene Signalformen darstellen, um ein besseres Verständnis zu erhalten.
 Square, Sawtooth, Sine, Triangle<br />
 ![images/versuch%201/oscilloscope-waveforms.jpg](images/versuch%201/oscilloscope-waveforms.jpg)
