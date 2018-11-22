@@ -10,7 +10,7 @@
 In Versuch 1 wollen wir uns mit den Grundlagen des Audio System Design Tools und der Arduino IDE vertraut machen. Dazu dient als erstes kleines Projekt ein "Martinshorn" (dazu muss gesagt werden, dass was wir hören werden, wird sich nicht wirklich wie ein Martinshorn anhören. Wir werden lediglich zwei unterschiedliche Töne hören).<br />
 Damit unser kleines Projekt nachvollziehbar wird, gliedern wir es dazu in drei Schritte:
 
-1. # Erstellen des Audio Systems (Audio Routing)
+## 1. Erstellen des Audio Systems (Audio Routing)
 Zunächst müssen wir uns Gedanken über das "Audio System" machen. Damit wir nicht von Hand den C++ Code schreiben müssen nutzen wir das [Audio System Design Tool](https://www.pjrc.com/teensy/gui/index.html). <br />
 1. Wir brauchen zuerst ein Geräusch. Dies übernimmt für uns der Baustein "**waveform**" in der Kategorie _synth_. Den Namen dieses Moduls können wir so belassen, da waveform1 ausreichend beschreibend ist.<br />
 2. Als nächstes benötigen wir noch einen _Ausgang_. Dafür nutzen wir "**i2s**" aus der Kategorie _output_ (Eingang macht keinen Sinn!!). [I2s](https://en.wikipedia.org/wiki/I%C2%B2S) ist ein Standart, um digitale Geräte miteinander zu verbinden. Wir verbinden damit den Teensy mit unserem AudioShield. Da ich den Namen "**i2s1**" nicht ausreichend beschreibend finde, nennen wir ihn in audioOut um.
