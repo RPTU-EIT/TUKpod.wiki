@@ -14,7 +14,10 @@ Nun wünschen wir Dir eine Menge Spaß und natürlich viel Erfolg!
 <br />
 <br />
 # Projektüberblick
-Der TUKpod besteht im Wesentlichen aus zwei großen Komponenten, die sich die beiden Fachbereiche [Elektrotechnik](https://www.eit.uni-kl.de/startseite/) und [Informatik](https://www.informatik.uni-kl.de/) aufgeteilt haben. <br />
+Der TUKpod besteht im Wesentlichen aus zwei großen Komponenten, die sich die beiden Fachbereiche [Elektrotechnik](https://www.eit.uni-kl.de/startseite/) und [Informatik](https://www.informatik.uni-kl.de/) aufgeteilt haben. 
+
+-----------------------Hier Info Aufbau mit Schaubild-------------------------------------------------------------------
+<br />
 
 ## (Audio-)Signalverarbeitung - Elektrotechnik
 Die Elektrotechnik befasst sich mit der Verarbeitung der Signale in diesem Fall sind es elektrische Wellen, die durch einen Input (beispielsweise von Deinem Smartphone) zu den Lautsprechern gelangen müssen und den entsprechenden Ton ausgeben sollen. 
