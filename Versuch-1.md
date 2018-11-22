@@ -95,5 +95,5 @@ Sollten beim Kompilieren Fehler aufgetreten sein, überprüft, ob alle Klammern 
 
 ## Oszilloskop
 Zum Schluss dieses Versuchs wollen wir über ein Oszilloskop verschiedene Signalformen darstellen, um ein besseres Verständnis zu erhalten.
-Square, Sawtooth, Sine, Triangle<br />
+Die Bilder unterhalb des Textes zeigen die Signale Square, Sawtooth, Sine, Triangle, welche wir im Labor näher betrachten werden.<br />
 ![images/versuch%201/oscilloscope-waveforms.jpg](images/versuch%201/oscilloscope-waveforms.jpg)
