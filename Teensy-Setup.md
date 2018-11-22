@@ -11,6 +11,7 @@ Der Teensy wird mit dem AudioShield über sogenannte Pin Header verbunden. Durch
 * Teensy mit einem micro USB Kabel anschließen
 [https://github.com/TUK-EIT/tukpod/wiki/Hardware](https://github.com/TUK-EIT/tukpod/wiki/Hardware)
 <br />
+
 # Software
 Eine ausführliche Anleitung für dein Betriebsystem findest du auf den verlinkten Seiten: <br />
 * [Windows](https://github.com/TUK-EIT/tukpod/wiki/Windows)
