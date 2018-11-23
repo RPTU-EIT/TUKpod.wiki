@@ -10,7 +10,7 @@
 # Beschreibung
 In Versuch 3 möchten wir in Aussicht auf Versuch 4 einen digitalen Filter mit dem Teensy realisieren. Durch Variation der der Grenzfrequenz und der Güte solltest du in der Lage sein Unterschiede in der Ausgabe zu hören.<br />
 
-Ab Versuch 3 sollst du eigenständig arbeiten. D.h. die Versuche sind nicht mehr so ausführlich dokumentiert wie in Versuch 1 & 2. Erarbeite anhand der gegeben Materialen und Quellen im Wiki die letzten Versuche (3 & 4) selbstständig.
+Ab Versuch 3 sollst du eigenständig arbeiten. Die Versuche sind nicht mehr so ausführlich dokumentiert wie in Versuch 1 & 2. Erarbeite anhand der gegeben Materialen und Quellen im Wiki die letzten Versuche (3 & 4) selbstständig.
 # Audio Routing
 In diesem Versuch möchten wir den analogen LineIn Eingang nutzen. Dazu müssen wir die Kabel wie im Bild gezeigt anschließen. Details zum Anschluss finden sich unter: [https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen](https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen)
 ![audioshield-top.jpg](images/versuch%202/audioshield-top.jpg)<br />
