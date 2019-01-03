@@ -69,4 +69,4 @@ In Audacity verwenden wir das Tool unter **Analayse/"Spektrum zeichenen"**.<br/>
 **Graphische Überlagerung:**<br/>
 ![uberlagerung.png](images/versuch%204/ueberlagerung/uberlagerung.png)
 <br/>In der Graphischen Überlagerung wird deutlich, dass die Überlagerung des Lowpasses (grün) und Highpasses (rot) mit kleinem Fehler mit dem blauen Graphen übereinstimmt.<br />Die Abweichnung kann durch verschiedene Achsenskalierungen erklärt werden. Bei der graphischen Überlagerung können diese nicht vollständig ausgeglichen werden. Desweiteren tragen Messungenauigkeiten bzw. Schankungen der "Messgeräte" (Handy, USB-Interface, Audacity, Teensy) zu einer Verschiebung bei.<br/>
-[Weiter zu den Zusatzversuchen](https://github.com/TUK-EIT/tukpod/wiki/Versuch-5.1)
+[Weiter zu den Zusatzversuchen](https://github.com/TUK-EIT/tukpod/wiki/Versuch-5.1-(Zusatz))
