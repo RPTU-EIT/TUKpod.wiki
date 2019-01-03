@@ -1,19 +1,27 @@
 | | |
 |-|-|
-|**Was ist zu tun?**|Wikipedia Artikel zur [Frequenzweiche](https://de.wikipedia.org/wiki/Frequenzweiche_(Lautsprecher)) lesen|
-| |Kurzes Brainstorming über vorgehen in der Gruppe|
-| |Audio Routing |
-| |Code implementieren|
-| |Spektralanalyse|
+|**Was ist zu tun?**|1. Wikipedia Artikel zur [Frequenzweiche](https://de.wikipedia.org/wiki/Frequenzweiche_(Lautsprecher)) lesen|
+| |2. Kurzes Brainstorming über vorgehen in der Gruppe|
+| |3. Audio Routing |
+| |4. Code implementieren|
+| |5. Spektralanalyse|
 | | |
-|**Ziel:**|Frequenzweiche erstellen|
+|**Ziel:**|Das Erstellen einer Frequenzweiche|
 
+# Beschreibung
 Die Frequenzweiche soll einmal tiefe Frequenzen, hohe Frequenzen und mittlere Frequenzen filtern. Diese teilt das Spektrum des Audiosignals auf die zuständigen Lautsprecher (Hoch-, Mittel-, Tieftöner) auf. Sie stellt im Aufbau im Wesentlichen eine Kombination von mehreren Bandpassfiltern (Filter für bestimmte Frequenzbereiche) dar.<br />
 Eine herkömmliche Frequenzweiche (Passiv) ist analog, d.h. diese Bestand aus [Kondensatoren](https://de.wikipedia.org/wiki/Kondensator_(Elektrotechnik)), [Spulen](https://de.wikipedia.org/wiki/Spule_(Elektrotechnik)) und [Widerständen](https://de.wikipedia.org/wiki/Elektrischer_Widerstand), die ein Netzwerk bilden.<br />
 Wir bauen für den TukPod eine digitale Frequenzweiche, welche die Signale digital (durch [Algorithmen](https://de.wikipedia.org/wiki/Algorithmus)) filtert. Die analogen Signale werden zuvor mit einem [A/D-Wandler](https://de.wikipedia.org/wiki/Analog-Digital-Umsetzer) in ein digitales Signal "übersetzt".
 
+## 1. Recherche Frequenzweiche<br/>
+Informiere Dich noch einmal über die Funktion einer Frequenzweiche. Lese hierzu den [Artikel](https://de.wikipedia.org/wiki/Frequenzweiche_(Lautsprecher)) durch. Falls du vorhin die Chance zur Recherche in unserer Fachbereichsbibliothek nicht genutzt hast, so empfehlen wir dir das nun zu tun. Gerne kannst du das zusammen mit deinem Gruppenpartner erledigen. Hier noch einmal zwei Buchvorschläge zum Thema Frequenzweiche:<br/>
+---------Buchvorschläge Thema Frequenzweiche-----------------
 
-# Audio Routing
+## 2. Brainstorming in der Gruppe 
+Tauscht euch nun in der Gruppe über euer Vorgehen aus. Habt ihr die Funktion einer Frequenzweiche verstanden? Falls nicht, so erklärt es euch gegenseitig. Erst wenn du etwas gut und einfach erklären kannst, hast du es auch richtig verstanden.<br/> Ist dies erledigt, so könnt ihr nun mit dem Audio Routing beginnen.
+
+
+## 3. Audio Routing
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
 In Versuch 4 bauen wir eine Frequenzweiche mit einem Highpass und Lowpass. Da wir nur ein AudioShield zur Verfügung haben, werden wir auf den Stereo Sound verzichten müssen.<br />
 _(Es gibt auch einen Ansatz für Quad Channel I2S Audio unter https://www.pjrc.com/store/teensy3_audio.html : Schematic, Version 2 oder https://www.sparkfun.com/news/2055)_<br /><br />
@@ -36,8 +44,8 @@ AudioControlSGTL5000     audioShield;    //xy=200,381
 // GUItool: end automatically generated code
 ```
 
-# Code
-[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino)<br /><br />
+## 4. Code
+Hier gibt es den Code:<br/>[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example4.ino)<br /><br />
 
 
 Im [nächsten Schritt](https://github.com/TUK-EIT/tukpod/wiki/Versuch-4---Spektralanalyse) führen wir eine Spektralanalyse durch, um zu überprüfen, ob unsere Filter ihre Funktion erfüllen.
@@ -60,4 +68,5 @@ In Audacity verwenden wir das Tool unter **Analayse/"Spektrum zeichenen"**.<br/>
 ![spektrum-lowpass-400hz-highpass-5000Hz.jpg](images/versuch%204/ueberlagerung/spektrum-lowpass-400hz-highpass-5000Hz.jpg)<br/> <br/>
 **Graphische Überlagerung:**<br/>
 ![uberlagerung.png](images/versuch%204/ueberlagerung/uberlagerung.png)
-<br/>In der Graphischen Überlagerung wird deutlich, dass die Überlagerung des Lowpasses (grün) und Highpasses (rot) mit kleinem Fehler mit dem blauen Graphen übereinstimmt.<br />Die Abweichnung kann durch verschiedene Achsenskalierungen erklärt werden. Bei der graphischen Überlagerung können diese nicht vollständig ausgeglichen werden. Desweiteren tragen Messungenauigkeiten bzw. Schankungen der "Messgeräte" (Handy, USB-Interface, Audacity, Teensy) zu einer Verschiebung bei.
+<br/>In der Graphischen Überlagerung wird deutlich, dass die Überlagerung des Lowpasses (grün) und Highpasses (rot) mit kleinem Fehler mit dem blauen Graphen übereinstimmt.<br />Die Abweichnung kann durch verschiedene Achsenskalierungen erklärt werden. Bei der graphischen Überlagerung können diese nicht vollständig ausgeglichen werden. Desweiteren tragen Messungenauigkeiten bzw. Schankungen der "Messgeräte" (Handy, USB-Interface, Audacity, Teensy) zu einer Verschiebung bei.<br/>
+[Weiter zu den Zusatzversuchen](https://github.com/TUK-EIT/tukpod/wiki/Versuch-5.1)
