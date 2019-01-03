@@ -64,4 +64,5 @@ Als einfacher WLAN-fähiger Lautsprecher ist der "Pi" nun schon zu gebrauchen. J
 Ganz nebenbei können wir damit dann auch alle anderen Funktionen und Dienste nutzen, die uns der Google Assistant bietet und wie man sie bereits vom Android Smartphone kennt.
 Ihr werdet dabei auch lernen, wie ihr eure eigenen, weiteren Befehle einprogrammieren könnt um so eine LED, eine Lampe oder die Kaffeemaschine ein- bzw. auszuschalten. Letzteres ist jedoch nicht mehr Bestandteil unseres Projektes...
 
-Zuletzt werden die beiden Komponenten, also die Ergebnisse aus Elektrotechnik und Informatik zur Lautsprecherbox zusammengesetzt. 
+Zuletzt werden die beiden Komponenten, also die Ergebnisse aus Elektrotechnik und Informatik zur Lautsprecherbox zusammengesetzt. <br/> <br/>
+[Hier gehts weiter](https://github.com/TUK-EIT/tukpod/wiki/Teensy-Setup)
