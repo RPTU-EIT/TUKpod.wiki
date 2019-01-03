@@ -10,21 +10,25 @@ Befestige bitte nun den Teensy und das AudioShield, wie auf dem folgenden Bild g
 * Teensy und AudioShield auf Steckboard befestigen<br />
 ![teensy-audioShield-breadboard.jpg](images/teensy%20setup/teensy-audioShield-breadboard.jpg) <br />
 Um einen Überblick über die Belegung der einzelnen Pins am Mikrocontroller zu erhalten, schaue dir bitte [hier](https://github.com/TUK-EIT/tukpod/wiki/Teensy-3.5) die Pin Assignment an. Anschließend kannst du den Teensy mit einem micro USB Kabel an den Pc anschließen. <br/>
-* Teensy mit einem micro USB Kabel anschließen
-[https://github.com/TUK-EIT/tukpod/wiki/Hardware](https://github.com/TUK-EIT/tukpod/wiki/Hardware)
-<br />
+Im nächsten Schritt geht es um die Installation der Software. Wähle hierzu bitte das passende Tutorial aus und installiere die Software. <br />
 
 # Software
 Eine ausführliche Anleitung für dein Betriebsystem findest du auf den verlinkten Seiten: <br />
 * [Windows](https://github.com/TUK-EIT/tukpod/wiki/Windows)
 * [Linux/Ubuntu](https://github.com/TUK-EIT/tukpod/wiki/Linux-Ubuntu)
-* [MacOS](https://github.com/TUK-EIT/tukpod/wiki/macOS)
+* [MacOS](https://github.com/TUK-EIT/tukpod/wiki/macOS) <br />
+<br />
+Im nächsten Schritt richtest du die Arduino IDE ein.
 
 # Einrichten der Arduino IDE
 Ausführliche Anleitung: [https://www.pjrc.com/teensy/td_usage.html](https://www.pjrc.com/teensy/td_usage.html)
 * Tools/Werkzeuge -> Board -> Teensy3.5 auswählen
 * Tools/Werkzeuge -> Keyboard Layout -> Deutsch
 * Tools/Werkzeuge -> Port auswählen
+<br />
+<br />
+Jetzt noch ein kleiner Funktionstest. Hierzu bitte in den folgenden Schritten das Programm auf den Teensy spielen.<br />
+Wenn alle funktioniert, sollte die LED auf dem Board blinken. 
 
 # Funktionstest
 * Arduino IDE öffnen
