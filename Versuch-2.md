@@ -9,10 +9,17 @@
 # Beschreibung
 In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...) an unseren Teensy anschließen und das Signal ohne Veränderung am Kopfhörer Ausgang ausgeben. Zudem möchten wir ein [Potentiometer](https://github.com/TUK-EIT/tukpod/wiki/Potentiometer) nutzen, um die Lautstärke am Kopfhörer Ausgang zu steuern.<br />
 
-## 1. Erstellen des Audio Systems (Audio Routing) <br/>
+## 1. Funktion eines Potentiometers <br/>
+-----------------Bild eines Poti--------------<br/>
+Ein Potentiometer ist ein elektrisches Bauelement mit einem Widerstand, dessen Werte mechanisch einstellbar sind.
+Wie auf dem Bild oben zu sehen ist hat er drei Anschlüsse und wird als einstellbarer Spannungsteiler eingesetzt. Im folgenden ein Bild eines Spannungsteilers:<br/>
+------------------Bild Spannungsteiler------------<br/>
+Ein Spannungsteiler ist eine Reihenschaltung aus zwei elektrischen passiven Bauelementen (z.B. Widerstand, Kondensator oder Spule). Durch diese wird die Spannung aufgeteilt. Die jeweiligen Werte kann man über die Verhältnisse von<br/> **Teilspannung/Gesamtspannung = Teilwiderstand/Gesamtwiderstand** <br/>berechnen. 
+
+## 2. Erstellen des Audio Systems (Audio Routing) <br/>
 Im folgenden verwenden wir den USB Eingang. Das bedeutet unser Teensy wird uns als USB-Ausgabegerät in unserem Betriebssystem angezeigt. Lese bitte in der [PJRC Dokumentation](https://www.pjrc.com/teensy/gui/index.html?info=AudioInputUSB) im Fenster Info, um zu verstehen wie es funktioniert.<br />
 Es ist **wichtig** das "Digital Audio Interface (Teensy Audio)" als Wiedergabegerät auszuwählen, wie es in der PJRC Dokumentation beschrieben ist. <br/>
-Wir verwenden nun den gleichen Aufbau, wie in Versuch 1. Das heißt du kannst den bereits erstellten Code verwenden oder du baust es im Audio System Design Tool noch einmal selbst nach. Den Aufbau siehst du auf dem folgenden Bild.
+Wir verwenden einen ähnlichen Aufbau, wie in Versuch 1. Das heißt du kannst entweder den Aufbau aus Versuch verwenden und statt "waveform" "usbIn" einbauen oder du baust es im Audio System Design Tool noch einmal selbst nach. Den Aufbau siehst du auf dem folgenden Bild.
  <br/> <br/>
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br/>
 ![versuch2-audio-passThroughStereo.jpg](images/versuch%202/versuch2-audio-passThroughStereo.jpg)<br/>
@@ -28,7 +35,7 @@ AudioControlSGTL5000     audioShield;    //xy=501,286
 <br />
 
 
-## 2. Anpassung des C++ Codes und Test 
+## 3. Anpassung des C++ Codes und Test 
 **Achtung:** Damit die Übertragung des Codes erfolgreich ist, muss unter **Werkzeuge/"USB Type"/Audio** eingestellt werden! <br/>
 Für die anderen Versuche muss der USB Type wieder auf Serial eingestellt werden. <br/>
 Um das Ganze übersichtlich zu halten haben wir dir den Code unter folgendem Link bereitgestellt:<br/>
@@ -40,5 +47,7 @@ Damit wir den Poti nutzen können, werden zuerst zwei Variablen festgelegt.
 * In der `loop()` Funktion überprüfen wir jetzt alle 20ms, ob am Lautstärkeregler gedreht wurde. Um dies festzustellen, speichern wir den aktuellen Wert des Eingangs in einer Variable `vol = analogRead(volumePin)`. Unsere Variable sollte nun Werte im Bereich zwischen 0 und 1023 haben. Um dies zu erzwingen nutzen wir die Funktion `constrain(vol, 0, 1023)` damit wir wirklich nur Wert zwischen 0 und 1023 bekommen. Lese bitt kurz unter folgendem Link nach, wie die Funktion `constrain()` funktioniert [https://www.arduino.cc/reference/en/language/functions/math/constrain/](https://www.arduino.cc/reference/en/language/functions/math/constrain/)<br/>
 * Da wir aber die Lautstärke im Bereich zwischen 0 bis 1 benötigen (nachzulesen [https://www.pjrc.com/teensy/gui/index.html?info=AudioControlSGTL5000](https://www.pjrc.com/teensy/gui/index.html?info=AudioControlSGTL5000), rechte Spalte: _volume(level)_) transformieren wir den Wert mit `(vol/1023)*maxVolume` auf den passenden Wertebereich (hier 0 bis 0.7).<br/>
 * Nun setzen wir mit `audioShield.volume(vol)` die Kopfhörer Lautstärke auf den passenden Wert.<br/>
-Nun kannst Du testen ob alles funktioniert hat.<br />
+Nun kannst du den Potentiometer in die Schaltung auf dem Breadboard einbauen und testen ob alles funktioniert hat. Deine Schaltung sollte ungefähr so aussehen:<br/>
+----------------Bild Schaltungsaufbau mit Poti--------------
+
 [Hier gehts weiter](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2)
