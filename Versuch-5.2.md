@@ -19,3 +19,5 @@ AudioControlSGTL5000     audioShield;    //xy=580,310
 ```
 # Code
 Der Code für Versuch 5.2 findet sich unter: [https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-2.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-2.ino)
+<br/> <br/>
+[Weiter zum Tukpod](https://github.com/TUK-EIT/tukpod/wiki/tukpod)
