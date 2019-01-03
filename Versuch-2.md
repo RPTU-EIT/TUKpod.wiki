@@ -9,7 +9,36 @@
 # Beschreibung
 In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...) an unseren Teensy anschließen und das Signal ohne Veränderung am Kopfhörer Ausgang ausgeben. Zudem möchten wir ein [Potentiometer](https://github.com/TUK-EIT/tukpod/wiki/Potentiometer) nutzen, um die Lautstärke am Kopfhörer Ausgang zu steuern.<br />
 
-Folgende Schritte sind zu erledigen: <br />
-1. [Erstellen des Audio Systems](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2-Audio-Routing)
-2. [Anpassung des C++ Codes und Test](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2-Code-und-Test)
+## 1. Erstellen des Audio Systems (Audio Routing) <br/>
+Im folgenden verwenden wir den USB Eingang. Das bedeutet unser Teensy wird uns als USB-Ausgabegerät in unserem Betriebssystem angezeigt. Lese bitte in der [PJRC Dokumentation](https://www.pjrc.com/teensy/gui/index.html?info=AudioInputUSB) im Fenster Info, um zu verstehen wie es funktioniert.<br />
+Es ist **wichtig** das "Digital Audio Interface (Teensy Audio)" als Wiedergabegerät auszuwählen, wie es in der PJRC Dokumentation beschrieben ist. <br/>
+Wir verwenden nun den gleichen Aufbau, wie in Versuch 1. Das heißt du kannst den bereits erstellten Code verwenden oder du baust es im Audio System Design Tool noch einmal selbst nach. Den Aufbau siehst du auf dem folgenden Bild.
+ <br/> <br/>
+[https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br/>
+![versuch2-audio-passThroughStereo.jpg](images/versuch%202/versuch2-audio-passThroughStereo.jpg)<br/>
+```c++
+// GUItool: begin automatically generated code
+AudioInputUSB            usbIn;           //xy=488,247`
+AudioOutputI2S           audioOut;       //xy=648,247
+AudioConnection          patchCord1(usbIn, 0, audioOut, 0);
+AudioConnection          patchCord2(usbIn, 1, audioOut, 1);
+AudioControlSGTL5000     audioShield;    //xy=501,286
+// GUItool: end automatically generated code
+```
+<br />
 
+
+## 2. Anpassung des C++ Codes und Test 
+**Achtung:** Damit die Übertragung des Codes erfolgreich ist, muss unter **Werkzeuge/"USB Type"/Audio** eingestellt werden! <br/>
+Für die anderen Versuche muss der USB Type wieder auf Serial eingestellt werden. <br/>
+Um das Ganze übersichtlich zu halten haben wir dir den Code unter folgendem Link bereitgestellt:<br/>
+[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example2.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example2.ino) <br/> <br/>
+Damit wir den Poti nutzen können, werden zuerst zwei Variablen festgelegt.
+* Mit `int volumePin = A12` legen wir den physischen Pin am Teensy fest (hier [A12](https://github.com/TUK-EIT/tukpod/wiki/Teensy-3.5#pin-assignment))
+* Mit `float maxVolume = 0.7` setzen wir eine Lautstärken Obergrenze.<br/>
+* Damit unser Teensy jetzt weiß, wie er mit Pin A12 arbeiten kann, setzen wir mit der Zeile `pinMode(volumePin, INPUT)` den Modus auf INPUT. D.h. wir messen die Spannung an Pin A12. <br/>
+* In der `loop()` Funktion überprüfen wir jetzt alle 20ms, ob am Lautstärkeregler gedreht wurde. Um dies festzustellen, speichern wir den aktuellen Wert des Eingangs in einer Variable `vol = analogRead(volumePin)`. Unsere Variable sollte nun Werte im Bereich zwischen 0 und 1023 haben. Um dies zu erzwingen nutzen wir die Funktion `constrain(vol, 0, 1023)` damit wir wirklich nur Wert zwischen 0 und 1023 bekommen. Lese bitt kurz unter folgendem Link nach, wie die Funktion `constrain()` funktioniert [https://www.arduino.cc/reference/en/language/functions/math/constrain/](https://www.arduino.cc/reference/en/language/functions/math/constrain/)<br/>
+* Da wir aber die Lautstärke im Bereich zwischen 0 bis 1 benötigen (nachzulesen [https://www.pjrc.com/teensy/gui/index.html?info=AudioControlSGTL5000](https://www.pjrc.com/teensy/gui/index.html?info=AudioControlSGTL5000), rechte Spalte: _volume(level)_) transformieren wir den Wert mit `(vol/1023)*maxVolume` auf den passenden Wertebereich (hier 0 bis 0.7).<br/>
+* Nun setzen wir mit `audioShield.volume(vol)` die Kopfhörer Lautstärke auf den passenden Wert.<br/>
+Nun kannst Du testen ob alles funktioniert hat.<br />
+[Hier gehts weiter](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2)
