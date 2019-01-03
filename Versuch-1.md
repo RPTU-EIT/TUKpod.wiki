@@ -100,3 +100,6 @@ Sollten beim Kompilieren Fehler aufgetreten sein, überprüft, ob alle Klammern 
 Zum Schluss dieses Versuchs wollen wir über ein Oszilloskop verschiedene Signalformen darstellen, um ein besseres Verständnis zu erhalten.
 Die Bilder unterhalb des Textes zeigen die Signale Square, Sawtooth, Sine, Triangle, welche wir im Labor näher betrachten werden.<br />
 ![images/versuch%201/oscilloscope-waveforms.jpg](images/versuch%201/oscilloscope-waveforms.jpg)
+<br />
+<br />
+[Hier gehts weiter](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2)
