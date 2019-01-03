@@ -32,4 +32,6 @@ AudioControlSGTL5000     audioShield;    //xy=340,265
 // GUItool: end automatically generated code
 ```
 # Code
-[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-1.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-1.ino)
+Hier gibt es den Code:<br/>
+[https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-1.ino](https://github.com/TUK-EIT/tukpod/blob/master/src/examples/example5-1.ino)<br/>
+[Hier gehts weiter](https://github.com/TUK-EIT/tukpod/wiki/Versuch-5.2)
