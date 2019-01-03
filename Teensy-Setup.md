@@ -52,7 +52,5 @@ void loop() {
 * Program Loader (teensy.exe) auf auto stellen
 * Bootloader Button drücken (auf Teensy)
 * In der Arduino IDE auf Hochladen klicken<br />
-Nun sollte die **onboard Led** blinken <br/>
-<br/>
-<br/>
+Nun sollte die **onboard Led** blinken <br/> <br/>
 [Hier gehts weiter](https://github.com/TUK-EIT/tukpod/wiki/Versuche)
