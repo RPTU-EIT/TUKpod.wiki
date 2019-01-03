@@ -50,4 +50,4 @@ Damit wir den Poti nutzen können, werden zuerst zwei Variablen festgelegt.
 Nun kannst du den Potentiometer in die Schaltung auf dem Breadboard einbauen und testen ob alles funktioniert hat. Deine Schaltung sollte ungefähr so aussehen:<br/>
 ----------------Bild Schaltungsaufbau mit Poti--------------
 
-[Hier gehts weiter](https://github.com/TUK-EIT/tukpod/wiki/Versuch-2)
+[Hier gehts weiter](https://github.com/TUK-EIT/tukpod/wiki/Versuch-3)
