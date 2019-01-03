@@ -1,5 +1,5 @@
 # Hardware
-Der Teensy wird mit dem AudioShield über sogenannte Pin Header verbunden. Durch die Pins sind wir in der Lage den Teensy mit dem AudioShield auf einem Breadboard zu befestigen, damit wir Versuchsaufbauten schnell und einfach aufbauen können.<br />
+Der Teensy wird mit dem AudioShield über sogenannte Pin Header verbunden. Durch die Pins sind wir in der Lage den Teensy mit dem AudioShield auf einem Breadboard (Steckbrett für die Pins) zu befestigen, damit wir Versuchsaufbauten schnell und einfach aufbauen können.<br />
 
 
 * Anlöten der Pin Header ([Teensy 3.5](https://github.com/TUK-EIT/tukpod/wiki/Teensy-3.5) und [AudioShield](https://github.com/TUK-EIT/tukpod/wiki/Audioshield))<br />
