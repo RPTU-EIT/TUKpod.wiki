@@ -5,23 +5,18 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
 <ol>
 <li> Betriebssystem vorbereiten und installieren
  <ol>
- <li>[https://www.raspberrypi.org/downloads/raspbian/ Raspbian]           Betriebssystem herunterladen
+ <li>[https://www.raspberrypi.org/downloads/raspbian/]           Betriebssystem herunterladen
   <ul>
-  <li> in der "Lite" Version wird keine graphische Oberfläche       installiert. Das reicht uns völlig aus
-  </li>
-  <li> wer lieber einen Bildschirm anschließen möchte, läd die Version "with Desktop" herunter
+  <li> Raspbian Stretch with desktop and recommended software (es würde aber auch Lite ausreichen = ohne GUI)
   </li>
   </ul>
  </li>
- <li> „Etcher“ runterladen -> siehe Installation Guid</li>
+ <li> „Etcher“ runterladen -> https://www.balena.io/etcher/ </li>
  <li> SD-Karte in PC einlegen
   <ul>
   <li> „.img“- Datei aus der obigen ZIP-Datei mit Etcher auf SD-Karte laden
   </li>
-  <li> Datei mit Namen „ssh“ erstellen; benötigt keinen Inhalt (mit Texteditor für normale Textdateien und auf boot-Partition der SD-Karte laden. WICHTIG: Die Datei hat KEINE endung!. in Windows und Mac wird evtl. nur die Boot-Partition angezeigt)
-  </li>
-  <li> Datei mit Namen „wpa_supplicant.conf“ auf boot laden (mit Inhalt) <br />[https://www.dahlen.org/2017/10/raspberry-pi-zero-w-headless-setup/ hier] die entsprechenden Felder sind anzupassen (ssid und psk)
-  </li>
+   
   </ul>
  </li>
  <li> SD-Karte verwenden
@@ -33,9 +28,11 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
  </li> 
  </ol>
 </li>
-<li> Verbindung herstellen
+<li> Verbindung herstellen/anmelden
  <ol> 
- <li> Terminal öffnen (Linux & Mac schon vorhanden;; Windows -> Programm "Putty" wird benötigt)
+ <li> man kann sich direkt am Pi anmelden oder über ssh remote
+ </li>
+ <li> Remote, SSH: Terminal öffnen (Linux & Mac schon vorhanden;; Windows -> Programm "Putty" wird benötigt)
  </li>
  <li> Mit Raspberry verbinden über ssh
   <ul>
@@ -46,8 +43,12 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
   </ul>
  </li>
  <li> Passwort: raspberry</li>
- <li> Nach Updates schauen und aktualisieren
+<li>    wenn man Userinterface benutzt kommt ein automatisches Konfigurationsprogramm
+  </li>
+ <li> ansonsten muss man es manuell machen:
   <ul>
+   <li> Nach Updates schauen und aktualisieren 
+   </li>
   <li> Befehl: <pre>„sudo apt update“ </pre>(schaut nach neuer Software)   
   </li>
   <li> Befehl: <pre>„sudo apt upgrade“ </pre>(aktualisiert -> kann bis zu 15 min dauern!)</li>
@@ -98,7 +99,7 @@ pcm.!default {
 <li> Raspberry neustarten
  <ol>
  <li> <pre>„sudo reboot“</pre></li>
- <li> <pre>„ssh pi@ip-adresse“</pre></li>
+ <li> <pre>„ssh pi@ip-adresse“</pre> oder direkt einloggen</li>
  </ol>
 </li>
 <li> Lautsprecher nochmal testen
@@ -142,7 +143,7 @@ pcm.!default {
  <li> Befehl: <pre>„sudo apt install python-pip“</pre></li>
  </ol>
 </li>
-<li> Eine Musikquell, z.B. TuneIn installieren (man kann beliebig weiter wählen)
+<li> Eine Musikquelle, z.B. TuneIn installieren (man kann beliebig weitere wählen)
  <ol>
  <li> https://docs.mopidy.com/en/latest/ext/backends/</li>
  <li> Befehl immer mit sudo: <pre>„sudo pip install Mopidy-TuneIn“</pre></li>
@@ -151,7 +152,7 @@ pcm.!default {
   <li> Befehl: <pre>„sudo apt-get install gstreamer1.0-plugins-bad“</pre></li>
   <li> [https://docs.mopidy.com/en/latest/ext/web/ Frontend] auswählen</li>
   </ul>
-  </li>
+</li>
   <li> Empfehlung: Mopidy-MusicBox-Webclient
    <ul>
    <li> installieren: (sudo davor hängen wegen Administrator
@@ -171,8 +172,20 @@ pcm.!default {
 </li>
 <li> Weboberfläche prüfen
  <ol>
- <li> Gehen wir auf MusicBox-Webclient -> Browse -> TuneIn-Music, können wir was hören
- </li>
+   <li> mopidy zu Videogruppe hinzufügen
+   </li>
+  <ul>
+   <li> sudo usermod -a -G video mopidy
+   </li>
+  </ul>
+   <li> firefox installieren
+   </li>
+  <ul>
+   <li> sudo apt install firefox-esr
+   </li>
+  </ul>
+   <li> Gehen wir auf MusicBox-Webclient -> Browse -> TuneIn-Music, können wir was hören
+   </li>
  </ol>
 </li>
 <li> Um von Terminal zu bedienen:
@@ -193,7 +206,7 @@ pcm.!default {
  </li>
  </ol>
 </li>
-<li> Raspberry herunterfahren bevor man es rauszieht
+<li> Raspberry herunterfahren bevor man das Stromkabel/Netzteil herauszieht
  <ol>
  <li> Befehl: <pre>„sudo poweroff“</pre></li>
  </ol>
