@@ -48,7 +48,9 @@ Kurzanleitung TUKpod</li>
   <li>dann genauso den Befehl unter <i>„Generate credentials“</i> installieren</li>
   <li>bei dem 2. Link erstzen wir
   <pre>/path/to</pre> durch <pre>/home/pi</pre></li>
-  <li>und unseren persönliche client-ID einfügen; -> mit TAB Autovervollständigung nutzen</li>
+  <ul>
+    <li>und unseren persönliche client-ID einfügen -> mit TAB Autovervollständigung nutzen</li>
+  </ul>
   <li>den link, der im Terminal angezeigt wird besuchen und den code dort kopieren und im Terminal eingeben</li>
   <li>Jetzt unter <i>„Install the SDK and Sample Code“</i> ganz unten auf <i>„Next Step“</i></li>
   <li>ab hier gehen wir für alles folgende davon aus, dass wir uns in einer virtuellen Umgebung befinden. Das kann man durch folgende Anzeige erkennen: (env)</li>
