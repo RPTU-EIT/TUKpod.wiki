@@ -38,20 +38,20 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 unten</li> 
   <li>jetzt unter <i>„Install the SDK and Sample Code“</i> unter <i>„(Recommended) For
 Python 3:“</i> die Befehle alle ausführen</li>
-  <li>unter <i>„Get the package“</i> den link mit portaudio und google-assistant installieren. <br> Befehl:
-  <pre> sudo apt install portaudio19-dev libffi-dev libssl-dev</pre></li>
-  <li> und
-  <pre>pip Install
-google-assistant-sdk[samples]</pre>(sollte ohne sudo funktionieren. Kann ggf. Etwas länger
-dauern) oder einfach dort kopieren
-Kurzanleitung TUKpod</li>
+  
+<li> unter "Get the package" alle Befehle ausführen (diese können einzeln 5-15 min dauern) </li> 
+
   <li>dann genauso den Befehl unter <i>„Generate credentials“</i> installieren</li>
   <li>bei dem 2. Link erstzen wir
   <pre>/path/to</pre> durch <pre>/home/pi</pre></li>
+
+
   <ul>
     <li>und unseren persönliche client-ID einfügen -> mit TAB Autovervollständigung nutzen</li>
   </ul>
-  <li>den link, der im Terminal angezeigt wird besuchen und den code dort kopieren und im Terminal eingeben</li>
+
+
+<li>den link, der im Terminal angezeigt wird besuchen und den code dort kopieren und im Terminal eingeben</li>
   <li>Jetzt unter <i>„Install the SDK and Sample Code“</i> ganz unten auf <i>„Next Step“</i></li>
   <li>ab hier gehen wir für alles folgende davon aus, dass wir uns in einer virtuellen Umgebung befinden. Das kann man durch folgende Anzeige erkennen: (env)</li>
   <li>Jetzt sind wir bei <i>„Run the Sample Code“</i>, dort den Link kopieren und <pre>my-devproject</pre>durch <pre> Project-ID </pre> und <pre>my-model</pre> durch <pre>Model-ID</pre> ersetzen. (unter
@@ -72,13 +72,22 @@ cpstest-ab5ee-cps-workshop-zwhnho</pre>
  </li>
  <li>Um Mopidy und Google Assistant gleichzeitig zu benutzen müssen wir pulse Audio installieren
  <ol>
+
+<br> <br> <br>
+
+>>>>>>>>> wurde bereits erledigt -> springe zu "Mopidy starten" bei Pfeilen >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+
+<br> <br> <br>
+
  <li>pulseaudio installieren</li>
  <li>Befehl: <pre>sudo apt install pulseaudio pulseaudio-utils</pre></li>
  <li> Mopidy stoppen <pre>sudo service mopidy stop</pre></li>
  </ol>
+
  </li>
  <li> Konfiguration anpassen <pre>sudo emacs /etc/asound.conf</pre>
- <ol>
+ 
+<ol>
  <li>den Inhalt löschen und folgendes einfügen:
  <pre> pcm.pulse { type pulse }
  ctl.pulse { type pulse }
@@ -91,7 +100,9 @@ cpstest-ab5ee-cps-workshop-zwhnho</pre>
 (falls noch nicht)</li>
  <li>speichern und schließen</li>
  </ol>
+
  </li>
+
  <li> Pulseaudio starten
  <pre>pulseaudio —start</pre>(zweimal minus)
  <pre> emacs /etc/mopidy/mopidy.conf</pre>
@@ -101,11 +112,20 @@ cpstest-ab5ee-cps-workshop-zwhnho</pre>
  #output = alsasink
  output = pulsesink server=127.0.0.1
  buffer_time = </pre>
- <ol><li>Datei speichern und schließen</li>
- </ol>
  </li>
- <li> Mopidy starten
+ <li>Datei speichern und schließen</li>
+ 
+ <br> <br> <br> <br>
+
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+<br> <br>
+
+<ol>
+ Mopidy starten
  <pre>sudo service mopidy start</pre>
+</ol>
+
  <ol>
  <li>Für anderen Befehle: https://developers.google.com/assistant/sdk/guides/service/python/extend/register-device-traits</li>
  <li>für LED kann der Trait "OnOff" verwendet werden
@@ -161,7 +181,7 @@ Beispiel: wget https://dl.google.com/gactions/updates/bin/linux/arm/gactions
  </li>
  <li> Anschließend gehts weiter mit <i>„Run the Sample“</i></li>
  
- </ol>
+
 
 </ol>
 
