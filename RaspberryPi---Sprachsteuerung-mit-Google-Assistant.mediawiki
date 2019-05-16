@@ -105,7 +105,10 @@ cpstest-ab5ee-cps-workshop-zwhnho</pre>
 
  <li> Pulseaudio starten
  <pre>pulseaudio —start</pre>(zweimal minus)
- <pre> emacs /etc/mopidy/mopidy.conf</pre>
+ <pre> sudo emacs /etc/mopidy/mopidy.conf</pre>
+
+folgendes ergänzen
+
  <pre> [audio]
  mixer = software
  mixer_volume =
