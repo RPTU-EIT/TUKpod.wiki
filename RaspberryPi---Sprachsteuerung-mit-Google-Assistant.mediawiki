@@ -75,7 +75,7 @@ cpstest-ab5ee-cps-workshop-zwhnho</pre>
 
 <br> <br> <br>
 
->>>>>>>>> wurde bereits erledigt -> springe zu "Mopidy starten" bei Pfeilen >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+>>>>>>>>> wurde evtl. bereits erledigt in "RaspberryPi-erste Schritte" -> springe zu "Mopidy starten" bei Pfeilen >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
 
 <br> <br> <br>
 
