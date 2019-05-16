@@ -89,13 +89,24 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
  <li>  sudo emacs /etc/pulse/default.pa  </li>
 
 <li>nach verschiedenen Befehlen suchen</li>
- <li>suchen nach <i>„alsa-sink“</i> und ändern bei load-module module-alsa-sink device=hw: wollen wir die raute vorne wegmachen (raute steht für kommentar, wir wollen es nicht mehr als Kommentar) und hinten rechts device=hw1,0 schreiben</li>
+ <li>suchen nach <i>„alsa-sink“</i> und ändern load-module module-alsa-sink... und load-module module-alsa-source... wollen wir die raute vorne wegmachen (raute steht für kommentar, wir wollen es nicht mehr als Kommentar) und ergänzen dahinter "device=hw1,0"</li>
+ <li>die beiden zeilen sehen dann so aus:
+<pre>
+load-module module-alsa-sink device=hw:1,0
+load-module module-alsa-source device=hw:1,0
+</pre>
+</li>
  <li>jetzt suchen wir nach tcp und suchen die Zeile mit load-module module-nativeprotocol-tcp auth-ip… machen die Raute weg und ändern die IP-adresse 127.0.0.1
 (falls noch nicht)</li>
+<li> die zeile sieht dann so aus:
+<pre>
+load-module module-native-protocol-tcp auth-ip-acl=127.0.0.1
+</pre>
+</li>
  <li>speichern und schließen</li>
 
  <li> Pulseaudio starten
- <pre>pulseaudio —start</pre>(zweimal minus)
+ <pre>pulseaudio --start</pre>(zweimal minus)
  </li> 
 
 <li> Raspberry neustarten
