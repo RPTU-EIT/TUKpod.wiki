@@ -69,10 +69,10 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
  </li>
  <li> Lautsprecher als Standard auswählen
   <ul>
-  <li> Dazu: Texteditor nano oder emacs benutzen (nano ist standardmäßig installiert)
+  <li> Dazu einen beliebigen Texteditor benutzen: z.B: nano oder emacs  (nano ist standardmäßig installiert, emacs ist komfortabler)
      <ul> (emacs installieren optional: "sudo apt install emacs" ) </ul> 
 
- <li> <pre>„sudo nano /etc/asound.conf“</pre> alten Inhalt löschen und folgendes einfügen:  </li>
+ <li> <pre>„sudo emacs /etc/asound.conf“</pre> alten Inhalt löschen und folgendes einfügen:  </li>
   <pre>
   pcm.pulse { type pulse }
   ctl.pulse { type pulse }
@@ -80,7 +80,7 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
   ctl.!default { type pulse } 
   </pre>
   
-  <li> dann Speichern und verlassen (Strg + O; Strg + X)</li>
+  <li> dann Speichern und verlassen (bei Nano: Strg + O; Strg + X;; siehe Befehlsbeschreibungen unten)</li>
   </ul>
  </li>
  </ol>
@@ -121,7 +121,7 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
    </li>
    <li> jetzt Ordner erstellen mit Namen
     <ul>
-     <li> Befehl: <pre>„sudo nano /etc/mopidy/mopidy.conf</pre></li>
+     <li> Befehl: <pre>„sudo emacs /etc/mopidy/mopidy.conf</pre></li>
     </ul>
    </li>
    <li> in Datei Kopieren:
