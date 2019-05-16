@@ -147,7 +147,9 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
   </li>
   <li> dann Speicher und verlassen</li>
   <li> Service (Mopidy) Starten: Befehl: <pre>„sudo service mopidy start“</pre></li>
-  <li> Weboberfläche kann geöffnet werden: http://Ip-adresse:Port (Port=6680)</li>
+  <li> Weboberfläche kann geöffnet werden im Browser: http://Ip-adresse-Pi:Port (Port=6680)</li>
+  <li> oder wenn wir direkt auf dem Pi arbeiten: localhost:6680 (Port=6680)</li>
+
  </ol>
 </li>
 <li> Pip installieren
