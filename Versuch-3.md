@@ -21,6 +21,7 @@ Wir empfehlen Dir auf alle Fälle diese Gelegenheit zu nutzen, denn die Biblioth
 ## 3. Audio Routing
 In diesem Versuch möchten wir den analogen "LineIn" Eingang nutzen. Dazu müssen wir die Kabel an den im Bild rot markierten Stellen anschließen. Details zum Anschluss finden sich unter: [https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen](https://github.com/TUK-EIT/tukpod/wiki/Audioshield#technische-zeichnungen)
 ![audioshield-top.jpg](images/versuch%202/audioshield-top.jpg)
+<img src="images/versuch%202/audioshield-top.jpg" width="200">
 <img src="https://user-images.githubusercontent.com/37539139/57986905-f23a0c00-7a7a-11e9-89d4-498ffbceac1a.jpg" width="200"><br />
 
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br /><br />
