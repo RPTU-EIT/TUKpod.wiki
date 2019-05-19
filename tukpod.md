@@ -1,5 +1,5 @@
 
-# Audio Routing
+# Audio Routing (Frequenzweiche)
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
 ![versuch4-audio-routing.jpg](images/versuch%204/versuch4-audio-routing.jpg)<br /><br />
 ```c++
