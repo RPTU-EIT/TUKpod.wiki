@@ -1,4 +1,5 @@
-
+# Aufbau
+<img src="https://user-images.githubusercontent.com/37539139/57986041-12b09900-7a70-11e9-9d6e-bcc3f21e1b54.jpg" width="700">
 # Audio Routing (Frequenzweiche)
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
 ![versuch4-audio-routing.jpg](images/versuch%204/versuch4-audio-routing.jpg)<br /><br />
