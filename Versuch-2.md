@@ -48,6 +48,7 @@ Damit wir den Poti nutzen können, werden zuerst zwei Variablen festgelegt.
 * Da wir aber die Lautstärke im Bereich zwischen 0 bis 1 benötigen (nachzulesen [https://www.pjrc.com/teensy/gui/index.html?info=AudioControlSGTL5000](https://www.pjrc.com/teensy/gui/index.html?info=AudioControlSGTL5000), rechte Spalte: _volume(level)_) transformieren wir den Wert mit `(vol/1023)*maxVolume` auf den passenden Wertebereich (hier 0 bis 0.7).<br/>
 * Nun setzen wir mit `audioShield.volume(vol)` die Kopfhörer Lautstärke auf den passenden Wert.<br/>
 Nun kannst du den Potentiometer in die Schaltung auf dem Breadboard einbauen und testen ob alles funktioniert hat. Deine Schaltung sollte ungefähr so aussehen:<br/>
-----------------Bild Schaltungsaufbau mit Poti--------------
+<img src="https://user-images.githubusercontent.com/37539139/57986598-21e71500-7a77-11e9-8f92-f4cbb36f6422.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/37539139/57986626-902bd780-7a77-11e9-8187-099df0e5b382.jpg" width="300"> <br />
 
 [Hier gehts weiter](https://github.com/TUK-EIT/tukpod/wiki/Versuch-3)
