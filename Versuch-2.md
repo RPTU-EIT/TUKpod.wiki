@@ -10,10 +10,10 @@
 In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...) an unseren Teensy anschließen und das Signal ohne Veränderung am Kopfhörer Ausgang ausgeben. Zudem möchten wir ein [Potentiometer](https://github.com/TUK-EIT/tukpod/wiki/Potentiometer) nutzen, um die Lautstärke am Kopfhörer Ausgang zu steuern.<br />
 
 ## 1. Funktion eines Potentiometers <br/>
------------------Bild eines Poti--------------<br/>
+<img src="https://user-images.githubusercontent.com/37539139/57986133-404a1200-7a71-11e9-81c5-d4e9fcd16f6b.jpg" width="200"><br/>
 Ein Potentiometer ist ein elektrisches Bauelement mit einem Widerstand, dessen Werte mechanisch einstellbar sind.
 Wie auf dem Bild oben zu sehen ist hat er drei Anschlüsse und wird als einstellbarer Spannungsteiler eingesetzt. Im folgenden ein Bild eines Spannungsteilers:<br/>
-------------------Bild Spannungsteiler------------<br/>
+<img src="https://user-images.githubusercontent.com/37539139/57986255-f9f5b280-7a72-11e9-9d7f-dc7e57c83878.jpg" width="400"><br/>
 Ein Spannungsteiler ist eine Reihenschaltung aus zwei elektrischen passiven Bauelementen (z.B. Widerstand, Kondensator oder Spule). Durch diese wird die Spannung aufgeteilt. Die jeweiligen Werte kann man über die Verhältnisse von<br/> **Teilspannung/Gesamtspannung = Teilwiderstand/Gesamtwiderstand** <br/>berechnen. 
 
 ## 2. Erstellen des Audio Systems (Audio Routing) <br/>
