@@ -59,33 +59,32 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
  </ol>
 </li>
 <li> Lautsprecher Test (alles anschließen)
- <ol> 
- <li> Befehl: <pre>„speaker-test -c 2</pre> (mit ctrl c beenden) (jetzt würde man nichts hören)</li>
- <li> Befehl: <pre>„speaker-test -c 2 -D hw:1 </pre>jetzt hört man einen Ton</li>
+ <li> Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)</li>
+ <li> Befehl: „speaker-test -c 2 -D hw:1 jetzt hört man einen Ton</li>
  <li> Lautstärke einstellen
   <ul>
-  <li> Befehl: <pre>„alsamixer“ (über fn-f6 Soundkarte auswählen „USB Audio Device“ und einstellen)</pre></li>
+  <li> Befehl: „alsamixer“ (über fn-f6 Soundkarte auswählen „USB Audio Device“ und einstellen)</li>
   </ul> 
  </li>
  <li> Lautsprecher als Standard auswählen. Da wir später auch noch den Google Assistant benutzen wollen, nutzen wir direkt das Tool Pulseaudio:
  <ol>
-
  <li>pulseaudio installieren</li>
- <li>Befehl: <pre>sudo apt install pulseaudio pulseaudio-utils</pre></li>
+ <li>Befehl: sudo apt install pulseaudio pulseaudio-utils</li>
  </ol>
-
  </li>
  <li> Konfiguration anpassen <pre>sudo emacs /etc/asound.conf</pre>
 
   <li> Dazu einen beliebigen Texteditor benutzen: z.B: nano oder emacs  (nano ist standardmäßig installiert, emacs ist komfortabler)
      <ul> (emacs installieren optional: "sudo apt install emacs" ) </ul> 
  
-<ol>
  <li>den Inhalt löschen und folgendes einfügen:
- <pre> pcm.pulse { type pulse }
+<pre>
+ pcm.pulse { type pulse }
  ctl.pulse { type pulse }
  pcm.!default { type pulse }
- ctl.!default { type pulse } </pre></li>
+ ctl.!default { type pulse }
+</pre>
+</li>
 
  <li>  sudo emacs /etc/pulse/default.pa  </li>
 
