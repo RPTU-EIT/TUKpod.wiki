@@ -70,35 +70,6 @@ cpstest-ab5ee-cps-workshop-zwhnho</pre>
  </ol>
  </li>
 
-
- </li>
-
- <li> Pulseaudio starten
- <pre>pulseaudio —start</pre>(zweimal minus)
- <pre> sudo emacs /etc/mopidy/mopidy.conf</pre>
-
-folgendes ergänzen
-
- <pre> [audio]
- mixer = software
- mixer_volume =
- #output = alsasink
- output = pulsesink server=127.0.0.1
- buffer_time = </pre>
- </li>
- <li>Datei speichern und schließen</li>
- 
- <br> <br> <br> <br>
-
->>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
->>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-<br> <br>
-
-<ol>
- Mopidy starten
- <pre>sudo service mopidy start</pre>
-</ol>
-
  <ol>
  <li>Für anderen Befehle: https://developers.google.com/assistant/sdk/guides/service/python/extend/register-device-traits</li>
  <li>für LED kann der Trait "OnOff" verwendet werden
