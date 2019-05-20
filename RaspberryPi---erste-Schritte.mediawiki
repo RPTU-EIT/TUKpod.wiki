@@ -67,25 +67,26 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
   <li> Befehl: <pre>„alsamixer“ (über fn-f6 Soundkarte auswählen „USB Audio Device“ und einstellen)</pre></li>
   </ul> 
  </li>
- <li> Lautsprecher als Standard auswählen
-  <ul>
+ <li> Lautsprecher als Standard auswählen. Da wir später auch noch den Google Assistant benutzen wollen, nutzen wir direkt das Tool Pulseaudio:
+ <ol>
+
+ <li>pulseaudio installieren</li>
+ <li>Befehl: <pre>sudo apt install pulseaudio pulseaudio-utils</pre></li>
+ </ol>
+
+ </li>
+ <li> Konfiguration anpassen <pre>sudo emacs /etc/asound.conf</pre>
+
   <li> Dazu einen beliebigen Texteditor benutzen: z.B: nano oder emacs  (nano ist standardmäßig installiert, emacs ist komfortabler)
      <ul> (emacs installieren optional: "sudo apt install emacs" ) </ul> 
-
- <li> <pre>„sudo emacs /etc/asound.conf“</pre> alten Inhalt löschen und folgendes einfügen:  </li>
-  <pre>
-  pcm.pulse { type pulse }
-  ctl.pulse { type pulse }
-  pcm.!default { type pulse }
-  ctl.!default { type pulse } 
-  </pre>
-  
-  <li> dann Speichern und verlassen (bei Nano: Strg + O; Strg + X;; siehe Befehlsbeschreibungen unten)</li>
-  </ul>
- </li>
- </ol>
-</li>
  
+<ol>
+ <li>den Inhalt löschen und folgendes einfügen:
+ <pre> pcm.pulse { type pulse }
+ ctl.pulse { type pulse }
+ pcm.!default { type pulse }
+ ctl.!default { type pulse } </pre></li>
+
  <li>  sudo emacs /etc/pulse/default.pa  </li>
 
 <li>nach verschiedenen Befehlen suchen</li>
