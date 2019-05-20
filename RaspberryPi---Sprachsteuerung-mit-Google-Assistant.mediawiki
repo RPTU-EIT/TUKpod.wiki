@@ -59,47 +59,17 @@ Python 3:“</i> die Befehle alle ausführen</li>
 den <i>„Zahnrad“</i> und auf <i>"project Settings“</i> gehen bekommen wir Project-ID </li>
  </ol>
  </li>
-<li> Mopidy und Google Assistant können nicht gleichzeitig laufen, da aber in Tag 1 durch das herunterfahren Mopidy getrennt wurde, ist Mopidy „Heute“ nicht aktiv und wir können mit Google Assistant weiter machen
+<li>
  <ol> 
  <li> Sprachfunktion testen
-  <pre>googlesamples-assistant-pushtotalk --project-id cpstest-ab5ee --device-model-id
+  <pre>googlesamples-assistant-hotword --project-id cpstest-ab5ee --device-model-id
 cpstest-ab5ee-cps-workshop-zwhnho</pre>
  </li>
- <li> mit —lang de-DE am ende des codes, können wir auf Deutsch reden</li>
- <li>werden aufgefordert Enter zu drücken, das tun wir</li>
- <li>und sagen in Mikrofon „Who am I“ (oder auf Deutsch wenn Deutsch eingestellt ist und bekommen eine Antwort</li>
+<li> mit "OK, Google" können wir jetzt einen Dialog mit dem Assistant starten und ihm eine Frage stellen.
+ <li>Beispielsweise „Who am I“ (oder auf Deutsch wenn Deutsch eingestellt ist und bekommen eine Antwort</li>
  </ol>
  </li>
- <li>Um Mopidy und Google Assistant gleichzeitig zu benutzen müssen wir pulse Audio installieren
- <ol>
 
-<br> <br> <br>
-
->>>>>>>>> wurde evtl. bereits erledigt in "RaspberryPi-erste Schritte" -> springe zu "Mopidy starten" bei Pfeilen >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-
-<br> <br> <br>
-
- <li>pulseaudio installieren</li>
- <li>Befehl: <pre>sudo apt install pulseaudio pulseaudio-utils</pre></li>
- <li> Mopidy stoppen <pre>sudo service mopidy stop</pre></li>
- </ol>
-
- </li>
- <li> Konfiguration anpassen <pre>sudo emacs /etc/asound.conf</pre>
- 
-<ol>
- <li>den Inhalt löschen und folgendes einfügen:
- <pre> pcm.pulse { type pulse }
- ctl.pulse { type pulse }
- pcm.!default { type pulse }
- ctl.!default { type pulse } </pre></li>
- <li> <pre>sudo emacs /etc/pulse/default.pa</pre></li>
- <li>nach verschiedenen Befehlen suchen</li>
- <li>suchen nach <i>„alsa-sink“</i> und ändern bei load-module module-alsa-sink device=hw: wollen wir die raute vorne wegmachen (raute steht für kommentar, wir wollen es nicht mehr als Kommentar) und hinten rechts device=hw1,0 schreiben</li>
- <li>jetzt suchen wir nach tcp und suchen die Zeile mit load-module module-nativeprotocol-tcp auth-ip… machen die Raute weg und ändern die IP-adresse 127.0.0.1
-(falls noch nicht)</li>
- <li>speichern und schließen</li>
- </ol>
 
  </li>
 
