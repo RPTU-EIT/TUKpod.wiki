@@ -36,9 +36,9 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
  </li>
  <li> Mit Raspberry verbinden über ssh
   <ul>
-  <li> <pre>ssh pi@raspberrypi (original-Name)</pre></li>
-  <li> <pre>ssh pi@"IP-Adresse"</pre></li>
-  <li> <pre>ssh pi@"Pi-Name"</pre></li>
+  <li> ssh pi@raspberrypi (original-Name)</li>
+  <li> ssh pi@"IP-Adresse"</li>
+  <li> ssh pi@"Pi-Name"</li>
   <li> Windows: Putty starten -> Typ "SSH" auswählen -> Hostnamen/Pi-Name/IP-Adresse eingeben</li>
   </ul>
  </li>
