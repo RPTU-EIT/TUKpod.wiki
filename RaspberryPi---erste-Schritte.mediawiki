@@ -225,5 +225,3 @@ load-module module-native-protocol-tcp auth-ip-acl=127.0.0.1
  </ol>
 </li>
 </ol>
-
-[Weiter geht's zur Google Assistant-Sprachsteuerung](https://github.com/TUK-EIT/tukpod/wiki/RaspberryPi---Sprachsteuerung-mit-Google-Assistant)
