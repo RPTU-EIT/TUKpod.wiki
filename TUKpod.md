@@ -1,6 +1,6 @@
 # Aufbau
 <img src="https://user-images.githubusercontent.com/37539139/57986041-12b09900-7a70-11e9-9d6e-bcc3f21e1b54.jpg" width="700"> <br />
-Wie auf dem Bild zu sehen ist, besteht der Tukpod aus mehreren Komponenten. Du solltest aus den vorangegangenen Versuchen bereits ein umfassendes Verständnis für die wichtigsten Bestandteile erlangt haben. Im folgenden werden wir mit Dir gemeinsam die einzelnen Komponenten des TUKpods durchgehen.
+Wie auf dem Bild zu sehen ist, besteht der Tukpod aus mehreren Komponenten. Du solltest aus den vorangegangenen Versuchen bereits ein umfassendes Verständnis für die wichtigsten Bestandteile erlangt haben. Im folgenden werden wir mit Dir gemeinsam die einzelnen Komponenten des TUKpods durchgehen. Aus der [Materialliste](https://github.com/TUK-EIT/tukpod/wiki/Materialliste) kannst Du alle benötigten Teile entnehmen.
 # Audio Routing (Frequenzweiche)
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
 ![versuch4-audio-routing.jpg](images/versuch%204/versuch4-audio-routing.jpg)<br /><br />
