@@ -10,4 +10,5 @@
 * [TUKpod](https://github.com/TUK-EIT/tukpod/wiki/tukpod)
   * [RaspberryPi - erste Schritte](https://github.com/TUK-EIT/tukpod/wiki/RaspberryPi---erste-Schritte)
   * [Google Assistant - Sprachsteuerung](https://github.com/TUK-EIT/tukpod/wiki/RaspberryPi---Sprachsteuerung-mit-Google-Assistant)
+  * [Frequenzweiche](https://github.com/TUK-EIT/TUKpod/wiki/Frequenzweiche)
   * [Materialliste](https://github.com/TUK-EIT/tukpod/wiki/Materialliste)
