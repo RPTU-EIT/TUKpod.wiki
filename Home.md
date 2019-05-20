@@ -14,7 +14,7 @@ Nun wünschen wir Dir eine Menge Spaß und natürlich viel Erfolg!
 <br />
 <br />
 # Projektüberblick
-![Aufbau_Tukpod-min.jpg](images/Home/Aufbau_Tukpod-min.jpg) <br />
+![Aufbau_Tukpod-min.jpg](images/Home%20/Aufbau_Tukpod-min.jpg) <br />
 Der TUKpod besteht im Wesentlichen aus zwei großen Komponenten, die sich die beiden Fachbereiche [Elektrotechnik](https://www.eit.uni-kl.de/startseite/) und [Informatik](https://www.informatik.uni-kl.de/) aufgeteilt haben. <br />
 <img src="https://user-images.githubusercontent.com/37539139/57986041-12b09900-7a70-11e9-9d6e-bcc3f21e1b54.jpg" width="700">
 <br />
