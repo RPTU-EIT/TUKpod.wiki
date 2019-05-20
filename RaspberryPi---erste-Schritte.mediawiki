@@ -105,16 +105,10 @@ load-module module-native-protocol-tcp auth-ip-acl=127.0.0.1
 </li>
  <li>speichern und schließen</li>
 
- <li> Pulseaudio starten
+ <li> Pulseaudio starten (bei jedem Neustart notwendig. Später basteln wir uns einen Autostart hierfür)
  <pre>pulseaudio --start</pre>(zweimal minus)
  </li> 
 
-<li> Raspberry neustarten
- <ol>
- <li> <pre>„sudo reboot“</pre></li>
- <li> <pre>„ssh pi@ip-adresse“</pre> oder direkt einloggen</li>
- </ol>
-</li>
 <li> Lautsprecher nochmal testen
  <ol>
  <li> <pre>„speaker-test -c 2“ </pre>Wenn Ton, dann alles gut</li>
@@ -201,12 +195,6 @@ load-module module-native-protocol-tcp auth-ip-acl=127.0.0.1
    </li>
   <ul>
    <li> sudo usermod -a -G video mopidy
-   </li>
-  </ul>
-   <li> firefox installieren
-   </li>
-  <ul>
-   <li> sudo apt install firefox-esr
    </li>
   </ul>
    <li> Gehen wir auf MusicBox-Webclient -> Browse -> TuneIn-Music, können wir was hören
