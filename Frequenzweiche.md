@@ -1,4 +1,5 @@
-# Audio Routing (Frequenzweiche)
+Wie Du bereits mit den vorangegangenen Versuchen gelernt hast, müssen wir die verschiedenen Frequenzen des Signals aufsplittern und am richtigen Ausgang ausgeben. Diesen Job übernimmt die Frequenzweiche.
+# Audio Routing 
 [https://www.pjrc.com/teensy/gui/index.html](https://www.pjrc.com/teensy/gui/index.html)<br />
 ![versuch4-audio-routing.jpg](images/versuch%204/versuch4-audio-routing.jpg)<br /><br />
 ```c++
