@@ -1,1 +1,4 @@
-Verstärker
+Der Verstärker sorgt dafür, dass unser Audiosignal möglichst verzerrungsarm verstärkt wird. Dieses können wir anschließend mit größerer Leistung auf einem Lautsprecher ausgeben.
+Wir verwenden in unserem TUKpod einen Stereoverstärkerbausatz mit einer Ausgangsleistung von 2 * 35 Watt und einer Betriebsspannung zwischen 9 und 18 Volt. Du findest Ihn in unserer [Materialliste](https://github.com/TUK-EIT/tukpod/wiki/Materialliste).
+
+Für die Experten unter euch besteht die Möglichkeit eine eigene Platine zu erstellen und den TDA7376B Verstärker zu verwenden. Dies bereitet mehr Spaß und reduziert den Preis des Verstärkers um bis zu 50 Prozent.
