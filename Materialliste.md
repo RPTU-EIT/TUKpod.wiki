@@ -5,8 +5,16 @@
 |1|Teensy 3.5|[pjrc.com](https://www.pjrc.com/store/teensy35.html)|TEENSY35|
 |1|AudioShield|[pjrc.com](https://www.pjrc.com/store/teensy3_audio.html)| TEENSY3_AUDIO|
 |2|Stiftleiste einreihig 36pol|[Zentrale Elektronik TUK](https://www.uni-kl.de/elektronik-lager/456513)|456513|
-|1|Buchsenleiste einreihig 36pol|[Zentrale Elektronik TUK](https://www.uni-kl.de/elektronik-lager/456533)|456533|
+|4|Buchsenleiste einreihig 36pol|[Zentrale Elektronik TUK](https://www.uni-kl.de/elektronik-lager/456533)|456533|
 |1|Klinkenstecker 3,5mm stereo|[Zentrale Elektronik TUK](https://www.uni-kl.de/elektronik-lager/452821)|452821|
+|1|Litze 0.25mm^2 - rot|[Zentrale Elektronik TUK](https://www.uni-kl.de/elektronik-lager/463215)|463215|
+|1|Litze 0.25mm^2 - schwarz|[Zentrale Elektronik TUK](https://www.uni-kl.de/elektronik-lager/463210)|463210|
+|1|Litze 0.25mm^2 - blau|[Zentrale Elektronik TUK](https://www.uni-kl.de/elektronik-lager/463218)|463218|
+|1|Laborplatine Punktraster|[Zentrale Elektronik TUK](https://www.uni-kl.de/elektronik-lager/484108)|484108|
+|1|Neopixel Ring 24 LEDs|[adafruit.com](https://www.adafruit.com/product/1586)||
+|1|2-Wege Lautsprecher|[ebay.com](https://www.ebay.de/itm/2-Wege-Regal-Lautsprecher-Heimkino-Satelliten-Monitor-Bookshelf-Box-Set-40W/382292345365?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2060353.m1438.l2649)||
+|1|Verstärker Bausatz|[conrad.de](https://www.conrad.de/de/p/conrad-components-stereo-verstaerker-bausatz-9-v-dc-12-v-dc-18-v-dc-35-w-2-1216582.html)||
+|1|Adapter Chinch auf Klinke 3,5mm|[conrad.de](https://www.conrad.de/de/p/speaka-professional-cinch-klinke-audio-anschlusskabel-2x-cinch-stecker-1x-klinkenbuchse-3-5-mm-1-50-m-schwarz-325101.html)||
 
 
 # Zubehör Versuche (Elektrotechnik)
@@ -16,6 +24,7 @@
 |10|LED 3mm rot, 1.2 mcd|[Zentrale Elektronik TUK](https://www.uni-kl.de/elektronik-lager/415023)|415023|
 |10|Metallfilmwid. 680 Ohm 1%|[Zentrale Elektronik TUK](https://www.uni-kl.de/elektronik-lager/424118)|424118|
 |1|Breadboard BB400|[Amazon.com](https://www.amazon.com/BB400-Solderless-Plug-BreadBoard-tie-points/dp/B0040Z1ERO)|B0040Z1ERO|
+
 
 # Materialliste (Informatik)
 
