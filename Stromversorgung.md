@@ -1,1 +1,1 @@
-Stromversorgung
+Wir benötigen eine Stromversorgung auf zwei Spannungsebenen. Einmal 12 Volt und einmal 5 Volt. Dies liegt an den verschiedenen Betriebsspannungen der einzelnen Komponenten. 
