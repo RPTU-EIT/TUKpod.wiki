@@ -13,7 +13,7 @@ In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...)
 <img src="images/versuch%202/Poti.jpg" width="200"><br/>
 Ein Potentiometer ist ein elektrisches Bauelement mit einem Widerstand, dessen Werte mechanisch einstellbar sind.
 Wie auf dem Bild oben zu sehen ist hat er drei Anschlüsse und wird als einstellbarer Spannungsteiler eingesetzt. Im folgenden ein Bild eines Spannungsteilers:<br/>
-<img src="images/versuch%202/Spannungsteiler.jpg.jpg" width="400"><br/>
+<img src="images/versuch%202/Spannungsteiler.jpg" width="400"><br/>
 Ein Spannungsteiler ist eine Reihenschaltung aus zwei elektrischen passiven Bauelementen (z.B. Widerstand, Kondensator oder Spule). Durch diese wird die Spannung aufgeteilt. Die jeweiligen Werte kann man über die Verhältnisse von<br/> **Teilspannung/Gesamtspannung = Teilwiderstand/Gesamtwiderstand** <br/>berechnen. 
 
 ## 2. Erstellen des Audio Systems (Audio Routing) <br/>
