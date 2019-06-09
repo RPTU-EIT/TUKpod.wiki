@@ -4,4 +4,5 @@ Wie auf dem Bild zu sehen ist, besteht der Tukpod aus mehreren Komponenten. Du s
 <br />
 [Los geht's mit dem RaspberryPi](https://github.com/TUK-EIT/tukpod/wiki/RaspberryPi---erste-Schritte)
 
-Diese Skizze gibt dir einen Überblick über die Gesamte Verkabelung:
+Diese Skizze gibt dir einen Überblick über die Gesamte Verkabelung: <br />
+<img src="images/TUKpod/TUKpod-wiring" width="700"> <br />
