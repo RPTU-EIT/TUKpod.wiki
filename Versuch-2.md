@@ -10,10 +10,10 @@
 In Versuch 2 möchten wir ein externes audio Signal (z.b. Klinke, USB, i2s, ...) an unseren Teensy anschließen und das Signal ohne Veränderung am Kopfhörer Ausgang ausgeben. Zudem möchten wir ein [Potentiometer](https://github.com/TUK-EIT/tukpod/wiki/Potentiometer) nutzen, um die Lautstärke am Kopfhörer Ausgang zu steuern.<br />
 
 ## 1. Funktion eines Potentiometers <br/>
-<img src="https://user-images.githubusercontent.com/37539139/57986133-404a1200-7a71-11e9-81c5-d4e9fcd16f6b.jpg" width="200"><br/>
+<img src="images/versuch%202/Poti.jpg" width="200"><br/>
 Ein Potentiometer ist ein elektrisches Bauelement mit einem Widerstand, dessen Werte mechanisch einstellbar sind.
 Wie auf dem Bild oben zu sehen ist hat er drei Anschlüsse und wird als einstellbarer Spannungsteiler eingesetzt. Im folgenden ein Bild eines Spannungsteilers:<br/>
-<img src="https://user-images.githubusercontent.com/37539139/57986255-f9f5b280-7a72-11e9-9d7f-dc7e57c83878.jpg" width="400"><br/>
+<img src="images/versuch%202/Spannungsteiler.jpg.jpg" width="400"><br/>
 Ein Spannungsteiler ist eine Reihenschaltung aus zwei elektrischen passiven Bauelementen (z.B. Widerstand, Kondensator oder Spule). Durch diese wird die Spannung aufgeteilt. Die jeweiligen Werte kann man über die Verhältnisse von<br/> **Teilspannung/Gesamtspannung = Teilwiderstand/Gesamtwiderstand** <br/>berechnen. 
 
 ## 2. Erstellen des Audio Systems (Audio Routing) <br/>
@@ -48,7 +48,7 @@ Damit wir den Poti nutzen können, werden zuerst zwei Variablen festgelegt.
 * Da wir aber die Lautstärke im Bereich zwischen 0 bis 1 benötigen (nachzulesen [https://www.pjrc.com/teensy/gui/index.html?info=AudioControlSGTL5000](https://www.pjrc.com/teensy/gui/index.html?info=AudioControlSGTL5000), rechte Spalte: _volume(level)_) transformieren wir den Wert mit `(vol/1023)*maxVolume` auf den passenden Wertebereich (hier 0 bis 0.7).<br/>
 * Nun setzen wir mit `audioShield.volume(vol)` die Kopfhörer Lautstärke auf den passenden Wert.<br/>
 Nun kannst du den Potentiometer in die Schaltung auf dem Breadboard einbauen und testen ob alles funktioniert hat. Deine Schaltung sollte ungefähr so aussehen:<br/>
-<img src="images/versuch%202/Poti.jpg" width="300">
-<img src="Spannungsteiler.jpg" width="300"> <br />
+<img src="https://user-images.githubusercontent.com/37539139/57986598-21e71500-7a77-11e9-8f92-f4cbb36f6422.jpg" width="300">
+<img src="https://user-images.githubusercontent.com/37539139/57986626-902bd780-7a77-11e9-8187-099df0e5b382.jpg" width="300"> <br />
 
 [Hier gehts weiter](https://github.com/TUK-EIT/tukpod/wiki/Versuch-3)
