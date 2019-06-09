@@ -14,8 +14,7 @@ Eine herkömmliche Frequenzweiche (Passiv) ist analog, d.h. diese Bestand aus [K
 Wir bauen für den TukPod eine digitale Frequenzweiche, welche die Signale digital (durch [Algorithmen](https://de.wikipedia.org/wiki/Algorithmus)) filtert. Die analogen Signale werden zuvor mit einem [A/D-Wandler](https://de.wikipedia.org/wiki/Analog-Digital-Umsetzer) in ein digitales Signal "übersetzt".
 
 ## 1. Recherche Frequenzweiche<br/>
-Informiere Dich noch einmal über die Funktion einer Frequenzweiche. Lese hierzu den [Artikel](https://de.wikipedia.org/wiki/Frequenzweiche_(Lautsprecher)) durch. Falls du vorhin die Chance zur Recherche in unserer Fachbereichsbibliothek nicht genutzt hast, so empfehlen wir dir das nun zu tun. Gerne kannst du das zusammen mit deinem Gruppenpartner erledigen. Hier noch einmal zwei Buchvorschläge zum Thema Frequenzweiche:<br/>
----------Buchvorschläge Thema Frequenzweiche-----------------
+Informiere Dich noch einmal über die Funktion einer Frequenzweiche. Lese hierzu den [Artikel](https://de.wikipedia.org/wiki/Frequenzweiche_(Lautsprecher)) durch. Falls du vorhin die Chance zur Recherche in unserer Fachbereichsbibliothek nicht genutzt hast, so empfehlen wir dir das nun zu tun. Gerne kannst du das zusammen mit deinem Gruppenpartner erledigen. 
 
 ## 2. Brainstorming in der Gruppe 
 Tauscht euch nun in der Gruppe über euer Vorgehen aus. Habt ihr die Funktion einer Frequenzweiche verstanden? Falls nicht, so erklärt es euch gegenseitig. Erst wenn du etwas gut und einfach erklären kannst, hast du es auch richtig verstanden.<br/> Ist dies erledigt, so könnt ihr nun mit dem Audio Routing beginnen.
