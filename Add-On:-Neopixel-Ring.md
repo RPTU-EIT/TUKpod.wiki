@@ -1,2 +1,2 @@
 Als zusätzliches Add On gibt uns ein eingebauter Neopixel Ring optisches Feedback. Dies zum einen bei der Sprachsteuerung, aber auch in Form einer Aussteuerungsanzeige bei der Wiedergabe von Musik. Wie du der Materialliste entnehmen kannst verwenden wir einen Neopixel Ring mit 24 * 5050 RGB LEDs. Diese werden über eine Datenverbindung vom Teensyboard angesteuert. Um den Ring in unseren Lautsprecherboxen zu befestigen, haben wir diese etwas modifiziert. Wie auf folgendem Bild zu sehen ist, haben wir ihn auf der Oberseite der Boxen platziert. Darüber haben wir eine runde Acrylglasplatte gepackt. <br />
-<img src="images/Add-On/-Neopixel-Ring/Neopixel-Ring.jpg" width="400"> <br />
+<img src="images/Add-On-Neopixel-Ring/Neopixel-Ring.jpg" width="400"> <br />
