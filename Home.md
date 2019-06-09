@@ -14,14 +14,14 @@ Nun wünschen wir Dir eine Menge Spaß und natürlich viel Erfolg!
 <br />
 <br />
 # Projektüberblick
-<img src="https://user-images.githubusercontent.com/37539139/57985548-ba769880-7a69-11e9-9390-0f0d3dc06421.jpg" width="200"> <br />
+<img src="images/Home/TUK-Pod.jpg" width="200"> <br />
 
-![Aufbau_Tukpod-min.jpg](images/Home/Aufbau_Tukpod-min.jpg) <br />
+
 
 Der TUKpod besteht im Wesentlichen aus zwei großen Komponenten, die sich die beiden Fachbereiche [Elektrotechnik](https://www.eit.uni-kl.de/startseite/) und [Informatik](https://www.informatik.uni-kl.de/) aufgeteilt haben. <br />
 <img src="https://user-images.githubusercontent.com/37539139/57986041-12b09900-7a70-11e9-9d6e-bcc3f21e1b54.jpg" width="700">
 <br />
-
+![Aufbau_Tukpod-min.jpg](images/Home/Aufbau_Tukpod-min.jpg) <br />
 ## (Audio-)Signalverarbeitung - Elektrotechnik
 Die Elektrotechnik befasst sich mit der Verarbeitung der Signale in diesem Fall sind es elektrische Wellen, die durch einen Input (beispielsweise von Deinem Smartphone) zu den Lautsprechern gelangen müssen und den entsprechenden Ton ausgeben sollen. 
 <br />
