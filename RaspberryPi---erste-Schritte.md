@@ -25,7 +25,7 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
  * Passwort: "raspberry" (Original, wenn bei neuem Startsystem)
  * Direktanmeldung: man kann den Raspberry Pi wie einen normalen PC benutzen. Dazu benötigt man Tastatur, Maus, Bildschirm mit HDMI
  
-   * Remote von PC aus mit dem Protokoll/Befehl SSH im Terminal (Linux & Mac schon vorhanden;; Windows -> Programm "Putty" wird benötigt) und du brauchst eine Netzwerkverbindung)
+   * Remote von PC aus mit dem Protokoll/Befehl SSH im Terminal (Linux & Mac schon vorhanden;; Windows -> Programm "Putty" wird benötigt) und du brauchst eine Netzwerkverbindung und die IP-Adresse deines Pi's
    * Mit Raspberry verbinden über ssh
    * Befehle:
    * ssh pi@raspberrypi (original-Name)</li>
@@ -43,9 +43,7 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
     * Grundlegende Einstellungen vornehmen über „ sudo raspi-config“
  
   
- 
-</li>
-<li> Lautsprecher Test (alles anschließen)
+ 3. Lautsprecher Test (alles anschließen: USB-Soundcarte, Lautsprecher/Kopfhörer und Mikrofon)
  <li> Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)</li>
  <li> Befehl: „speaker-test -c 2 -D hw:1 jetzt hört man einen Ton</li>
  <li> Lautstärke einstellen
