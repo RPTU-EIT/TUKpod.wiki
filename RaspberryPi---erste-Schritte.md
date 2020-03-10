@@ -1,29 +1,21 @@
-== Grundlegende Einrichtung + Mopidy ==
+# Grundlegende Einrichtung + Mopidy
 Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw. Nach-programmieren:
 
 
-<ol>
-<li> Betriebssystem vorbereiten und installieren
- <ol>
- <li>[https://www.raspberrypi.org/downloads/raspbian/]           Betriebssystem herunterladen
-  <ul>
-  <li> Raspbian Stretch with desktop and recommended software (es würde aber auch Lite ausreichen = ohne GUI)
-  </li>
-  </ul>
- </li>
- <li> „Etcher“ runterladen -> https://www.balena.io/etcher/ </li>
- <li> SD-Karte in PC einlegen
-  <ul>
-  <li> „.img“- Datei aus der obigen ZIP-Datei mit Etcher auf SD-Karte laden
-  </li>
+1. Betriebssystem vorbereiten und installieren
+ * [https://www.raspberrypi.org/downloads/raspbian/ ](https://www.raspberrypi.org/downloads/raspbian/ )             Betriebssystem herunterladen
+ *  Aktuelles Raspbian (Buster with desktop and recommended software (verschieden Versionen, haben verschiedene Namen)
+* * (es würde aber auch Lite ausreichen -> ohne GUI= Grafical User Interface)
+  
+ * Raspberry Pi Imager runterladen [downloadseite](https://www.raspberrypi.org/downloads/) (früher „Etcher“-> https://www.balena.io/etcher/ 
+ *  SD-Karte in PC einlegen
+
+  * Image-Datei „.img“ aus der obigen ZIP-Datei mit Raspberry PI Imager oder Etcher auf SD-Karte schreiben
+  
    
-  </ul>
- </li>
- <li> SD-Karte verwenden
-  <ul>
-  <li>SD-Karte sicher trennen</li>
-  <li> SD-Karten in PI einlegen</li>
-  <li> PI an Strom stecken</li>
+ 
+ *  SD-Karte sicher trennen und in Raspberry PI einstecken 
+  *  PI an Strom stecken
   </ul>
  </li> 
  </ol>
