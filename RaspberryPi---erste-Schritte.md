@@ -15,40 +15,35 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
    
  
  *  SD-Karte sicher trennen und in Raspberry PI einstecken 
-  *  PI an Strom stecken
-  </ul>
- </li> 
- </ol>
-</li>
-<li> Verbindung herstellen/anmelden
- <ol> 
- <li> man kann sich direkt am Pi anmelden oder über ssh remote
- </li>
- <li> Remote, SSH: Terminal öffnen (Linux & Mac schon vorhanden;; Windows -> Programm "Putty" wird benötigt)
- </li>
- <li> Mit Raspberry verbinden über ssh
-  <ul>
-  <li> ssh pi@raspberrypi (original-Name)</li>
-  <li> ssh pi@"IP-Adresse"</li>
-  <li> ssh pi@"Pi-Name"</li>
-  <li> Windows: Putty starten -> Typ "SSH" auswählen -> Hostnamen/Pi-Name/IP-Adresse eingeben</li>
-  </ul>
- </li>
- <li> Passwort: raspberry</li>
-<li>    wenn man Userinterface benutzt kommt ein automatisches Konfigurationsprogramm
-  </li>
- <li> ansonsten muss man es manuell machen:
-  <ul>
-   <li> Nach Updates schauen und aktualisieren 
-   </li>
-  <li> Befehl: <pre>„sudo apt update“ </pre>(schaut nach neuer Software)   
-  </li>
-  <li> Befehl: <pre>„sudo apt upgrade“ </pre>(aktualisiert -> kann bis zu 15 min dauern!)</li>
-  <li> Grundlegende Einstellungen vornehmen über „raspi-config“
-  </li>
-  </ul> 
- </li>
- </ol>
+ *  PI an Strom stecken
+  
+
+
+2. Verbindung zum Raspberry Pi herstellen/anmelden
+ 
+ * man kann sich direkt am Pi anmelden oder über ssh remote 
+ * Passwort: "raspberry" (Original, wenn bei neuem Startsystem)
+ * Direktanmeldung: man kann den Raspberry Pi wie einen normalen PC benutzen. Dazu benötigt man Tastatur, Maus, Bildschirm mit HDMI
+ 
+   * Remote von PC aus mit dem Protokoll/Befehl SSH im Terminal (Linux & Mac schon vorhanden;; Windows -> Programm "Putty" wird benötigt) und du brauchst eine Netzwerkverbindung)
+   * Mit Raspberry verbinden über ssh
+   * Befehle:
+   * ssh pi@raspberrypi (original-Name)</li>
+    * ssh pi@"IP-Adresse"</li>
+    * ssh pi@"Pi-Name"</li>
+   * * Windows: Putty starten -> Typ "SSH" auswählen -> Hostnamen/Pi-Name/IP-Adresse eingeben</li>
+  
+   * wenn man Userinterface benutzt kommt ein automatisches Konfigurationsprogramm
+  
+    * ansonsten muss man es manuell machen:
+  
+    *  Nach Updates schauen und aktualisieren 
+    * Befehl: <pre>„sudo apt update“ </pre>(schaut nach neuer Software)   
+    * Befehl: <pre>„sudo apt upgrade“ </pre>(aktualisiert -> kann bis zu 15 min dauern!)
+    * Grundlegende Einstellungen vornehmen über „ sudo raspi-config“
+ 
+  
+ 
 </li>
 <li> Lautsprecher Test (alles anschließen)
  <li> Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)</li>
