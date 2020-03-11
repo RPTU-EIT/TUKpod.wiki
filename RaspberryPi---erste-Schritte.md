@@ -58,7 +58,11 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
  <li>Befehl: sudo apt install pulseaudio pulseaudio-utils</li>
  </ol>
  </li>
- <li> Konfiguration anpassen <pre>sudo emacs /etc/asound.conf</pre>
+ <li> Konfiguration anpassen 
+
+<pre>sudo nano /etc/asound.conf  
+oder 
+sudo emacs /etc/asound.conf </pre> 
 
   <li> Dazu einen beliebigen Texteditor benutzen: z.B: nano oder emacs  (nano ist standardmäßig installiert, emacs ist komfortabler)
      <ul> (emacs installieren optional: "sudo apt install emacs" ) </ul> 
