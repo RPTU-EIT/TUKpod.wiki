@@ -26,6 +26,7 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
  * Direktanmeldung: man kann den Raspberry Pi wie einen normalen PC benutzen. Dazu benötigt man Tastatur, Maus, Bildschirm mit HDMI
  
    * Remote von PC aus mit dem Protokoll/Befehl SSH im Terminal (Linux & Mac schon vorhanden;; Windows -> Programm "Putty" wird benötigt) und du brauchst eine Netzwerkverbindung und die IP-Adresse deines Pi's
+* **Achtung: SSH muss zuerst im Raspbian-System freigeschaltet werden! (dies gilt für einige Funktionen)**
    * Mit Raspberry verbinden über ssh
    * Befehle:
    * ssh pi@raspberrypi (original-Name)</li>
