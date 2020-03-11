@@ -44,6 +44,7 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
  
   
  3. Lautsprecher Test (alles anschließen: USB-Soundcarte, Lautsprecher/Kopfhörer und Mikrofon)
+* Alle Befehle werden in das Terminal eingegeben
  <li> Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)</li>
  <li> Befehl: „speaker-test -c 2 -D hw:1 jetzt hört man einen Ton</li>
  <li> Lautstärke einstellen
