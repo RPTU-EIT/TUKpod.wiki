@@ -50,27 +50,29 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
   
 3. Lautsprecher Test (alles anschließen: USB-Soundcarte, Lautsprecher/Kopfhörer und Mikrofon)
 * Alle Befehle werden in das Terminal eingegeben
- <li> Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)</li>
- <li> Befehl: „speaker-test -c 2 -D hw:1 jetzt hört man einen Ton</li>
- <li> Lautstärke einstellen
-  <ul>
-  <li> Befehl: „alsamixer“ (über fn-f6 Soundkarte auswählen „USB Audio Device“ und einstellen)</li>
-  </ul> 
- </li>
- <li> Lautsprecher als Standard auswählen. Da wir später auch noch den Google Assistant benutzen wollen, nutzen wir direkt das Tool Pulseaudio:
- <ol>
- <li>pulseaudio installieren</li>
- <li>Befehl: sudo apt install pulseaudio pulseaudio-utils</li>
- </ol>
- </li>
- <li> Konfiguration anpassen 
+ *  Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)
+ * Befehl: „speaker-test -c 2 -D hw:1 jetzt hört man einen Ton
+ * Lautstärke einstellen
+  
+ * Befehl: „alsamixer“ (über fn-f6 Soundkarte auswählen „USB Audio Device“ und einstellen)
+  
+ 
+ * Lautsprecher als Standard auswählen. Da wir später auch noch den Google Assistant benutzen wollen, nutzen wir direkt das Tool Pulseaudio:
+ 
+   * pulseaudio installieren
+   * Befehl: sudo apt install pulseaudio pulseaudio-utils
+ 
+
+ * Konfiguration anpassen 
+
+ * Dazu einen beliebigen Texteditor benutzen: z.B: nano oder emacs  (nano ist standardmäßig installiert, emacs ist komfortabler)
+    *   (emacs installieren optional: "sudo apt install emacs" ) 
 
 <pre>sudo nano /etc/asound.conf  
 oder 
 sudo emacs /etc/asound.conf </pre> 
 
-  <li> Dazu einen beliebigen Texteditor benutzen: z.B: nano oder emacs  (nano ist standardmäßig installiert, emacs ist komfortabler)
-     <ul> (emacs installieren optional: "sudo apt install emacs" ) </ul> 
+ 
  
  <li>den Inhalt löschen und folgendes einfügen:
 <pre>
