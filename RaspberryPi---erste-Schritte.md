@@ -5,7 +5,7 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
 1. Betriebssystem vorbereiten und installieren
  * [https://www.raspberrypi.org/downloads/raspbian/ ](https://www.raspberrypi.org/downloads/raspbian/ )             Betriebssystem herunterladen
  *  Aktuelles Raspbian (Buster with desktop and recommended software (verschieden Versionen, haben verschiedene Namen)
-* * (es würde aber auch Lite ausreichen -> ohne GUI= Grafical User Interface)
+    * (es würde aber auch Lite ausreichen -> ohne GUI= Grafical User Interface)
   
  * Raspberry Pi Imager runterladen [downloadseite](https://www.raspberrypi.org/downloads/) (früher „Etcher“-> https://www.balena.io/etcher/ 
  *  SD-Karte in PC einlegen
@@ -18,6 +18,8 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
  *  PI an Strom stecken
   
 
+***
+
 
 2. Verbindung zum Raspberry Pi herstellen/anmelden
  
@@ -26,13 +28,13 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
  * Direktanmeldung: man kann den Raspberry Pi wie einen normalen PC benutzen. Dazu benötigt man Tastatur, Maus, Bildschirm mit HDMI
  
    * Remote von PC aus mit dem Protokoll/Befehl SSH im Terminal (Linux & Mac schon vorhanden;; Windows -> Programm "Putty" wird benötigt) und du brauchst eine Netzwerkverbindung und die IP-Adresse deines Pi's
-* **Achtung: SSH muss zuerst im Raspbian-System freigeschaltet werden! (dies gilt für einige Funktionen)**
+   * Achtung: SSH muss zuerst im Raspbian-System freigeschaltet werden! (dies gilt für einige Funktionen)**
    * Mit Raspberry verbinden über ssh
    * Befehle:
-   * ssh pi@raspberrypi (original-Name)</li>
-    * ssh pi@"IP-Adresse"</li>
-    * ssh pi@"Pi-Name"</li>
-   * * Windows: Putty starten -> Typ "SSH" auswählen -> Hostnamen/Pi-Name/IP-Adresse eingeben</li>
+   * ssh pi@raspberrypi (original-Name)
+   * ssh pi@"IP-Adresse"
+   * ssh pi@"Pi-Name"
+     * Windows: Putty starten -> Typ "SSH" auswählen -> Hostnamen/Pi-Name/IP-Adresse eingeben
   
    * wenn man Userinterface benutzt kommt ein automatisches Konfigurationsprogramm
   
@@ -43,8 +45,10 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
     * Befehl: <pre>„sudo apt upgrade“ </pre>(aktualisiert -> kann bis zu 15 min dauern!)
     * Grundlegende Einstellungen vornehmen über „ sudo raspi-config“
  
+***
+
   
- 3. Lautsprecher Test (alles anschließen: USB-Soundcarte, Lautsprecher/Kopfhörer und Mikrofon)
+3. Lautsprecher Test (alles anschließen: USB-Soundcarte, Lautsprecher/Kopfhörer und Mikrofon)
 * Alle Befehle werden in das Terminal eingegeben
  <li> Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)</li>
  <li> Befehl: „speaker-test -c 2 -D hw:1 jetzt hört man einen Ton</li>
