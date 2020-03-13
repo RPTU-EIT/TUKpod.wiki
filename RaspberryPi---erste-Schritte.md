@@ -48,7 +48,7 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
 ***
 
   
-3. Lautsprecher Test (alles anschließen: USB-Soundcarte, Lautsprecher/Kopfhörer und Mikrofon)
+3. Lautsprecher Test und Audioeinstellungen (alles anschließen: USB-Soundcarte, Lautsprecher/Kopfhörer und Mikrofon)
 * Alle Befehle werden in das Terminal eingegeben
  *  Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)
  * Befehl: „speaker-test -c 2 -D hw:1 jetzt hört man einen Ton
@@ -74,47 +74,47 @@ sudo emacs /etc/asound.conf </pre>
 
  
  
- <li>den Inhalt löschen und folgendes einfügen:
+* den vorhandenn Inhalt evtl. löschen und folgendes einfügen:
 <pre>
  pcm.pulse { type pulse }
  ctl.pulse { type pulse }
  pcm.!default { type pulse }
  ctl.!default { type pulse }
 </pre>
-</li>
 
- <li>  sudo emacs /etc/pulse/default.pa  </li>
+*  sudo emacs /etc/pulse/default.pa
 
-<li>nach verschiedenen Befehlen suchen</li>
- <li>suchen nach <i>„alsa-sink“</i> und ändern load-module module-alsa-sink... und load-module module-alsa-source... wollen wir die raute vorne wegmachen (raute steht für kommentar, wir wollen es nicht mehr als Kommentar) und ergänzen dahinter "device=hw1,0"</li>
- <li>die beiden zeilen sehen dann so aus:
+* nach verschiedenen Befehlen suchen
+* suchen nach <i>„alsa-sink“</i> und ändern load-module module-alsa-sink... und load-module module-alsa-source... wollen wir die raute vorne wegmachen (raute steht für kommentar, wir wollen es nicht mehr als Kommentar) und ergänzen dahinter "device=hw1,0"
+ die beiden zeilen sehen dann so aus:
 <pre>
 load-module module-alsa-sink device=hw:1,0
 load-module module-alsa-source device=hw:1,0
 </pre>
-</li>
- <li>jetzt suchen wir nach tcp und suchen die Zeile mit load-module module-nativeprotocol-tcp auth-ip… machen die Raute weg und ändern die IP-adresse 127.0.0.1
-(falls noch nicht)</li>
-<li> die zeile sieht dann so aus:
+
+* jetzt suchen wir nach tcp und suchen die Zeile mit load-module module-nativeprotocol-tcp auth-ip… machen die Raute weg und ändern die IP-adresse 127.0.0.1
+(falls noch nicht)
+* die zeile sieht dann so aus:
 <pre>
 load-module module-native-protocol-tcp auth-ip-acl=127.0.0.1
 </pre>
-</li>
- <li>speichern und schließen</li>
+speichern und schließen
 
- <li> Pulseaudio starten (bei jedem Neustart notwendig. Später basteln wir uns einen Autostart hierfür)
+* Pulseaudio starten (bei jedem Neustart notwendig. Später basteln wir uns einen Autostart hierfür)
  <pre>pulseaudio --start</pre>(zweimal minus)
- </li> 
 
-<li> Lautsprecher nochmal testen
- <ol>
- <li> <pre>„speaker-test -c 2“ </pre>Wenn Ton, dann alles gut</li>
- </ol>
-</li>
-<li> [https://docs.mopidy.com/en/latest/installation/debian/#debian-install Mopidy] runterladen
- <ol>
-  <li> den Anweisungen folgen (1.2.3. Befehl runterladen)</li>
-  <li> Config anpassen (punkt 4 im Link)
+
+* Lautsprecher nochmal testen
+  <pre>„speaker-test -c 2“ </pre>Wenn Ton, dann alles gut</li>
+
+
+***
+
+4. Mopidy installieren
+* [https://docs.mopidy.com/en/latest/installation/debian/#debian-install Mopidy] runterladen
+
+* den Anweisungen folgen (1.2.3. Befehl runterladen)</li>
+* Config anpassen (punkt 4 im Link)
    <ul>
    <li> Als Service ausführen, welcher automatisch gestartet wird. Befehl:
     <ul>
