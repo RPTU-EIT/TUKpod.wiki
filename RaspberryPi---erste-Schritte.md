@@ -100,7 +100,7 @@ load-module module-native-protocol-tcp auth-ip-acl=127.0.0.1
 </pre>
 speichern und schließen
 
-* Pulseaudio starten (bei jedem Neustart notwendig. Später basteln wir uns einen Autostart hierfür)
+* Pulseaudio starten (sollte danach automatisch starten, evtl. prüfen)
  <pre>pulseaudio --start</pre>(zweimal minus)
 
 
