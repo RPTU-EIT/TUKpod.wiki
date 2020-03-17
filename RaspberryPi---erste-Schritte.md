@@ -115,18 +115,27 @@ speichern und schließen
 
 * den Anweisungen folgen (1.2.3. Befehl runterladen)</li>
 * Config anpassen (punkt 4 im Link)
-   <ul>
-   <li> Als Service ausführen, welcher automatisch gestartet wird. Befehl:
-    <ul>
-    <li> <pre>"sudo dpkg-reconfigure mopidy"</pre></li>
-    </ul>
-   </li>
-   <li> jetzt Ordner erstellen mit Namen
-    <ul>
-     <li> Befehl: <pre>„sudo emacs /etc/mopidy/mopidy.conf</pre></li>
-    </ul>
-   </li>
-   <li> in Datei Kopieren:
+ 
+   * Als Service ausführen, welcher automatisch gestartet wird. Befehl:
+ 
+  <pre>"sudo dpkg-reconfigure mopidy"</pre>
+   
+  <pre> 
+  Grundlegende Befehle für Mopidy:
+  sudo service mopidy start
+  sudo service mopidy stop
+  sudo service mopidy restart
+  sudo service mopidy status
+  sudo config
+  sudo mopidyctl config
+
+  </pre>
+
+   
+   * jetzt Ordner erstellen mit Namen
+     * Befehl: <pre>„sudo emacs /etc/mopidy/mopidy.conf</pre>
+  
+   * in Datei Kopieren:
    <pre> [http]
    enabled = true
    hostname = 0.0.0.0
