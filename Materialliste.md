@@ -30,7 +30,7 @@
 
 |Menge|Bezeichnung|Quelle|Kommentar|
 |-----|-----------|------|-------------|
-|1|RaspberryPi Zero W|[Pi Zero W](https://shop.pimoroni.de/products/raspberry-pi-zero-w)|Mit Adaptern und bestückter Stiftleiste empfohlen|
+|1|RaspberryPi 3 B (oder 3 B+) |[Reichelt](https://www.reichelt.de/raspberry-pi-3-b-4x-1-2-ghz-1-gb-ram-wlan-bt-raspberry-pi-3-p164977.html)|wir verwenden aktuell Modell 3B+|
 |1|USB-Soundkarte|[Amazon](https://www.amazon.de/gp/product/B00IRVQ0F8/ref=s9_acsd_zgift_hd_bw_bT6nVf_c_x_w?pf_rd_m=A3JWKAKR8XB7XF&pf_rd_s=merchandised-search-3&pf_rd_r=KMGHY2A44F1ZG9YSVCWP&pf_rd_t=101&pf_rd_p=804f4a5d-87d4-5d49-9620-7d81578105ac&pf_rd_i=430134031)| jede kompatible USB-Soundkarte reicht aus|
 |1|Lautsprecher oder Kopfhörer| - |vorhandene Kopfhörer oder Lautsprecher können verwendet werden|
 |1|Mikrofon mit Klinkenstecker 3,5mm|[Amazon](https://www.amazon.de/Rusee-Ansteckmikrofon-Omnidirectional-Kondensator-Mikrofon-Smartphones/dp/B0743BQW4R/ref=sr_1_1_sspa?s=computers&ie=UTF8&qid=1526635515&sr=1-1-spons&keywords=lavalier+mikrofon&psc=1)|Alternativ kann statt Kopfhörer + Mikrofon auch ein Headset mit zwei Klinkensteckern verwendet werden|
