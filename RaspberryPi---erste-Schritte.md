@@ -178,24 +178,19 @@ Befehl: <pre>„sudo apt install python-pip“</pre>
    
   <pre>„sudo python3 -m pip install Mopidy-MusicBox-Webclient“</pre>
     
-<li> Mopidy neu Starten
- <ol>
- <li> <pre>„sudo service mopidy stop“</pre></li>
- <li> <pre>„sudo service mopidy start“</pre></li>
- </ol>
-</li>
-<li> Weboberfläche prüfen
- <ol>
-   <li> mopidy zu Videogruppe hinzufügen
-   </li>
-  <ul>
-   <li> sudo usermod -a -G video mopidy
-   </li>
-  </ul>
-   <li> Gehen wir auf MusicBox-Webclient -> Browse -> TuneIn-Music, können wir was hören
-   </li>
- </ol>
-</li>
+* Mopidy neu Starten
+
+<pre>„sudo service mopidy stop“</pre></li>
+<pre>„sudo service mopidy start“</pre></li>
+ 
+* Weboberfläche prüfen
+
+* mopidy zu Videogruppe hinzufügen
+   
+* sudo usermod -a -G video mopidy
+  
+* Gehen wir auf MusicBox-Webclient -> Browse -> TuneIn-Music: hier können wir einen Kanal auswählen und sollten diesen hören können
+
 <li> Um von Terminal zu bedienen:
  <ol>
  <li> https://docs.mopidy.com/en/latest/ext/web/ </li>
