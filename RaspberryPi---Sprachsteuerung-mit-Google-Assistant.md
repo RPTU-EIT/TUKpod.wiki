@@ -6,6 +6,9 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 1.  Google Assistant installieren
  
   * hier: https://developers.google.com/assistant/sdk/guides/library/python/
+
+***
+
   * dann links auf <i>"Embed the Google Assistant"
   *  dort sind die Punkte 1 und 2 schon erledigt also weiter mit 3 <i>„Configure a Developer Project and Account Settings“
   * Jetzt auf den Button <i>„Go to the Actions Console“</i>
