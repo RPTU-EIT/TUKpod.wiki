@@ -154,43 +154,30 @@ speichern und schließen
    buffer_time = 
    </pre>
 
+ *  dann Speicher und verlassen
+ * Service (Mopidy) Starten: Befehl: <pre>„sudo service mopidy start“</pre>
+ * Weboberfläche kann geöffnet werden im Browser: http://Ip-adresse-Pi:Port (Port=6680)
+ * oder wenn wir direkt auf dem Pi arbeiten: localhost:6680 (Port=6680)
 
-   </li>
-   </ul>
-  </li>
-  <li> dann Speicher und verlassen</li>
-  <li> Service (Mopidy) Starten: Befehl: <pre>„sudo service mopidy start“</pre></li>
-  <li> Weboberfläche kann geöffnet werden im Browser: http://Ip-adresse-Pi:Port (Port=6680)</li>
-  <li> oder wenn wir direkt auf dem Pi arbeiten: localhost:6680 (Port=6680)</li>
+* (Pip installieren -> wahrscheinlich nicht mehr nötig)
+Befehl: <pre>„sudo apt install python-pip“</pre>
 
- </ol>
-</li>
-<li> Pip installieren
- <ol>
- <li> Befehl: <pre>„sudo apt install python-pip“</pre></li>
- </ol>
-</li>
-<li> Eine Musikquelle, z.B. TuneIn installieren (man kann beliebig weitere wählen)
- <ol>
- <li> https://docs.mopidy.com/en/latest/ext/backends/</li>
- <li> Befehl immer mit sudo: <pre>„sudo pip install Mopidy-TuneIn“</pre></li>
- <li> dann Plugin installieren
-  <ul>
-  <li> Befehl: <pre>„sudo apt-get install gstreamer1.0-plugins-bad“</pre></li>
-  <li> [https://docs.mopidy.com/en/latest/ext/web/ Frontend] auswählen</li>
-  </ul>
-</li>
-  <li> Empfehlung: Mopidy-MusicBox-Webclient
-   <ul>
-   <li> installieren: (sudo davor hängen wegen Administrator
-    <ul>
-   <li> <pre>„sudo pip install Mopidy-MusicBox-Webclient“</pre></li>
-    </ul>
-   </li>
-   </ul>
-  </li>
- </ol>
-</li>
+* Extensions installieren
+* [Extensions](https://mopidy.com/ext/)
+
+* Eine Musikquelle/Backend, z.B. TuneIn installieren (man kann beliebig weitere wählen)
+ 
+* Befehl immer mit sudo: <pre>„sudo python3 -m pip install Mopidy-TuneIn“</pre>
+* dann evtl. Plugin installieren
+* Befehl: <pre>„sudo apt-get install gstreamer1.0-plugins-bad“</pre></li>
+  
+
+* Web Client auswählen:
+* Empfehlung: Mopidy-MusicBox-Webclient
+* installieren: (sudo davor hängen wegen Administrator
+   
+  <pre>„sudo python3 -m pip install Mopidy-MusicBox-Webclient“</pre>
+    
 <li> Mopidy neu Starten
  <ol>
  <li> <pre>„sudo service mopidy stop“</pre></li>
