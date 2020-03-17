@@ -120,6 +120,8 @@ speichern und schließen
  
   <pre>"sudo dpkg-reconfigure mopidy"</pre>
    
+* eine Meldung erscheint. Man kann wählen, ob der Service automatisch gestartet werden soll
+
   <pre> 
   Grundlegende Befehle für Mopidy:
   sudo service mopidy start
