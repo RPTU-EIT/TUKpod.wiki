@@ -21,7 +21,7 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
   <li> jetzt haben wir die Punkte 1-4 auf dem Link unter <i>"Configure a Developer Project and Account Settings“</i> behandelt</li>
   <li> weiter mit Schritt 5, auf den Button <i>„Enable The API“</i></li>
   <li> Projekt evtl. auswählen (ganz oben) auf aktivieren und das erstellte Projekt (CPSTest) anklicken und öffnen</li>
-  <li> jetzt wieder auf dem Link unter <i>"Configure a Developer Project and Account Settings“</i> auf <i>„Activity Controls page“</i> (am besten in neuem Tab öffnen)</li>
+  <li> jetzt wieder auf dem Ausgangs-Link der Anleitung unter <i>"Configure a Developer Project and Account Settings“</i> auf <i>„Activity Controls page“</i> (am besten in neuem Tab öffnen)</li>
   <li> <i>„Web- und App-Aktivitäten“</i> aktivieren und einen Pfeil neben <i>„Chrome-Browserverlauf…“</i> setzen und <i>„Geräteinformation“</i> und <i>„Sprache & Audioaktivitäten“</i> auch aktivieren</li>
   <li> dann wieder auf dem Link <i>„configure ..“</i> ganz unten auf <i>„Next Step“</i></li>
   <li> jetzt sind wir bei <i>„Register the Device Model“</i> unter Punkt 1 auf <i>„Actions Console“</i></li>
