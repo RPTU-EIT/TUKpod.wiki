@@ -191,27 +191,7 @@ Befehl: <pre>„sudo apt install python-pip“</pre>
   
 * Gehen wir auf MusicBox-Webclient -> Browse -> TuneIn-Music: hier können wir einen Kanal auswählen und sollten diesen hören können
 
-<li> Um von Terminal zu bedienen:
- <ol>
- <li> https://docs.mopidy.com/en/latest/ext/web/ </li>
- <li> Mopidy-API-Explorer runterladen
-  <ul>
-  <li> <pre>„sudo pip install Mopidy-API-Explorer“</pre>
-  </li>
-  </ul> 
- </li>
- <li> Mopidy neu Starten (stop und start) </li>
- </ol>
-</li>
-<li> Weboberfläche prüfen (zusätzlich api-explorer)
- <ol>
- <li> Jetzt auf Playback und ausprobieren (cURL Codes kopieren)
- </li>
- </ol>
-</li>
-<li> Raspberry herunterfahren bevor man das Stromkabel/Netzteil herauszieht
- <ol>
- <li> Befehl: <pre>„sudo poweroff“</pre></li>
- </ol>
-</li>
-</ol>
+
+* Raspberry herunterfahren bevor man das Strom ausschaltet bzw. Netzteil herauszieht
+* Befehl: <pre>„sudo poweroff“</pre>
+ 
