@@ -2,27 +2,26 @@
 Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu installieren. Dieses wird verwendet, damit euch der RaspberryPi buchstäblich aufs Wort gehorcht.
 
 
-<ol>
- <li>Google Assistant installieren
- <ol>
-  <li> hier: https://developers.google.com/assistant/sdk/guides/library/python/</li>
-  <li>dann links auf <i>"Embed the Google Assistant"</i></li>
-  <li> dort sind die Punkte 1 und 2 schon erledigt also weiter mit 3 <i>„Configure a Developer Project and Account Settings“</i></li>
-  <li>Jetzt auf den Button <i>„Go to the Actions Console“</i>
-  <ul>
-   <li> einloggen </li>
-   <li> auf <i>„add import project“</i></li>
-   <li> Name z.B. <i>„CPSTest“</i> Land: Germany</li>
-   <li> dann auf <i>„Create Project“</i></li>
-   <li> bisschen warten </li>
-   <li> nach ganz unten gehen und "Device registration" klicken </li>
-  </ul>
-  </li>
-  <li> jetzt haben wir die Punkte 1-4 auf dem Link unter <i>"Configure a Developer Project and Account Settings“</i> behandelt</li>
-  <li> weiter mit Schritt 5, auf den Button <i>„Enable The API“</i></li>
-  <li> Projekt evtl. auswählen (ganz oben) auf aktivieren und das erstellte Projekt (CPSTest) anklicken und öffnen</li>
-  <li> jetzt wieder auf dem Ausgangs-Link der Anleitung unter <i>"Configure a Developer Project and Account Settings“</i> auf <i>„Activity Controls page“</i> (am besten in neuem Tab öffnen)</li>
-  <li> <i>„Web- und App-Aktivitäten“</i> aktivieren und einen Pfeil neben <i>„Chrome-Browserverlauf…“</i> setzen und <i>„Geräteinformation“</i> und <i>„Sprache & Audioaktivitäten“</i> auch aktivieren</li>
+
+1.  Google Assistant installieren
+ 
+  * hier: https://developers.google.com/assistant/sdk/guides/library/python/
+  * dann links auf <i>"Embed the Google Assistant"
+  *  dort sind die Punkte 1 und 2 schon erledigt also weiter mit 3 <i>„Configure a Developer Project and Account Settings“
+  * Jetzt auf den Button <i>„Go to the Actions Console“</i>
+  
+    einloggen 
+    auf <i>„add import project“
+    Name z.B. <i>„CPSTest“</i> Land: Germany
+    dann auf <i>„Create Project“
+    bisschen warten 
+    nach ganz unten gehen und "Device registration" klicken 
+ 
+   * jetzt haben wir die Punkte 1-4 auf dem Link unter <i>"Configure a Developer Project and Account Settings“</i> behandelt
+   * weiter mit Schritt 5, auf den Button <i>„Enable The API“
+   Projekt evtl. auswählen (ganz oben) auf aktivieren und das erstellte Projekt (CPSTest) anklicken und öffnen
+  * jetzt wieder auf dem Ausgangs-Link der Anleitung unter <i>"Configure a Developer Project and Account Settings“</i> auf <i>„Activity Controls page“</i> (am besten in neuem Tab öffnen)
+  * „Web- und App-Aktivitäten“</i> aktivieren und einen Pfeil neben <i>„Chrome-Browserverlauf…“</i> setzen und <i>„Geräteinformation“</i> und <i>„Sprache & Audioaktivitäten“</i> auch aktivieren</li>
   <li> dann wieder auf dem Link <i>„configure ..“</i> ganz unten auf <i>„Next Step“</i></li>
   <li> jetzt sind wir bei <i>„Register the Device Model“</i> unter Punkt 1 auf <i>„Actions Console“</i></li>
   <li> dann unser Project wählen (CPSTest)</li>
