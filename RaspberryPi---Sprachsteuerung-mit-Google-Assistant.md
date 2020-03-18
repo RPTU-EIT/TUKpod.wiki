@@ -78,10 +78,15 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 
  unter <i>„(Recommended) For
 Python 3:“</i> die Befehle alle ausführen</li>
-  
-<li> unter "Get the package" alle Befehle ausführen (diese können einzeln 5-15 min dauern) </li> 
 
-  <li>dann genauso den Befehl unter <i>„Generate credentials“</i> installieren</li>
+* wir benutzen hier eine Virtuelle Umgebung (Virtual Environment) in Python. Das ist erkennbar an **"(env)"** vor jeder Befehlszeile. 
+* mit **"deactivate"** können wir die Virtuelle Umgebung beenden
+
+
+  
+* unter "Get the package" alle Befehle ausführen (diese können einzeln 5-15 min dauern) 
+
+ *  dann genauso den Befehl unter <i>„Generate credentials“</i> installieren</li>
   <li>bei dem 2. Link erstzen wir
   <pre>/path/to</pre> durch <pre>/home/pi</pre></li>
 
