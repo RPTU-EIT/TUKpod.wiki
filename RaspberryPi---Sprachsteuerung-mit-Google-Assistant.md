@@ -21,7 +21,7 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 ***
 
 
-**„Configure a Developer Project and Account Settings“** [Link](https://developers.google.com/assistant/sdk/guides/service/python/embed/config-dev-project-and-account)
+## „Configure a Developer Project and Account Settings“ [Link](https://developers.google.com/assistant/sdk/guides/service/python/embed/config-dev-project-and-account)
   * Jetzt auf den Button <i>„Go to the Actions Console" </i> 
   
     * einloggen (mit bestehendem Google-Account oder evlt. einen separaten Account erstellen zwecks Datenschutz)
@@ -54,20 +54,26 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 
 ***
 
+## Register the Device Model [Link](https://developers.google.com/assistant/sdk/guides/service/python/embed/register-device)
 
-  <li> dann wieder auf dem Haupt-Link der Anleitung <i>„configure ..“</i> ganz unten auf <i>„Next Step“</i></li>
-  <li> jetzt sind wir bei <i>„Register the Device Model“</i> unter Punkt 1 auf <i>„Actions Console“</i></li>
-  <li> dann unser Project wählen (CPSTest)</li>
-  <li> ganz unten links auf <i>„Device registration“</i></li>
-  <li> Name z.B. <i>„CPS Workshop“</i></li>
-  <li> Company z.B. <i>„TUK“</i> </li>
-  <li> Device Typ <i>„Speaker“</i></li>
-  <li> Download credential.json anklicken und dann in home/pi kopieren/verschieben</li>
   
-  <li>dann auf <i>„NEXT“</i></li>
-  <li>und dann auf <i>„SKIP“</i></li>
-  <li>dann auf dem Link unter <i>„Register the Device Model“</i> auf <i>„Next Step“</i> ganz
-unten</li> 
+  * Bei "Use the registration UI auf <i>„Actions Console“</i> gehen
+  * oder zu vorher noch geöffneten Seite gehen
+  * oder hier: [Device Registration](https://console.actions.google.com/project/tukpod2020/deviceregistration/)
+  * Daten eingeben:
+    * Name z.B. <i>„TUKPod Workshop“</i>
+    * Company z.B. <i>„TUK“</i> 
+    * Device Typ <i>„Speaker“</i>
+    * Download credential.json anklicken und dann in home/pi kopieren/verschieben
+    * evtl. bei den "3 Punkten" -> "Download OAuth 2.0 credentials" wählen 
+  
+  * dann auf <i>„NEXT“</i>
+  * und dann auf <i>„SKIP“</i>
+ 
+
+
+***
+
   <li>jetzt unter <i>„Install the SDK and Sample Code“</i> unter <i>„(Recommended) For
 Python 3:“</i> die Befehle alle ausführen</li>
   
