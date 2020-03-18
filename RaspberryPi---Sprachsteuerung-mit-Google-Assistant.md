@@ -35,7 +35,7 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
   
    * weiter mit Schritt 5 in der Anleitung, auf den Button <i>„Enable The API“ </i> klicken
 
-   Projekt evtl. auswählen (ganz oben) auf aktivieren und das erstellte Projekt (TUKpod) anklicken und öffnen
+     * Projekt evtl. auswählen (ganz oben) auf aktivieren und das erstellte Projekt (TUKpod) anklicken und öffnen
 
   * jetzt wieder auf dem Ausgangs-Link der Anleitung unter <i>"Configure a Developer Project and Account Settings“</i> auf <i>„Activity Controls page“</i> (am besten in neuem Tab öffnen)
   * „Web- und App-Aktivitäten“</i> aktivieren und einen Pfeil neben <i>„Chrome-Browserverlauf…“</i> setzen und <i>„Geräteinformation“</i> und <i>„Sprache & Audioaktivitäten“</i> auch aktivieren</li>
