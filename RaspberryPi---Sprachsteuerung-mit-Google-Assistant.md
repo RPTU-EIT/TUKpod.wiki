@@ -2,8 +2,7 @@
 Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu installieren. Dieses wird verwendet, damit euch der RaspberryPi buchstäblich aufs Wort gehorcht.
 
 
-
-1.  Google Assistant installieren
+#  Google Assistant installieren
  
   * hier: https://developers.google.com/assistant/sdk/guides/library/python/
 
