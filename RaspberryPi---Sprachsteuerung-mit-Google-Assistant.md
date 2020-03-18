@@ -37,8 +37,24 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 
      * Projekt evtl. auswählen (ganz oben) auf aktivieren und das erstellte Projekt (TUKpod) anklicken und öffnen
 
-  * jetzt wieder auf dem Ausgangs-Link der Anleitung unter <i>"Configure a Developer Project and Account Settings“</i> auf <i>„Activity Controls page“</i> (am besten in neuem Tab öffnen)
-  * „Web- und App-Aktivitäten“</i> aktivieren und einen Pfeil neben <i>„Chrome-Browserverlauf…“</i> setzen und <i>„Geräteinformation“</i> und <i>„Sprache & Audioaktivitäten“</i> auch aktivieren</li>
+
+  * Schritt 6:  OAuth consent screen / OAuth Zustimmungsbildschirm konfigurieren
+    * Auswahl Intern/Extern -> wahrscheinlich geht für uns nur extern (für jeden Nutzer ferfügbar)
+    * Daten eingeben -> speichern
+
+
+  * <i>„Set Activity Controls“</i> (am besten in neuem Tab öffnen) -> [Link]( https://myaccount.google.com/activitycontrols?pli=1) Klicken 
+
+    * folgendes aktivieren:
+      * „Web- und App-Aktivitäten“</i> und Häkchen bei <i>„Chrome-Browserverlauf…“</i> 
+      * <i>„Geräteinformation“</i>
+      * <i>„Sprache & Audioaktivitäten“</i>
+      * evtl. muss mann (ganz unten) noch mal in einem weiteren link nachschauen
+
+
+***
+
+
   <li> dann wieder auf dem Haupt-Link der Anleitung <i>„configure ..“</i> ganz unten auf <i>„Next Step“</i></li>
   <li> jetzt sind wir bei <i>„Register the Device Model“</i> unter Punkt 1 auf <i>„Actions Console“</i></li>
   <li> dann unser Project wählen (CPSTest)</li>
