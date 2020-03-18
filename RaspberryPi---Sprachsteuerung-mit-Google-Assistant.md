@@ -18,21 +18,25 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 
  *  die Punkte 1 und 2 ("Set Up Hardware and Network" und "Configure and Test Audio")sind schon erledigt 
 
+***
+
+
 3. **„Configure a Developer Project and Account Settings“**
-  * Jetzt auf den Button <i>„Go to the Actions Console
+  * Jetzt auf den Button <i>„Go to the Actions Console" </i>
   
     * einloggen (mit bestehendem Google-Account oder evlt. einen separaten Account erstellen zwecks Datenschutz)
     * Neues Projekt anlegen
     * Name z.B. <i>„TUKpod“</i> 
     * Sprache: 
     * Land: Germany
-    dann auf <i>„Create Project“
-    bisschen warten 
-    nach ganz unten gehen und "Device registration" klicken 
+    * dann auf _„Create Project“_
+    bisschen warten ... nach ganz unten gehen und "Device registration" klicken (Tab offen lassen)
  
-   * jetzt haben wir die Punkte 1-4 auf dem Link unter <i>"Configure a Developer Project and Account Settings“</i> behandelt
-   * weiter mit Schritt 5, auf den Button <i>„Enable The API“
-   Projekt evtl. auswählen (ganz oben) auf aktivieren und das erstellte Projekt (CPSTest) anklicken und öffnen
+  
+   * weiter mit Schritt 5 in der Anleitung, auf den Button <i>„Enable The API“ </i> klicken
+
+   Projekt evtl. auswählen (ganz oben) auf aktivieren und das erstellte Projekt (TUKpod) anklicken und öffnen
+
   * jetzt wieder auf dem Ausgangs-Link der Anleitung unter <i>"Configure a Developer Project and Account Settings“</i> auf <i>„Activity Controls page“</i> (am besten in neuem Tab öffnen)
   * „Web- und App-Aktivitäten“</i> aktivieren und einen Pfeil neben <i>„Chrome-Browserverlauf…“</i> setzen und <i>„Geräteinformation“</i> und <i>„Sprache & Audioaktivitäten“</i> auch aktivieren</li>
   <li> dann wieder auf dem Haupt-Link der Anleitung <i>„configure ..“</i> ganz unten auf <i>„Next Step“</i></li>
