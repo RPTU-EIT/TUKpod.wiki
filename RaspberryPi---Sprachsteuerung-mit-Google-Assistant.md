@@ -1,10 +1,7 @@
 == Installation und Konfiguration des Google Assistant SDK ==
 Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu installieren. Dieses wird verwendet, damit euch der RaspberryPi buchstäblich aufs Wort gehorcht.
 
-
-#  Google Assistant installieren (Embed the Google Assistant)
- 
-  * hier ist die Webseite der Anleitung von Google:  https://developers.google.com/assistant/sdk/guides/service/python/embed/setup#connect_the_hardware_and_configure_network_access
+* hier ist die Webseite der Anleitung von Google:  https://developers.google.com/assistant/sdk/guides/service/python/embed/setup#connect_the_hardware_and_configure_network_access
 
     * Falls der Link nicht mehr so existiert oder nicht mehr funktioniert, kann man nach “Google Assistant sdk” suchen um die aktuelle Anleitung zu finden
     * Die Sprache kann auf Deutsch gestellt werden
@@ -12,16 +9,15 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
     * es gibt 3 Abschnitte: Learn, Google Assistant Service und (Google Assistant Library -> ist jetzt nicht mehr aktiv!
       * früher wurde je nach Hardware entweder Service oder Library empfohlen! -> jetzt gibt es nur noch das Service-Paket
 
+* Wir starten also hier: **"Google Assistant Service/ Embed the Google Assistant** um Google erst einmal zu installieren
+
+# Embed the Google Assistant(Google Assistant installieren)
 
 
-* Wir starten also hier: **"Google Assistant Service/ Embed Embed the Google Assistant** um Google erst einmal zu installieren
+ *  die Punkte 1 und 2 ("Set Up Hardware and Network" und "Configure and Test Audio")sind schon erledigt 
 
-* als erstes starten wir mit dem Punkt **"Embed the Google Assistant (Phyton)"** um Google erst einmal zu installieren
-
-
-  * dann links auf <i>"Embed the Google Assistant"
-  *  dort sind die Punkte 1 und 2 schon erledigt also weiter mit 3 <i>„Configure a Developer Project and Account Settings“
-  * Jetzt auf den Button <i>„Go to the Actions Console“</i>
+3. **„Configure a Developer Project and Account Settings“**
+  * Jetzt auf den Button <i>„Go to the Actions Console
   
     einloggen 
     auf <i>„add import project“
