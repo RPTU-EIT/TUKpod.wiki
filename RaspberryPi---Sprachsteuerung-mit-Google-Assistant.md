@@ -21,7 +21,7 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 ***
 
 
-## „Configure a Developer Project and Account Settings“ [Link](https://developers.google.com/assistant/sdk/guides/service/python/embed/config-dev-project-and-account)
+## Configure a Developer Project and Account Settings [Link](https://developers.google.com/assistant/sdk/guides/service/python/embed/config-dev-project-and-account)
   * Jetzt auf den Button <i>„Go to the Actions Console" </i> 
   
     * einloggen (mit bestehendem Google-Account oder evlt. einen separaten Account erstellen zwecks Datenschutz)
@@ -74,7 +74,9 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 
 ***
 
-  <li>jetzt unter <i>„Install the SDK and Sample Code“</i> unter <i>„(Recommended) For
+ ## Install the SDK and Sample Code [Link](https://developers.google.com/assistant/sdk/guides/service/python/embed/install-sample)
+
+ unter <i>„(Recommended) For
 Python 3:“</i> die Befehle alle ausführen</li>
   
 <li> unter "Get the package" alle Befehle ausführen (diese können einzeln 5-15 min dauern) </li> 
