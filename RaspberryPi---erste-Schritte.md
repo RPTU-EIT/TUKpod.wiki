@@ -191,6 +191,7 @@ Befehl: <pre>„sudo apt install python-pip“</pre>
   
 * Gehen wir auf MusicBox-Webclient -> Browse -> TuneIn-Music: hier können wir einen Kanal auswählen und sollten diesen hören können
 
+* die Lautstärke kann auch über den Befehl: "alsamixer" noch eingestellt werden (falls die Lautstärke im Webclient zu leise sein sollte)
 
 * Raspberry herunterfahren bevor man das Strom ausschaltet bzw. Netzteil herauszieht
 * Befehl: <pre>„sudo poweroff“</pre>
