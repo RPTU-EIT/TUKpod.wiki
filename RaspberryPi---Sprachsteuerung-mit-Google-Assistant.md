@@ -11,6 +11,8 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 
 * Wir starten also hier: **"Google Assistant Service/ Embed the Google Assistant** um Google erst einmal zu installieren
 
+ **_Tipp: Am besten immer neue separate Tabs im Browser öffnen und dies möglichst geöffnet lassen_**
+
 # Embed the Google Assistant(Google Assistant installieren)
 
 
@@ -19,9 +21,11 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 3. **„Configure a Developer Project and Account Settings“**
   * Jetzt auf den Button <i>„Go to the Actions Console
   
-    einloggen 
-    auf <i>„add import project“
-    Name z.B. <i>„CPSTest“</i> Land: Germany
+    * einloggen (mit bestehendem Google-Account oder evlt. einen separaten Account erstellen zwecks Datenschutz)
+    * Neues Projekt anlegen
+    * Name z.B. <i>„TUKpod“</i> 
+    * Sprache: 
+    * Land: Germany
     dann auf <i>„Create Project“
     bisschen warten 
     nach ganz unten gehen und "Device registration" klicken 
