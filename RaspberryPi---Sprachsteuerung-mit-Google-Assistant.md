@@ -21,8 +21,8 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 ***
 
 
-3. **„Configure a Developer Project and Account Settings“**
-  * Jetzt auf den Button <i>„Go to the Actions Console" </i>
+**„Configure a Developer Project and Account Settings“** [Link](https://developers.google.com/assistant/sdk/guides/service/python/embed/config-dev-project-and-account)
+  * Jetzt auf den Button <i>„Go to the Actions Console" </i> 
   
     * einloggen (mit bestehendem Google-Account oder evlt. einen separaten Account erstellen zwecks Datenschutz)
     * Neues Projekt anlegen
@@ -33,7 +33,7 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
     bisschen warten ... nach ganz unten gehen und "Device registration" klicken (Tab offen lassen)
  
   
-   * weiter mit Schritt 5 in der Anleitung, auf den Button <i>„Enable The API“ </i> klicken
+   * Schritt 5 in der Anleitung, auf den Button <i>„Enable The API“ </i> klicken
 
      * Projekt evtl. auswählen (ganz oben) auf aktivieren und das erstellte Projekt (TUKpod) anklicken und öffnen
 
