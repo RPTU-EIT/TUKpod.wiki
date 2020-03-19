@@ -76,24 +76,21 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 
  ## Install the SDK and Sample Code [Link](https://developers.google.com/assistant/sdk/guides/service/python/embed/install-sample)
 
- unter <i>„(Recommended) For
+*  unter <i>„(Recommended) For
 Python 3:“</i> die Befehle alle ausführen</li>
 
-* wir benutzen hier eine Virtuelle Umgebung (Virtual Environment) in Python. Das ist erkennbar an **"(env)"** vor jeder Befehlszeile. 
-* mit **"deactivate"** können wir die Virtuelle Umgebung beenden
+   * wir benutzen hier eine Virtuelle Umgebung (Virtual Environment) in Python. Das ist erkennbar an **"(env)"** vor jeder Befehlszeile. 
+   * mit **"deactivate"** können wir die Virtuelle Umgebung beenden
 
 
   
-* unter "Get the package" alle Befehle ausführen (diese können einzeln 5-15 min dauern) 
+* unter "Get the package" alle Befehle ausführen (diese können etwas Zeit dauern) 
 
- *  dann genauso den Befehl unter <i>„Generate credentials“</i> installieren</li>
-  <li>bei dem 2. Link erstzen wir
-  <pre>/path/to</pre> durch <pre>/home/pi</pre></li>
+* dann die Befehle unter <i>„Generate credentials“</i> ausführen
+    * beim 2. Befehl erstzen wir die rot gekennzeichneten Parts:
+    * <pre>/path/to</pre> durch <pre>/home/pi</pre>
+    * und unsere persönliche client-ID einfügen -> mit TAB-Taste die Autovervollständigung nutzen
 
-
-  <ul>
-    <li>und unseren persönliche client-ID einfügen -> mit TAB Autovervollständigung nutzen</li>
-  </ul>
 
 
 <li>den link, der im Terminal angezeigt wird besuchen und den code dort kopieren und im Terminal eingeben</li>
