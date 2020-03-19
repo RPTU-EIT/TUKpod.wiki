@@ -104,29 +104,38 @@ Python 3:“</i> die Befehle alle ausführen</li>
 
 * beim folgenden Befehl müssen wir dir roten Parts mit unseren spezifischen Werten ersetzen
 
-   * <pre> my-devproject  -> Project-ID </pre>
- und 
-     * <pre>my-model -> Model-ID</pre>
+   * <pre> my-devproject  -> Project-ID </pre> 
+      * -> [ActionsConsole](https://console.actions.google.com/) -> Projekt auswählen -> **"Modify Languages in Settings"** (oben rechts) -> jezt sehen wir (oben links) Settings: General 
+
+   * <pre>my-model -> Model-ID</pre>
+      * -> [Device Registration](https://console.actions.google.com/project/tukpod2020/deviceregistration/) -> Projekt wählen
+
+   * Diese Einstellungen ändern sich immer mal wieder etwas, sodass man die benötigten Werte evtl. etwas suchen muss!
 
 
-  
-<i>„Actions Console“</i> bekommen wir die Model-ID und wenn wir ganz oben links auf
-den <i>„Zahnrad“</i> und auf <i>"project Settings“</i> gehen bekommen wir Project-ID </li>
- </ol>
- </li>
-<li>
- <ol> 
- <li> Sprachfunktion testen
-  <pre>googlesamples-assistant-hotword --project-id cpstest-ab5ee --device-model-id
-cpstest-ab5ee-cps-workshop-zwhnho</pre>
- </li>
-<li> mit "OK, Google" können wir jetzt einen Dialog mit dem Assistant starten und ihm eine Frage stellen.
- <li>Beispielsweise „Who am I“ (oder auf Deutsch wenn Deutsch eingestellt ist und bekommen eine Antwort</li>
- </ol>
- </li>
+ * Sprachfunktion testen
+  <pre>googlesamples-assistant-pushtotalk --project-id tukpod2020 --device-model-id tukpod2020-tukpod-workshop-fasbqc</pre>
 
- <ol>
- <li>Für anderen Befehle: https://developers.google.com/assistant/sdk/guides/service/python/extend/register-device-traits</li>
+* Drücke die Enter-Taste um eine Anfrage zu stellen, z.B.:
+
+<pre>
+    Who am I?
+    What time is it?
+    What is the weather in Kaiserslautern?
+</pre>
+
+* oder auch in Deutsch, wenn dies eingestellt ist
+* Um die Sprache zu ändern benutze die "Google Assistant App" (Android oder IOS)
+
+
+
+
+
+
+
+***
+
+1.	Für anderen Befehle: https://developers.google.com/assistant/sdk/guides/service/python/extend/register-device-traits  
  <li>für LED kann der Trait "OnOff" verwendet werden
  <ul>
  <li>Die Punkte unter <i>„Register Traits for the Device“</i> abhandeln (Für die LED)</li>
