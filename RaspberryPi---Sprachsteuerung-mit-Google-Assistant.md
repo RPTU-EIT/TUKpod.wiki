@@ -88,14 +88,17 @@ Python 3:“</i> die Befehle alle ausführen</li>
 
 * dann die Befehle unter <i>„Generate credentials“</i> ausführen
     * beim 2. Befehl erstzen wir die rot gekennzeichneten Parts:
-    * <pre>/path/to</pre> durch <pre>/home/pi</pre>
+    <pre>/path/to</pre> durch <pre>/home/pi</pre>
     * und unsere persönliche client-ID einfügen -> mit TAB-Taste die Autovervollständigung nutzen
+    * jetzt solle ein Link im Terminal angegeben werden -> diesen im Browser eingeben -> Google Login-Aufforderung (der Account mit dem Das Projekt erstellt wurde!)
+   * Dann kommt eine Zugriffsabfrage -> bestätigen
+     * _Es kann sein, dass hier Fehler angezeit werden -> die vorherigen Schritte prüfen_
+     * _oder Funktionaliäten im Browser blockiert werden -> prüfen_
+   * wenn es funktioniert hat, wird ein Code angezeigt -> diesen im Terminal einfügen
 
 
+***
 
-<li>den link, der im Terminal angezeigt wird besuchen und den code dort kopieren und im Terminal eingeben</li>
-  <li>Jetzt unter <i>„Install the SDK and Sample Code“</i> ganz unten auf <i>„Next Step“</i></li>
-  <li>ab hier gehen wir für alles folgende davon aus, dass wir uns in einer virtuellen Umgebung befinden. Das kann man durch folgende Anzeige erkennen: (env)</li>
   <li>Jetzt sind wir bei <i>„Run the Sample Code“</i>, dort den Link kopieren und <pre>my-devproject</pre>durch <pre> Project-ID </pre> und <pre>my-model</pre> durch <pre>Model-ID</pre> ersetzen. (unter
 <i>„Actions Console“</i> bekommen wir die Model-ID und wenn wir ganz oben links auf
 den <i>„Zahnrad“</i> und auf <i>"project Settings“</i> gehen bekommen wir Project-ID </li>
