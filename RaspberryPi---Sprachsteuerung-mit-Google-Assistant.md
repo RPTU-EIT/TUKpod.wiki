@@ -135,6 +135,9 @@ Python 3:“</i> die Befehle alle ausführen</li>
 
 ***
 
+# Extend the Google Assistant (Phyton) [Link](https://developers.google.com/assistant/sdk/guides/service/python/extend/install-hardware)
+
+
 1.	Für anderen Befehle: https://developers.google.com/assistant/sdk/guides/service/python/extend/register-device-traits  
  <li>für LED kann der Trait "OnOff" verwendet werden
  <ul>
