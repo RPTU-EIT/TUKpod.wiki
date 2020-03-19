@@ -98,8 +98,18 @@ Python 3:“</i> die Befehle alle ausführen</li>
 
 
 ***
+## Run The Sample Code [Link](https://developers.google.com/assistant/sdk/guides/service/python/embed/run-sample)
 
-  <li>Jetzt sind wir bei <i>„Run the Sample Code“</i>, dort den Link kopieren und <pre>my-devproject</pre>durch <pre> Project-ID </pre> und <pre>my-model</pre> durch <pre>Model-ID</pre> ersetzen. (unter
+* jetzt können wir dein Beispielcode ausführen und eine Anfrage an den Google Sprachassistenten stellen
+
+* beim folgenden Befehl müssen wir dir roten Parts mit unseren spezifischen Werten ersetzen
+
+   * <pre> my-devproject  -> Project-ID </pre>
+ und 
+     * <pre>my-model -> Model-ID</pre>
+
+
+  
 <i>„Actions Console“</i> bekommen wir die Model-ID und wenn wir ganz oben links auf
 den <i>„Zahnrad“</i> und auf <i>"project Settings“</i> gehen bekommen wir Project-ID </li>
  </ol>
