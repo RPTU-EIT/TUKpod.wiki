@@ -138,11 +138,14 @@ Python 3:“</i> die Befehle alle ausführen</li>
 # Extend the Google Assistant (Phyton) [Link](https://developers.google.com/assistant/sdk/guides/service/python/extend/install-hardware)
 
 
-1.	Für anderen Befehle: https://developers.google.com/assistant/sdk/guides/service/python/extend/register-device-traits  
- <li>für LED kann der Trait "OnOff" verwendet werden
- <ul>
- <li>Die Punkte unter <i>„Register Traits for the Device“</i> abhandeln (Für die LED)</li>
- <li>Die Punkte unter <i>„Handle Commands on the Device“</i> abhandeln (Für die LED)</li>
+* weitere Sprachbefehle hinzufügen, am Beispiel eine LED anzusteuern
+* bei "Install Hardware" wird erklärt wie man eine LED anschließt
+* dann geht es weiter bei [Register Traits](https://developers.google.com/assistant/sdk/guides/service/python/extend/register-device-traits)
+* für LED kann der Trait "OnOff" verwendet werden
+* Die Schritte unter <i>„Register Traits“</i> abhandeln (Für die LED)
+   * für _"Add a Trait"_ benutze diesen [Link](https://console.actions.google.com/project/tukpod2020/deviceregistration/)
+
+ * Die Punkte unter <i>„Handle Commands on the Device“</i> abhandeln (Für die LED)
  <li>Add More Traits and Handlers abhandeln (Für LED)</li>
  <li>Register Custom Device Actions abhandeln</li>
  <ul>
