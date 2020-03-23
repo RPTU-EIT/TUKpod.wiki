@@ -146,9 +146,13 @@ Python 3:“</i> die Befehle alle ausführen</li>
    * für _"Add a Trait"_ benutze diesen [Link](https://console.actions.google.com/project/tukpod2020/deviceregistration/)
 
  * Die Punkte unter <i>„Handle Commands on the Device“</i> abhandeln (Für die LED)
- <li>Add More Traits and Handlers abhandeln (Für LED)</li>
- <li>Register Custom Device Actions abhandeln</li>
- <ul>
+ * Add More Traits and Handlers abhandeln (als Beispiele)
+
+
+ ## Register Custom Device Actions [Link](https://developers.google.com/assistant/sdk/guides/service/python/extend/custom-actions)
+
+* hier können wir komplett eigene/spezifische Befehle definieren
+
  <li>Jetzt folgenden code in eine Datei einfügen. Der Beispielcode in der Anleitung ist für eine LED.</li>
  <li>unser spezifischer Code findet ihr unter: Code "Beispiel_Play_Music.txt"</li>
  </ul>
