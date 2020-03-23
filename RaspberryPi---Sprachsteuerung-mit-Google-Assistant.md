@@ -152,10 +152,24 @@ Python 3:“</i> die Befehle alle ausführen</li>
  ## Register Custom Device Actions [Link](https://developers.google.com/assistant/sdk/guides/service/python/extend/custom-actions)
 
 * hier können wir komplett eigene/spezifische Befehle definieren
+* Das Beispiel in der Anleitung ist für eine Blinkende LED
+* wir fügen dann in dei Beispieldatei komplett unser eigenen Code ein, den ihr hier findet unter: "Code" -> "Beispiel_Play_Music.txt"
 
- <li>Jetzt folgenden code in eine Datei einfügen. Der Beispielcode in der Anleitung ist für eine LED.</li>
- <li>unser spezifischer Code findet ihr unter: Code "Beispiel_Play_Music.txt"</li>
- </ul>
+
+* die 2 Befehle bei "Create an Action Package" ausführen:
+
+<pre> cd assistant-sdk-python/google-assistant-sdk/googlesamples/assistant/grpc/  </pre>
+
+<pre> cp ~/assistant-sdk-python/google-assistant-sdk/actions.json .  </pre>
+
+* jetzt ersetzen wir den Inhalt von "actions.json" mit dem Inhalt von unserem Code in "Beispiel_Play_Music.txt"
+
+<pre> nano actions.jason </pre>
+oder 
+<pre> emacs actions.jason </pre>  (geht hier vielleicht einfacher)
+
+
+
  <li> gactions runterladen:</li>
  <li>hier: https://developers.google.com/actions/tools/gactions-cli</li>
  <ul>
