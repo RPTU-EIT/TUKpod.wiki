@@ -90,7 +90,7 @@ Python 3:“</i> die Befehle alle ausführen</li>
     * beim 2. Befehl erstzen wir die rot gekennzeichneten Parts:
     <pre>/path/to</pre> durch <pre>/home/pi</pre>
     * und unsere persönliche client-ID einfügen -> mit TAB-Taste die Autovervollständigung nutzen
-    * jetzt solle ein Link im Terminal angegeben werden -> diesen im Browser eingeben -> Google Login-Aufforderung (der Account mit dem Das Projekt erstellt wurde!)
+    * jetzt sollte ein Link im Terminal angegeben werden -> diesen im Browser eingeben -> Google Login-Aufforderung (der Account mit dem Das Projekt erstellt wurde!)
    * Dann kommt eine Zugriffsabfrage -> bestätigen
      * _Es kann sein, dass hier Fehler angezeit werden -> die vorherigen Schritte prüfen_
      * _oder Funktionaliäten im Browser blockiert werden -> prüfen_
@@ -100,7 +100,7 @@ Python 3:“</i> die Befehle alle ausführen</li>
 ***
 ## Run The Sample Code [Link](https://developers.google.com/assistant/sdk/guides/service/python/embed/run-sample)
 
-* jetzt können wir dein Beispielcode ausführen und eine Anfrage an den Google Sprachassistenten stellen
+* jetzt können wir den Beispielcode ausführen und eine Anfrage an den Google Sprachassistenten stellen
 
 * beim folgenden Befehl müssen wir dir roten Parts mit unseren spezifischen Werten ersetzen
 
