@@ -168,22 +168,22 @@ Python 3:“</i> die Befehle alle ausführen</li>
 oder 
 <pre> emacs actions.jason </pre>  (geht hier vielleicht einfacher)
 
+<br>
 
+*  gactions runterladen:
+* hier: 
+[https://developers.google.com/actions/tools/gactions-cli](https://developers.google.com/actions/tools/gactions-cli)
+ 
+  * unter „Linux“ dann „arm“ rechter Mausklick und link kopieren
+* Terminal: „wget link einfügen“ <br>
+* Beispiel: wget https://dl.google.com/gactions/updates/bin/linux/arm/gactions
 
- <li> gactions runterladen:</li>
- <li>hier: https://developers.google.com/actions/tools/gactions-cli</li>
- <ul>
- <li> hier: https://developers.google.com/actions/tools/gactions-cli
-unter „Linux“ dann „arm“ rechter Mausklick und link kopieren
-Terminal: „wget link einfügen“ <br>
-Beispiel: wget https://dl.google.com/gactions/updates/bin/linux/arm/gactions
- </ul>
- <li>Anschließen im Terminal <pre>chmod +x gactions</pre> eingeben</li>
- <li>Dann im Terminal <pre>./gactions update --action_package actions.json --project project_id</pre>eingeben</li>
- <li>project_id ersetzen (vorher schon gesehen)</li>
- <li>Dann auf die Url der im Terminal gegeben wird und den code kopieren und einfügen</li>
- </ul>
- </li>
+* Anschließen im Terminal eingeben: <pre>chmod +x gactions</pre> 
+* <pre>./gactions update --action_package actions.json --project project_id</pre>
+* project_id ersetzen [hier](https://console.actions.google.com/)
+* Dann auf die Url die im Terminal gegeben wird
+* man muss sich in sein Google-Konto einloggen und erhält einen Code, welchen man wieder im Terminal eingeben muss
+
  </ol>
  <li>Jetzt weiter mit <i>„Modify the sample“</i></li>
  <li>Auf der Weboberfläche unter api-explorer finden wir links Playback finden wir wieder die verschiedenen Befehle, die wir unter hotword.py einfügen können (Beispiel: play and stop)     </li>
