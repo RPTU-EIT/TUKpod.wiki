@@ -39,7 +39,7 @@ Nachfolgend findet ihr die nötigen Schritte um das Google Assistant SDK zu inst
 
 
   * Schritt 6:  OAuth consent screen / OAuth Zustimmungsbildschirm konfigurieren
-    * Auswahl Intern/Extern -> wahrscheinlich geht für uns nur extern (für jeden Nutzer ferfügbar)
+    * Auswahl Intern/Extern -> wahrscheinlich geht für uns nur extern (für jeden Nutzer verfügbar)
     * Daten eingeben -> speichern
 
 
@@ -153,7 +153,7 @@ Python 3:“</i> die Befehle alle ausführen</li>
 
 * hier können wir komplett eigene/spezifische Befehle definieren
 * Das Beispiel in der Anleitung ist für eine Blinkende LED
-* wir fügen dann in dei Beispieldatei komplett unser eigenen Code ein, den ihr hier findet unter: "Code" -> "Beispiel_Play_Music.txt"
+* wir fügen dann in die Beispieldatei komplett unser eigenen Code ein, den ihr hier findet unter: "Code" -> "Beispiel_Play_Music.txt"
 
 
 * die 2 Befehle bei "Create an Action Package" ausführen:
