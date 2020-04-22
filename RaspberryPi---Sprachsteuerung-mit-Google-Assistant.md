@@ -184,12 +184,18 @@ oder
 * Dann auf die Url die im Terminal gegeben wird
 * man muss sich in sein Google-Konto einloggen und erhält einen Code, welchen man wieder im Terminal eingeben muss
 
- </ol>
- <li>Jetzt weiter mit <i>„Modify the sample“</i></li>
- <li>Auf der Weboberfläche unter api-explorer finden wir links Playback finden wir wieder die verschiedenen Befehle, die wir unter hotword.py einfügen können (Beispiel: play and stop)     </li>
- <li>unseren Beispielcode findet ihr hier in diesem GitHub Repository. Dieser kann (und wir möchten euch dazu ermutigen) noch beliebig um neue, bessere Funktionen erweitert werden! </li>
- <li> Anschließend gehts weiter mit <i>„Run the Sample“</i></li>
-<li> Wenn unser Skript nun funktioniert, wollen wir es in Zukunft noch automatisch starten, sobald unser RaspberryPi hochgefahren ist.
+**„Modify the sample“**
+* Auf der Weboberfläche unter api-explorer finden wir links Playback finden wir wieder die verschiedenen Befehle, die wir unter pushtotalk.py einfügen können (Beispiel: play and stop)  
+* unseren Beispielcode findet ihr hier in diesem GitHub Repository: Code/"pushtotalk.txt"
+* Dieser kann (und wir möchten euch dazu ermutigen) noch beliebig um neue, bessere Funktionen erweitert werden!
+
+**„Run the Sample“**
+
+<pre> python pushtotalk.py </pre>
+
+**Autostart**
+
+* Wenn unser Skript nun funktioniert, wollen wir es in Zukunft noch automatisch starten, sobald unser RaspberryPi hochgefahren ist.
   <li>Hierfür legen wir uns einen neuen Service an, der das Skript automatisch starten kann:
   <pre>sudo nano /usr/lib/systemd/system/google-assistant.service</pre></li>
   <li>Hier fügen wir den folgenden Inhalt ein. Dieser muss natürlich noch an euer eigenes Setup angepasst werden:
