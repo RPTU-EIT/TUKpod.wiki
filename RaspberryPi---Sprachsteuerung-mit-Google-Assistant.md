@@ -235,9 +235,10 @@ folgende Befehle:
 **Autostart**
 
 * Wenn unser Skript nun funktioniert, wollen wir es in Zukunft noch automatisch starten, sobald unser RaspberryPi hochgefahren ist.
-  <li>Hierfür legen wir uns einen neuen Service an, der das Skript automatisch starten kann:
-  <pre>sudo nano /usr/lib/systemd/system/google-assistant.service</pre></li>
-  <li>Hier fügen wir den folgenden Inhalt ein. Dieser muss natürlich noch an euer eigenes Setup angepasst werden:
+* Hierfür legen wir uns einen neuen Service an, der das Skript automatisch starten kann:
+  <pre>sudo nano /usr/lib/systemd/system/google-assistant.service</pre>
+  Hier fügen wir den folgenden Inhalt ein. Dieser muss natürlich noch an euer eigenes Setup angepasst werden:
+
   <pre>
 [Unit]
 Description=Google Assistant Service
@@ -246,18 +247,25 @@ After=multi-user.target
 [Service]
 Type=idle
 
-ExecStart=/home/pi/env/bin/python /home/pi/<pfad zum python script>/hotword.py
+ExecStart=/home/pi/env/bin/python /home/pi/ pfad zum python script /pushtotalk.py
+
+(-> Default-Pfad: assistant-sdk-python/google-assistant-sdk/googlesamples/assistant/grpc)
+
 
 [Install]
 WantedBy=multi-user.target
-  </pre
-  </li>
+ 
+
+ </pre>
+
+
 <li>Dieser Dienst muss nun noch geladen und in den autostart gelegt werden:
 <pre>
 sudo systemctl daemon-reload #läd den Dienst
 sudo systemctl enable google-assistant.service #aktiviert den Autostart
 </pre>
-</li>
+
+
 <li> Zusätzlich können wir nun den Google Assistant Hintergrunddienst auch komfortabel starten und stoppen:
 <pre>
 sudo service google-assistant start # startet...
