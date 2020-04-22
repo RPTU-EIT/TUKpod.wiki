@@ -184,14 +184,53 @@ oder
 * Dann auf die Url die im Terminal gegeben wird
 * man muss sich in sein Google-Konto einloggen und erhält einen Code, welchen man wieder im Terminal eingeben muss
 
-**„Modify the sample“**
-* Auf der Weboberfläche unter api-explorer finden wir links Playback finden wir wieder die verschiedenen Befehle, die wir unter pushtotalk.py einfügen können (Beispiel: play and stop)  
-* unseren Beispielcode findet ihr hier in diesem GitHub Repository: Code/"pushtotalk.txt"
+**Modify the sample**
+* Auf der Weboberfläche im api-Explorer oder Webseite von Mopidy finden wir die Befehle die wir hier benötigen (Beispiel: play and stop):
+  * Playback
+  * Basics/Mopidy.Core/Playback [Link](https://docs.mopidy.com/en/latest/api/core/#playback-controller)
+
+* Diese Befehle können dann in die Datei pushtotalk.py eingefügt/integriert werden
+* unseren Beispielcode findet ihr hier in diesem GitHub Repository: Code/"pushtotalk.txt" (zum Ergänzen in puschtotalk.py) oder hier: (Achtung Leerzeichen sind wichtig!)
+
+<pre>
+
+@device_handler.command('com.acme.commands.play_music')
+def playMusic(playback):
+    logging.info('play music handler')
+    url = "http://localhost:6680/mopidy/rpc"
+    data = '''{
+         "method": "core.playback.play",
+         "jsonrpc": "2.0",
+         "params": {},
+         "id": 1
+     }'''
+    response = requests.post(url, data=data)
+
+@device_handler.command('com.acme.commands.stop_music')
+def playMusic(playback):
+    logging.info('stop music handler')
+    url = "http://localhost:6680/mopidy/rpc"
+    data = '''{
+         "method": "core.playback.stop",
+         "jsonrpc": "2.0",
+         "params": {},
+         "id": 1
+    }'''
+    response = requests.post(url, data=data)
+
+
+</pre>
+
 * Dieser kann (und wir möchten euch dazu ermutigen) noch beliebig um neue, bessere Funktionen erweitert werden!
 
-**„Run the Sample“**
+**Run the Sample**
 
 <pre> python pushtotalk.py </pre>
+
+folgende Befehle:
+* play music, start music
+* stop music, stop playback
+
 
 **Autostart**
 
