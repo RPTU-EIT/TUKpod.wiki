@@ -2,7 +2,7 @@
 Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw. Nach-programmieren:
 
 
-1. Betriebssystem vorbereiten und installieren
+## 1. Betriebssystem vorbereiten und installieren
  * [https://www.raspberrypi.org/downloads/raspbian/ ](https://www.raspberrypi.org/downloads/raspbian/ )             Betriebssystem herunterladen
  *  Aktuelles Raspbian (Buster with desktop and recommended software (verschieden Versionen, haben verschiedene Namen)
     * (es würde aber auch Lite ausreichen -> ohne GUI= Grafical User Interface)
@@ -21,7 +21,7 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
 ***
 
 
-2. Verbindung zum Raspberry Pi herstellen/anmelden
+## 2. Verbindung zum Raspberry Pi herstellen/anmelden
  
  * man kann sich direkt am Pi anmelden oder über ssh remote 
  * Passwort: "raspberry" (Original, wenn bei neuem Startsystem)
@@ -48,7 +48,7 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
 ***
 
   
-3. Lautsprecher Test und Audioeinstellungen (alles anschließen: USB-Soundcarte, Lautsprecher/Kopfhörer und Mikrofon)
+## 3. Lautsprecher Test und Audioeinstellungen (alles anschließen: USB-Soundcarte, Lautsprecher/Kopfhörer und Mikrofon)
 * Alle Befehle werden in das Terminal eingegeben
  *  Befehl: „speaker-test -c 2 (mit ctrl c beenden) (jetzt würde man nichts hören)
  * Befehl: „speaker-test -c 2 -D hw:1 jetzt hört man einen Ton
@@ -110,7 +110,7 @@ speichern und schließen
 
 ***
 
-4. Mopidy installieren
+## 4. Mopidy installieren
 * [https://docs.mopidy.com/en/latest/installation/debian/#debian-install Mopidy] runterladen
 
 * den Anweisungen folgen (1.2.3. Befehl runterladen)</li>
