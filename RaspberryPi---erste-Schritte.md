@@ -193,6 +193,30 @@ Befehl: <pre>„sudo apt install python-pip“</pre>
 
 * die Lautstärke kann auch über den Befehl: "alsamixer" noch eingestellt werden (falls die Lautstärke im Webclient zu leise sein sollte)
 
-* Raspberry herunterfahren bevor man das Strom ausschaltet bzw. Netzteil herauszieht
+Api-Explorer
+
+*   Es ist außerdem möglich Mopidy mit Befehlen zu steuern und programmieren
+*   Dazu können wir API-Explorer und -Referenz benutzen: 
+
+    * [API-Explorer](https://github.com/dz0ny/mopidy-api-explorer)  
+
+    * [Api-Referenz](https://docs.mopidy.com/en/latest/api/)
+
+* Der API-Explorer sollte mit diesen Befehlen installiert werden können (allerdings hat es zuletzt leider nicht funktioniert)
+
+<pre> sudo pip install Mopidy-API-Explorer </pre>
+
+<pre> sudo -u mopidy pip install Mopidy-API-Explorer </pre> 
+
+* Wenn es funktioniert hat, dann sollten wir auf dem Startbildschirm der Weboberfläche nun 2 Extensions zur Auswahl sehen:
+  *   api-explorer
+  *   musicbox_webclient
+
+* mittels dieser Befehle werden wir später Mopidy über Sprachbefehle von Google steuern
+
+<br> 
+
+
+* Raspberry herunterfahren bevor man den Strom ausschaltet bzw. Netzteil herauszieht
 * Befehl: <pre>„sudo poweroff“</pre>
  
