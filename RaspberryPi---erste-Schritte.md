@@ -36,14 +36,13 @@ Nachfolgend findet ihr eine kurze Schritt-für-Schritt Anleitung zum Nachbau bzw
    * ssh pi@"Pi-Name"
      * Windows: Putty starten -> Typ "SSH" auswählen -> Hostnamen/Pi-Name/IP-Adresse eingeben
   
-   * wenn man Userinterface benutzt kommt ein automatisches Konfigurationsprogramm
-  
-    * ansonsten muss man es manuell machen:
-  
-    *  Nach Updates schauen und aktualisieren 
-    * Befehl: <pre>„sudo apt update“ </pre>(schaut nach neuer Software)   
-    * Befehl: <pre>„sudo apt upgrade“ </pre>(aktualisiert -> kann bis zu 15 min dauern!)
-    * Grundlegende Einstellungen vornehmen über „ sudo raspi-config“
+  * **Nach Anmeldung:**
+  * wenn man Userinterface benutzt kommt ein automatisches Konfigurationsprogramm
+  * ansonsten (ohne Grafisches Userinterface = Headless, nur mit Terminal) muss man es manuell machen:
+  *  Nach Updates schauen und aktualisieren 
+  * Befehl: <pre>„sudo apt update“ </pre>(schaut nach neuer Software)   
+  * Befehl: <pre>„sudo apt upgrade“ </pre>(aktualisiert -> kann bis zu 15 min dauern!)
+  * Grundlegende Einstellungen vornehmen über „sudo raspi-config“
  
 ***
 
