@@ -228,7 +228,7 @@ def playMusic(playback):
 
 <pre> python pushtotalk.py </pre>
 
-folgende Befehle:
+folgende Sprach-Befehle:
 * play music, start music
 * stop music, stop playback
 
