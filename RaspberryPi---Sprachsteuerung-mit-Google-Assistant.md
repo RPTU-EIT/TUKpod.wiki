@@ -105,7 +105,8 @@ Python 3:“</i> die Befehle alle ausführen</li>
 * beim folgenden Befehl müssen wir dir roten Parts mit unseren spezifischen Werten ersetzen
 
    * <pre> my-devproject  -> Project-ID </pre> 
-      * -> [ActionsConsole](https://console.actions.google.com/) -> Projekt auswählen -> **"Modify Languages in Settings"** (oben rechts) -> jezt sehen wir (oben links) Settings: General 
+      * -> [ActionsConsole](https://console.actions.google.com/) -> Projekt auswählen -> ganz oben rechts 3 Punkte ->     Project Settings
+     * Oder: **"Modify Languages in Settings"** (oben rechts) -> jezt sehen wir (oben links) Settings: General 
 
    * <pre>my-model -> Model-ID</pre>
       * -> [Device Registration](https://console.actions.google.com/project/tukpod2020/deviceregistration/) -> Projekt wählen
