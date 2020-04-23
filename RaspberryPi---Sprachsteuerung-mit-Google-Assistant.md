@@ -277,4 +277,12 @@ sudo service google-assistant stop # stoppt den Dienst
 </ol>
 
 
+# Backup und Sicherheit
+
+_Tipp: wenn du ein fertig konfiguriertes System hast -> solltest du zur Sicherheit ein Backup der SD-Karte machen! (so kannst du es bei einem Fehler/Defekt einfach schnell wieder herstellen)_
+
+* die SD-Karte ist relativ anfällig für verschiedene Fehler, z.B. hat sie eine sehr begrenzte Lebensdauer und Stromprobleme während Systemlauf kann irreperable Fehler verursachen -> deshalb auch immer richtig Herunterfahren!
+* grundlegend ist das gesamte lauffähige System mit allen Daten und Einstellungen auf der SD-Karte. Es ist also möglich die SD-Karte zu einem beliebigem Raspberry Pi zu wechseln (evlt. auf Hardwareunterschiede achten!)
+
+
 
